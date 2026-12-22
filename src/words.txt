@@ -1,0 +1,26 @@
+Add | moreover, furthermore, equally, not only… but also, coupled with
+Match | similarly, likewise, in the same way, just as… so, this finds an echo in
+Turn | however, by contrast, whereas, while, conversely, yet, unlike
+Allow | admittedly, although, granted, even so, while it is true that
+Cause | therefore, consequently, thus, as a result, so that, because
+Give an example | for instance, notably, in particular, most strikingly
+Make clearer | in other words, more precisely, that is to say
+Decide | ultimately, on balance, taken together, in the end
+Instead of “shows” | reveals, conveys, exposes, establishes, evokes, portrays
+Instead of “suggests” | implies, hints at, intimates, foreshadows
+Instead of “stresses” | underlines, heightens, foregrounds, reinforces
+Instead of “says” | argues, insists, concedes, declares, contends
+Effect on the reader | unsettles, disarms, implicates, invites, provokes, alienates
+Verbs of damage | undermines, reduces, silences, corrupts, isolates
+Judging adjectives | pivotal, double-edged, conditional, fragile, insidious, ironic, poignant
+Judging adverbs | deliberately, subtly, tellingly, ironically, unflinchingly
+Belonging: gained | rootedness, kinship, solidarity, acceptance, interdependence, reconciliation
+Belonging: lost | exile, displacement, alienation, estrangement, exclusion, othering
+Belonging: who decides | gatekeeper, insider, outsider, conditional acceptance, assimilation
+Tone: sad | elegiac (mourning), rueful (gently regretful), bleak (without hope), wistful (longing)
+Tone: angry | indignant (at injustice), bitter, scathing (harshly critical), vexed (irritated)
+Tone: amused | wry (dry), playful, satirical (mocking to criticise), flippant (not serious enough)
+Tone: calm | contemplative (thoughtful), detached (cool, distant), reverent (full of respect)
+Tone: joyful | exultant (triumphant), ecstatic, tender, blithe (carefree)
+Tone: uneasy | ominous (threatening), tense, hesitant, foreboding (sensing danger)
+Tone: teaching | didactic (instructing), candid (frank), urgent, earnest
