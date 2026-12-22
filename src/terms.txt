@@ -1,0 +1,92 @@
+# Pictures and meaning
+Simile | Compares using “like” or “as” | ‘like a village in a poem’ (Ch. 1) | Brings the feelings of one thing to another
+Metaphor | Says one thing is another | ‘my journey’s end’ (5.2) | Asks us to see the subject in a new way
+Extended metaphor | One comparison that keeps going | A marriage described as a voyage for a whole poem | Shapes how we see the entire subject
+Personification | Human actions for something not human | “The wind muttered.” | Gives a thing a mood or a will
+Pathetic fallacy | Weather or setting that matches feelings | A storm before the danger in Cyprus (2.1) | Makes a feeling fill the whole scene
+Symbol | An object that stands for an idea | The handkerchief; the Helstone roses | Packs a theme into one thing we can see
+Motif | An image or word that keeps returning | Animals in *Othello*; hands in *North and South* | Builds a theme and links distant scenes
+Imagery | Words that appeal to the senses | ‘the smoky air’ (Ch. 5) | Lets the reader see, hear, smell, touch or taste
+Connotation | The feelings a word carries | “Home” is more than a building | The heart of close analysis
+Semantic field | A group of words from one area of life | Hunting words in a love scene | Quietly sets a mood or a judgement
+Allusion | A reference to another text, story or person | Tennyson in Ch. 1 | Borrows meaning from something known
+Hyperbole | Deliberate exaggeration | “I waited a thousand years.” | Humour, passion or alarm
+Understatement | Saying less than you mean | ‘It did them no harm.’ (Ch. 28) | Dry humour, or strong feeling held back
+Oxymoron | Two opposite words together | “A cruel kindness” | Shows a feeling pulling two ways
+Paradox | Seems impossible but holds a truth | ‘flinty and steel couch’ as a ‘bed of down’ (1.3) | Makes us stop and work it out
+Irony | A gap between what is said or expected and what is true | ‘Honest Iago’ (1.3) | Exposes a truth behind the surface
+Synecdoche | A part stands for the whole | “Hands” for workers | Can shrink people to their use
+Metonymy | Something linked stands for the thing | “The Crown” for the monarch | Compresses a big idea
+Juxtaposition | Two unlike things placed side by side | Helstone, then Milton | Sharpens the difference
+Euphemism | A soft phrase for a hard fact | “She passed away.” | Shows what people avoid saying
+Ambiguity | More than one possible meaning | ‘my kind lord’ (5.2) | Opens the door to a second reading
+# Sound
+Alliteration | Same starting sound in nearby words | “Weak and weary” | Binds words together and adds stress
+Sibilance | Repeated s and sh sounds | “She slips past, silent” | Soothing, secret or threatening
+Plosives | b, p, d, t, k and g sounds | “Bitter, blunt, cut dead” | Force, anger or shock
+Assonance | Repeated vowel sounds | “Slow and cold and alone” | Long vowels slow a line; short ones speed it up
+Onomatopoeia | A word that sounds like its meaning | “Hiss”, “thud” | Puts the reader in the scene
+Full rhyme | Endings match exactly | “Night / light” | Order, neatness, closure or a trap
+Half rhyme | Endings nearly match | “Home / come” | Unease or something unfinished
+Rhythm | The pattern of beats in a line | da-DUM da-DUM | Steady feels calm or mechanical; a break draws the eye
+Iambic pentameter | Five da-DUMs in a line | ‘She loved me for the dangers I had passed’ (1.3) | The usual beat of Shakespeare’s verse; close to speech, but grander
+# Shape of a poem
+Stanza | A group of lines | Four stanzas of four lines | Each one can hold a stage of the idea
+Quatrain | Four lines together | Blake’s “London” has four | Neat and song-like
+Couplet | Two lines together, often rhyming | The end of a Shakespearean sonnet | A final punch or twist
+Sonnet | 14 lines with a turn | Rossetti’s “Remember” | A small space for one strong argument
+Volta | The turn in a poem | ‘Yet’ in line 9 of “Remember” | Usually carries the main idea
+Enjambment | A sentence runs over the line end | “I would have stayed / if you had asked” | Speed, overflow, or a surprise at the edge
+End-stopped line | A pause at the line end | “The door was shut.” | Control or finality
+Caesura | A pause inside a line | ‘Speak of me as I am. Nothing extenuate’ (5.2) | Doubt, shock or weight
+Free verse | No fixed rhyme or beat | Many modern poems | Sounds like thought or talk
+Speaker | The voice in a poem | Not the same as the poet | Lets a poet play a part
+Tone | The speaker’s attitude | Wry, tender, bitter | Tells us how to take the words
+Mood | The feeling left in the reader | Uneasy, peaceful | The poem’s effect as a whole
+Elegy | A poem of mourning | A poem for a lost friend | Turns grief into form
+# Persuading
+Ethos | “Trust me” | ‘I have never spoken at one of these before’ | Makes the speaker believable
+Logos | “Think about it” | Figures, reasons, evidence | Makes the case seem reasonable
+Pathos | “Feel this” | One child’s story | Makes the reader care
+Anaphora | Same words at the start of several parts | “We waited. We asked. We waited again.” | Builds rhythm and pressure
+Epistrophe | Same words at the end of several parts | “They promised nothing, did nothing, gave nothing.” | Hammers the last word home
+Rule of three | Three items together | “Late, wet and happy” | Feels complete and memorable
+Antithesis | Opposites in a balanced pattern | “Easy to close, hard to reopen” | Makes a choice look clear
+Asyndeton | A list with no “and” | “He came, he looked, he left” | Speed, or a sense that there is more
+Polysyndeton | A list with many “and”s | “And the rent and the bills and the dog” | Piles up until it feels too much
+Climax | Ideas in rising order | From one street to the whole country | Leads us up to the main point
+Rhetorical question | A question with an obvious answer | “Is that fair?” | Makes the reader supply the answer
+Hypophora | Asks a question, then answers it | “Why stay? Because it is ours.” | Leads the reader by the hand
+Direct address | Speaks to “you” | “You have done it too.” | Hard to stand outside the argument
+Inclusive “we” | Puts writer and reader together | “We all know that feeling.” | Turns readers into allies
+Imperative | A command | “Look again.” | Energy and authority
+Anecdote | A short personal story | A nephew who finds a river | Makes an idea human
+Procatalepsis | Answers an objection early | “You may say that it costs too much.” | Looks fair and disarms critics
+Emotive language | Words chosen for feeling | “Abandoned” instead of “left” | Steers our reaction
+Register | How formal the language is | “Purchase”, “buy”, “grab” | Sets the distance from the reader
+Satire | Humour that criticises | Praising a silly rule too much | Makes the target look foolish
+Minor sentence | A sentence with no main verb | “Three passengers.” | A punch, or a natural speaking voice
+# Plays and novels
+Soliloquy | A character thinks aloud, alone | Iago at the end of 1.3 | Lets us into a mind and makes us share secrets
+Aside | A remark others on stage don’t hear | Iago watching Cassio in 2.1 | Makes us partners in the plan
+Dramatic irony | We know more than the characters | “Honest Iago” | Tension, pity or dread
+Tragic hero | A great person who falls | Othello | Makes the fall matter
+Hamartia | The error or flaw behind the fall | Othello’s trust in the wrong man | Asks how far he is to blame
+Hubris | Too much pride | A hero who won’t listen | Warns us before the fall
+Peripeteia | The sudden turn of fortune | The temptation in 3.3 | The point of no return
+Anagnorisis | The moment of realising the truth | Othello after the murder (5.2) | Understanding comes too late
+Catharsis | The release of pity and fear | The end of 5.2 | Leaves us shaken and clearer
+Foil | A character who shows up another by contrast | Emilia beside Desdemona | Sharpens our view of both
+Foreshadowing | A hint of what is to come | ‘She has deceived her father, and may thee.’ (1.3) | Makes the ending feel prepared
+Blank verse | Unrhymed iambic pentameter | Othello’s speeches to the Senate | Dignity and control
+Bildungsroman | A novel of growing up | Margaret’s story | Makes change the main event
+Condition-of-England novel | A novel about social problems | *North and South* | Asks readers to care and to act
+Omniscient narrator | A narrator who knows every mind | Gaskell’s narrator | Shows both sides of a quarrel
+Free indirect style | Narration that slips into a character’s thoughts | Thornton’s feelings after the proposal | We hear private feeling without “he thought”
+Dialect | Regional speech on the page | ‘North an’ South have each getten their own troubles.’ (Ch. 37) | Gives a place and a class its own voice
+Epigraph | A short quote before a chapter | Verses at the head of Gaskell’s chapters | Sets the mood in advance
+# Critical lenses
+Feminist reading | Asks who has power between men and women | Who gets to speak in 5.2? | Shows what the story takes for granted
+Marxist reading | Asks who owns, works and profits | Masters and “hands” | Brings class into view
+Postcolonial reading | Asks who is made an outsider, and why | Who calls Othello “the Moor”? | Questions the insiders’ version
+Othering | Treating a group as “not like us” | ‘Such a thing as thou’ (1.2) | Names how exclusion works
