@@ -2,7 +2,7 @@
 const $ = s => document.querySelector(s), main = $('#main');
 const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
 const KEY = 'english-course', GAPS = [3, 7, 14, 30], TEXT = {o: 'Othello', n: 'North and South'};
-const S = {done: {}, at: {}, sch: {}, ex: [], draft: {}};
+const S = {done: {}, at: {}, sch: {}, ex: [], draft: {}, seen: {}};
 try { Object.assign(S, JSON.parse(localStorage.getItem(KEY)) || {}); } catch {}
 let full = false; // storage refused a write
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); full = false; } catch { full = true; } };
@@ -31,7 +31,8 @@ const of = t => D.lessons.filter(l => l.topic === t), nDone = t => of(t).filter(
 const I = {
   close: '<path d="M6 6l12 12M18 6L6 18"/>', back: '<path d="M15 5l-7 7 7 7"/>', half: '<circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/>',
   learn: '<path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zM12 6v14"/>', practise: '<rect x="3" y="7" width="14" height="14" rx="3"/><path d="M8 3h10a3 3 0 0 1 3 3v10"/>',
-  exam: '<path d="M4 20l1-5L16 4l4 4L9 19zM13.5 6.5l4 4"/>', look: '<circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5 5"/>'};
+  exam: '<path d="M4 20l1-5L16 4l4 4L9 19zM13.5 6.5l4 4"/>', look: '<circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5 5"/>',
+  videos: '<rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9v6l5-3z"/>'};
 const svg = (d, c = '', b = '0 0 24 24') => `<svg viewBox="${b}" class="${c}" aria-hidden="true">${d}</svg>`;
 const ring = (n, t) => svg(`<circle cx="20" cy="20" r="17"/>${n ? `<circle class="v" cx="20" cy="20" r="17" transform="rotate(-90 20 20)" stroke-dasharray="${107 * n / t} 107"/>` : ''}${n === t ? '<path d="M13 20.5l5 5 9-10"/>' : ''}`, 'ring', '0 0 40 40');
 const bar = (n, t, label) => `<div class="bar" role="progressbar" aria-label="${label}" aria-valuemin="0" aria-valuemax="${t}" aria-valuenow="${n}"><i style="width:${t ? n / t * 100 : 0}%"></i></div>`;
@@ -94,15 +95,25 @@ function draw() {
   const p = stack.at(-1);
   document.body.className = p && (p.is === 'run' || p.is === 'mark') ? 'full' : '';
   $('#tabs').hidden = !!p;
-  $('#tabs').innerHTML = [['learn', 'Learn'], ['practise', 'Practise'], ['exam', 'Exam'], ['look', 'Look up']].map(([k, n]) => `<button data-tab="${k}" ${k === tab ? 'aria-current="page"' : ''}>${svg(I[k])}${n}</button>`).join('');
+  $('#tabs').innerHTML = [['learn', 'Learn'], ['practise', 'Practise'], ['exam', 'Exam'], ['look', 'Look up'], ['videos', 'Videos']].map(([k, n]) => `<button data-tab="${k}" ${k === tab ? 'aria-current="page"' : ''}>${svg(I[k])}${n}</button>`).join('');
   (p ? PAGE[p.is] : TAB[tab])(p); tick();
 }
 const title = t => `<div class="top"><h1>${t}</h1><button class="ic" data-a="mode" aria-label="Switch between light and dark">${svg(I.half)}</button></div>${full ? '<p class="warn">This phone would not save your progress. Check that you are not in private browsing.</p>' : ''}`;
+
+/* ---- Videos: each lesson's film, in the lesson and in a tab of its own. Watched means the last tenth was reached. */
+const video = l => `<div class="vid"><video data-vid="${l.id}" controls playsinline preload="none" poster="v/${l.id}.jpg" src="v/${l.id}.mp4" aria-label="Video: ${esc(l.title)}"><track kind="captions" srclang="en" label="English" src="v/${l.id}.vtt"></video><p class="note">Video, ${D.vids[l.id]} min. It needs an internet connection. <a href="v/${l.id}.mp4" download="${l.id}.mp4">Save the video</a> to watch it offline.</p></div>`;
+const FILMS = D.lessons.filter(l => D.vids[l.id]);
+document.addEventListener('timeupdate', e => { const v = e.target, id = v.dataset.vid; if (id && !S.seen[id] && v.currentTime > v.duration * .9) { S.seen[id] = 1; save(); } }, true);
 
 /* ---- Learn */
 const next = () => D.lessons.find(l => S.at[l.id] && !S.done[l.id]) || D.lessons.find(l => !S.done[l.id]);
 const standalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone;
 const TAB = {
+  videos() {
+    const n = FILMS.filter(l => S.seen[l.id]).length, l = FILMS.find(l => !S.seen[l.id]);
+    main.innerHTML = title('Video lessons') + `<p class="note">${n} of ${FILMS.length} watched. The videos need an internet connection. To watch one without internet, open it first and save it to your phone.</p>${l ? `<button class="btn pri" data-video="${l.id}">${n ? 'Next' : 'First'}: ${esc(l.title)}</button>` : ''}`
+      + TOPICS.map(([t, name]) => [name, FILMS.filter(l => l.topic === t)]).filter(([, a]) => a.length).map(([name, a]) => `<h2 class="sec">${name}</h2><div class="list">${a.map(l => `<button data-video="${l.id}">${ring(+!!S.seen[l.id], 1)}<span class="g"><b>${esc(l.title)}</b>${S.seen[l.id] ? '<span class="note">Watched</span>' : ''}</span><span class="cnt">${D.vids[l.id]}</span></button>`).join('')}</div>`).join('');
+  },
   learn() {
     const l = next();
     main.innerHTML = title('English from zero') + (l ? `<section class="hero">${svg(ART[l.topic], 'art', '0 0 120 90')}<p class="note">${TNAME[l.topic]} · ${l.mins} min</p><h2>${esc(l.title)}</h2><button class="btn" data-lesson="${l.id}">${S.at[l.id] ? 'Continue' : 'Start'}</button></section>`
@@ -190,6 +201,7 @@ const PAGE = {
     if (e.r?.[0] === 's' && /^s\d+$/.test(e.r)) {
       const s = l.steps[+e.r.slice(1)];
       body = `<p class="kick">${KICK[s.k]}</p>${s.k === 'bad' ? `<div class="warn"><h2>${inl(s.h)}</h2>${md(s.t)}</div>` : `<h1 style="font-size:30px">${inl(s.h)}</h1><div class="big">${md(s.t)}</div>`}`;
+      if (e.r === 's0' && D.vids[l.id]) body = video(l) + body;
       foot = `<button class="btn pri" data-a="on">Continue</button>`;
     } else if (isCard(e)) {
       const c = CARD[e.r], shown = p.shown;
@@ -205,7 +217,11 @@ const PAGE = {
     main.innerHTML = `<div class="run"><div class="top"><button class="ic" data-a="back" aria-label="Close">${svg(I.close)}</button>${bar(p.i, p.list.length, 'Progress')}</div><div class="body">${body}</div>${foot || p.i && p.run === 'lesson' ? `<div class="foot">${p.i && p.run === 'lesson' ? '<button class="btn" data-a="prev">Back</button>' : ''}${foot}</div>` : ''}</div>`;
   },
   topic(p) {
-    main.innerHTML = head(TNAME[p.id]) + `<div class="list">${of(p.id).map((l, i) => `<button data-lesson="${l.id}">${ring(+!!S.done[l.id], 1)}<span class="g"><b>${i + 1}. ${esc(l.title)}</b><span class="note">${l.mins} min${S.at[l.id] ? ' · started' : S.done[l.id] ? ' · done' : ''}</span></span></button>`).join('')}</div>`;
+    main.innerHTML = head(TNAME[p.id]) + `<div class="list">${of(p.id).map((l, i) => `<button data-lesson="${l.id}">${ring(+!!S.done[l.id], 1)}<span class="g"><b>${i + 1}. ${esc(l.title)}</b><span class="note">${l.mins} min${D.vids[l.id] ? ' · video' : ''}${S.at[l.id] ? ' · started' : S.done[l.id] ? ' · done' : ''}</span></span></button>`).join('')}</div>`;
+  },
+  video(p) {
+    const l = LESSON[p.id], nxt = FILMS[FILMS.indexOf(l) + 1];
+    main.innerHTML = head(l.title, TNAME[l.topic]) + video(l) + `<button class="btn" data-lesson="${l.id}">Open the lesson</button>${nxt ? `<button class="btn pri" data-video="${nxt.id}" data-replace="1">Next video: ${esc(nxt.title)}</button>` : ''}`;
   },
   workedlist(p) {
     main.innerHTML = head('Worked answers', {p1: 'Part 1', p2: 'Part 2', p3: 'Part 3'}[p.id]) + `<div class="list">${D.worked.filter(w => w.part === p.id).map(w => `<button data-w="${w.id}"><span class="g"><b>${esc(w.title)}</b><span class="note">${esc(w.src)}</span></span></button>`).join('')}</div>`;
@@ -304,6 +320,7 @@ document.addEventListener('click', ev => {
   if (d.tab) { tab = d.tab; draw(); scrollTo(0, 0); }
   else if (d.a) DO[d.a](p);
   else if (d.lesson) startLesson(d.lesson, d.replace);
+  else if (d.video) open({is: 'video', id: d.video}, d.replace);
   else if (d.topic) open({is: 'topic', id: d.topic});
   else if (d.go) go(d.go);
   else if (d.opt) { const e = p.list[p.i]; if (e.a != null) return; const q = mc(e); e.a = +d.opt; answered(p, e, e.a === q.right); keepPlace(p); draw(); const w = $('.why'); w.scrollIntoView({block: 'nearest'}); $('[data-a=on]').focus({preventScroll: true}); }

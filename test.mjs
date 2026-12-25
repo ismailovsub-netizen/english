@@ -6,6 +6,7 @@ import assert from 'node:assert';
 const {chromium} = createRequire(import.meta.url)('playwright');
 const MIME = {html: 'text/html', js: 'text/javascript', css: 'text/css', png: 'image/png', webmanifest: 'application/manifest+json'};
 const srv = http.createServer((q, r) => { // served under /english/, as on GitHub Pages
+  if (q.url.startsWith('/english/v/')) return r.writeHead(200, {'content-type': 'image/png'}).end(readFileSync('site/icon-180.png')); // the videos are only on gh-pages
   const f = 'site/' + (q.url.split('?')[0].replace(/^\/english\//, '') || 'index.html');
   if (!q.url.startsWith('/english/') || !existsSync(f)) return r.writeHead(404).end();
   r.writeHead(200, {'content-type': MIME[f.split('.').pop()] || 'text/plain'}).end(readFileSync(f));
@@ -26,7 +27,7 @@ const pickOpt = async (p, right) => { // choose the right or a wrong answer of t
 
 const [p, c] = await mk();
 const tab = n => p.locator('#tabs button', {hasText: n}).click();
-await p.click('.hero .btn');
+await p.click('.hero .btn'); assert.equal(await p.locator('video').getAttribute('src'), 'v/exam-1.mp4'); await shot(p, 'video');
 for (const _ of D.lessons[0].steps) await p.click('[data-a=on]');
 await pickOpt(p, false); assert.equal(await p.locator('.why b').first().textContent(), 'Not quite'); await shot(p, 'question');
 await p.click('[data-a=on]');
@@ -67,6 +68,12 @@ await p.click('[data-a=any3]'); assert.match(await p.locator('main').innerText()
   assert.equal((await state(o)).done['exam-1'], 1); assert.equal(await o.evaluate(() => due().length), 1); await oc.close();
 }
 
+await tab('Videos'); assert.equal(await p.locator('main h1').textContent(), 'Video lessons'); assert.equal(await p.locator('.list [data-video]').count(), Object.keys(D.vids).length); await shot(p, 'videos');
+await p.click('.list [data-video=oth-3]'); assert.equal(await p.locator('video').getAttribute('src'), 'v/oth-3.mp4'); await shot(p, 'video-page');
+const at = t => p.evaluate(t => { const v = document.querySelector('video'); for (const [k, x] of [['duration', 100], ['currentTime', t]]) Object.defineProperty(v, k, {value: x, configurable: true}); v.dispatchEvent(new Event('timeupdate')); }, t);
+await at(50); assert.equal((await state(p)).seen['oth-3'], undefined); await at(95); assert.equal((await state(p)).seen['oth-3'], 1);
+await p.click('text=Next video'); assert.equal(await p.locator('video').getAttribute('src'), 'v/oth-4.mp4'); await p.click('[data-a=back]'); assert.match(await p.locator('.list [data-video=oth-3]').innerText(), /Watched/);
+
 await tab('Look up'); await p.fill('#find', 'handkerchief'); await shot(p, 'look'); assert(await p.locator('#list details').count() > 0);
 await p.fill('#find', 'zzzz'); assert.match(await p.locator('#count').textContent(), /Nothing/); await p.fill('#find', '');
 for (const k of ['terms', 'words', 'plot', 'people', 'facts', 'lenses', 'essays']) { await p.click(`[data-sec=${k}]`); assert(await p.locator('#list > *').count(), k); }
@@ -83,12 +90,12 @@ for (const [w, colorScheme] of [[360, 'dark'], [402, 'light']]) {
   const [q] = await mk({viewport: {width: w, height: 780}, colorScheme});
   const bad = await q.evaluate(() => {
     const out = [], chk = n => { if (document.documentElement.scrollWidth > innerWidth) out.push('wide: ' + n); for (const e of document.querySelectorAll('button,summary,select')) if (e.offsetParent && e.getBoundingClientRect().height < 43.5) out.push('small: ' + n + ' ' + e.outerHTML.slice(0, 80)); if (/undefined|\[object|NaN|\*\*|\[\[|(^|\n)@\w|;;/.test(main.innerText)) out.push('text: ' + n); for (const s of document.querySelectorAll('figure svg')) { const v = s.getBoundingClientRect(); for (const x of s.querySelectorAll('text')) { const r = x.getBoundingClientRect(); if (r.left < v.left - 1 || r.right > v.right + 1 || r.bottom > v.bottom + 2) out.push('drawing: ' + n + ' ' + x.textContent); } } };
-    for (const t of ['learn', 'practise', 'exam', 'look']) { tab = t; stack = []; draw(); chk(t); }
+    for (const t of ['learn', 'practise', 'exam', 'videos', 'look']) { tab = t; stack = []; draw(); chk(t); }
     for (const k in SEC) { F.k = k; F.all = true; list(); document.querySelectorAll('details').forEach(d => d.open = true); chk(k); }
     const go1 = (p, n) => { stack = [p]; draw(); chk(n); };
     for (const l of D.lessons) [...l.steps.map((_, i) => 's' + i), ...l.qs.map(q => q.id)].forEach(r => go1({is: 'run', run: 'lesson', id: l.id, i: 0, list: [{r}]}, l.id + ' ' + r));
     for (const c of D.cards) for (const shown of [0, 1]) go1({is: 'run', run: 'practice', i: 0, shown, list: [{r: c.id}]}, c.id);
-    for (const [t] of TOPICS) go1({is: 'topic', id: t}, t);
+    for (const [t] of TOPICS) go1({is: 'topic', id: t}, t); for (const l of FILMS) go1({is: 'video', id: l.id}, 'video ' + l.id);
     for (const e of [...D.exams, ...D.questions]) { go1({is: 'exam', e: examFor(e.id)}, e.id); go1({is: 'mark', e: examFor(e.id), got: []}, e.id); }
     for (const e of D.essays) go1({is: 'essay', id: e.id}, e.id);
     for (const w of D.worked) go1({is: 'worked', id: w.id}, 'worked ' + w.id); for (const k of ['p1', 'p2', 'p3']) go1({is: 'workedlist', id: k}, k);
