@@ -30,11 +30,15 @@ for (const l of S('terms.txt').trim().split('\n')) {
   const [n, d, e, w] = l.split(' | '); assert(w, l); terms.push({n, d, e, w, g});
 }
 for (const l of S('words.txt').trim().split('\n')) { const [n, w] = l.split(' | '); assert(w, l); words.push({n, w}); }
-const D = {lessons, terms, words, cards: J('cards.json'), questions: J('questions.json'), essays: J('essays.json'), lenses: J('lenses.json'),
+const worked = S('worked.txt').split(/^## /m).slice(1).map(b => { const i = b.indexOf('\n'), [id, part, title, src] = b.slice(0, i).split(' | '); assert(src, id); return {id, part, title, src, text: b.slice(i + 1).trim()}; });
+const D = {lessons, worked, terms, words, cards: J('cards.json'), questions: J('questions.json'), essays: J('essays.json'), lenses: J('lenses.json'),
   plot: J('plot.json'), people: J('people.json'), facts: J('facts.json'), exams: J('exams.json'), scheme3: J('scheme3.json')};
 const ids = [...lessons.flatMap(l => [l.id, ...l.qs.map(q => q.id)]), ...D.cards.map(c => c.id), ...D.exams.map(e => e.id)];
 assert.equal(new Set(ids).size, ids.length, 'an id is used twice');
 for (const c of D.cards) assert(c.q.includes(c.z), c.id);
+// every drawing that a lesson names has to exist
+const FIG = Function(rd(new URL('site/figures.js', import.meta.url), 'utf8') + 'return FIG')();
+for (const l of lessons) for (const s of l.steps) for (const [, k, a] of s.t.matchAll(/^@(\w+) (.*)/gm)) assert(['flow', 'vs', 'bars', 'table'].includes(k) || k === 'fig' && FIG[a.trim()], `${l.id}: ${k} ${a}`);
 wr(new URL('site/data.js', import.meta.url), 'const D=' + JSON.stringify(D) + ';\n');
 
 const files = readdirSync(new URL('site/', import.meta.url)).filter(f => f !== 'sw.js' && f[0] !== '.').sort(), h = createHash('sha256');

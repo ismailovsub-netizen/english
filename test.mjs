@@ -27,7 +27,7 @@ const pickOpt = async (p, right) => { // choose the right or a wrong answer of t
 const [p, c] = await mk();
 const tab = n => p.locator('#tabs button', {hasText: n}).click();
 await p.click('.hero .btn');
-for (let i = 0; i < 5; i++) await p.click('[data-a=on]');
+for (const _ of D.lessons[0].steps) await p.click('[data-a=on]');
 await pickOpt(p, false); assert.equal(await p.locator('.why b').first().textContent(), 'Not quite'); await shot(p, 'question');
 await p.click('[data-a=on]');
 await p.reload(); await p.click('.hero .btn'); // resumes on question 2
@@ -58,6 +58,15 @@ await p.click('[data-short=thesis]'); await p.fill('#write', 'Both texts'); awai
 assert.equal((await state(p)).ex.length, 2);
 await p.click('[data-a=any3]'); assert.match(await p.locator('main').innerText(), /40 marks/); await p.click('[data-a=back]');
 
+// progress saved by the first version: a half-read lesson with fewer screens, and one stopped at a question
+{
+  const [o, oc] = await mk(), old = (n, qs, i) => ({i, list: [...Array.from({length: n}, (_, i) => ({r: 's' + i})), ...qs.map(r => ({r}))]});
+  await o.evaluate(v => { localStorage.setItem('english-course', JSON.stringify(v)); }, {done: {'exam-1': 1}, at: {'oth-4': old(5, ['oth-4-q1', 'oth-4-q2', 'oth-4-q3', 'oth-4-q4'], 2), 'oth-1': old(5, ['oth-1-q1', 'oth-1-q2', 'oth-1-q3'], 6)}, sch: {'exam-1-q1': {b: 2, d: 0}}, ex: [], draft: {}});
+  await o.reload(); await o.evaluate(() => startLesson('oth-1')); assert.equal(await o.locator('.run h2').last().textContent(), D.lessons.find(l => l.id === 'oth-1').qs[1].q.replace(/\*/g, ''));
+  await o.evaluate(() => { stack = []; startLesson('oth-4'); });
+  assert.equal((await state(o)).done['exam-1'], 1); assert.equal(await o.evaluate(() => due().length), 1); await oc.close();
+}
+
 await tab('Look up'); await p.fill('#find', 'handkerchief'); await shot(p, 'look'); assert(await p.locator('#list details').count() > 0);
 await p.fill('#find', 'zzzz'); assert.match(await p.locator('#count').textContent(), /Nothing/); await p.fill('#find', '');
 for (const k of ['terms', 'words', 'plot', 'people', 'facts', 'lenses', 'essays']) { await p.click(`[data-sec=${k}]`); assert(await p.locator('#list > *').count(), k); }
@@ -73,7 +82,7 @@ srv.listen(new URL(URL_).port);
 for (const [w, colorScheme] of [[360, 'dark'], [402, 'light']]) {
   const [q] = await mk({viewport: {width: w, height: 780}, colorScheme});
   const bad = await q.evaluate(() => {
-    const out = [], chk = n => { if (document.documentElement.scrollWidth > innerWidth) out.push('wide: ' + n); for (const e of document.querySelectorAll('button,summary,select')) if (e.offsetParent && e.getBoundingClientRect().height < 43.5) out.push('small: ' + n + ' ' + e.outerHTML.slice(0, 80)); if (/undefined|\[object|NaN|\*\*/.test(main.innerText)) out.push('text: ' + n); };
+    const out = [], chk = n => { if (document.documentElement.scrollWidth > innerWidth) out.push('wide: ' + n); for (const e of document.querySelectorAll('button,summary,select')) if (e.offsetParent && e.getBoundingClientRect().height < 43.5) out.push('small: ' + n + ' ' + e.outerHTML.slice(0, 80)); if (/undefined|\[object|NaN|\*\*|\[\[|(^|\n)@\w|;;/.test(main.innerText)) out.push('text: ' + n); for (const s of document.querySelectorAll('figure svg')) { const v = s.getBoundingClientRect(); for (const x of s.querySelectorAll('text')) { const r = x.getBoundingClientRect(); if (r.left < v.left - 1 || r.right > v.right + 1 || r.bottom > v.bottom + 2) out.push('drawing: ' + n + ' ' + x.textContent); } } };
     for (const t of ['learn', 'practise', 'exam', 'look']) { tab = t; stack = []; draw(); chk(t); }
     for (const k in SEC) { F.k = k; F.all = true; list(); document.querySelectorAll('details').forEach(d => d.open = true); chk(k); }
     const go1 = (p, n) => { stack = [p]; draw(); chk(n); };
@@ -82,6 +91,7 @@ for (const [w, colorScheme] of [[360, 'dark'], [402, 'light']]) {
     for (const [t] of TOPICS) go1({is: 'topic', id: t}, t);
     for (const e of [...D.exams, ...D.questions]) { go1({is: 'exam', e: examFor(e.id)}, e.id); go1({is: 'mark', e: examFor(e.id), got: []}, e.id); }
     for (const e of D.essays) go1({is: 'essay', id: e.id}, e.id);
+    for (const w of D.worked) go1({is: 'worked', id: w.id}, 'worked ' + w.id); for (const k of ['p1', 'p2', 'p3']) go1({is: 'workedlist', id: k}, k);
     for (const l of D.lenses) go1({is: 'lens', id: l.id}, l.id);
     return out;
   });

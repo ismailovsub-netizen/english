@@ -23,7 +23,7 @@ const ART = {
   ns: '<path d="M8 80h64V48L56 58V48L40 58V48L24 58V16H12v42M18 16c-4-8 6-8 4-14M92 80V54M92 66c-8 0-10-6-10-8 6 0 10 4 10 8zM92 70c8 0 10-6 10-8-6 0-10 4-10 8z"/><circle cx="92" cy="42" r="12"/><path d="M92 42c-5-4 1-10 5-5s-2 11-8 8"/>',
   bel: '<path d="M8 80V46l22-18 22 18v34zM68 80V46l22-18 22 18v34zM52 62h16M52 80h16M24 80V62h12v18M84 80V62h12v18"/>',
   p3: '<path d="M60 12v64M40 80h40M20 26h80M20 26L8 54h24zM100 26L88 54h24zM8 54c2 12 22 12 24 0M88 54c2 12 22 12 24 0"/>'};
-const TOPICS = [['exam', 'The exam', 'What it is and what it rewards'], ['craft', 'Essay basics', 'Reading, thesis, paragraphs, quotes'], ['p1', 'Part 1: two poems', 'Compare unseen poetry'],
+const TOPICS = [['exam', 'The exam', 'What it is and what it rewards'], ['craft', 'Essay basics', 'Reading, thesis, paragraphs, quotations'], ['p1', 'Part 1: two poems', 'Compare unseen poetry'],
   ['p2', 'Part 2: persuasion', 'Explain an unseen article or speech'], ['oth', 'Othello', 'Story, people, symbols, context'], ['ns', 'North and South', 'Story, people, symbols, context'],
   ['bel', 'Belonging', 'Nine kinds, across both texts'], ['p3', 'Part 3: the essay', 'Two set texts, one argument']];
 const TNAME = Object.fromEntries(TOPICS);
@@ -40,13 +40,28 @@ const bar = (n, t, label) => `<div class="bar" role="progressbar" aria-label="${
 const inl = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, (_, t) => `<em class="${t === 'Othello' ? 'o' : t === 'North and South' ? 'n' : ''}">${t}</em>`);
 const lines = s => esc(s).replace(/ \/ /g, '\n');
 const side = ref => /^Ch/.test(ref) ? 'n' : /^\d/.test(ref) ? 'o' : '';
+// Diagrams made of text, so they grow with the font: steps, two sides, bars and tables
+const cells = s => s.split(' | ').map(x => x.trim());
+const DIA = {
+  flow: s => `<ol class="flow">${cells(s).map(x => `<li>${inl(x)}</li>`).join('')}</ol>`,
+  vs: s => `<div class="vs">${cells(s).map(x => { const i = x.indexOf(':'); return `<div><b>${inl(x.slice(0, i))}</b><p>${inl(x.slice(i + 1).trim())}</p></div>`; }).join('')}</div>`,
+  bars: s => { const a = cells(s).map(x => x.split('=')), m = Math.max(...a.map(x => +x[1])); return `<div class="bars">${a.map(([n, v]) => `<div><span>${inl(n)}</span><i style="width:${v / m * 100}%"></i>${/\d/.test(n.replace(/Part \d/, '')) ? '' : `<b>${v} marks</b>`}</div>`).join('')}</div>`; },
+  table(s) { // two columns, or very short cells, fit a phone; anything wider becomes one block per row
+    const [h, ...rows] = s.split(' ;; ').map(x => x.split('|').map(y => y.trim()));
+    if (h.length < 3 || rows.flat().every(x => x.length < 15)) return `<table><thead><tr>${h.map(x => `<th scope="col">${inl(x)}</th>`).join('')}</tr></thead><tbody>${rows.map(w => `<tr>${w.map(x => `<td>${inl(x)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+    return `<div class="rows">${rows.map(w => `<div><b>${inl(w[0])}</b><dl>${w.slice(1).map((x, i) => x ? `<dt>${inl(h[i + 1])}</dt><dd>${inl(x)}</dd>` : '').join('')}</dl></div>`).join('')}</div>`;
+  },
+  fig(n) { const f = FIG[n.trim()]; return `<figure><svg viewBox="0 0 340 ${f.h}" role="img" aria-label="${esc(f.label)}">${f.body}</svg>${f.cap ? `<figcaption>${f.cap}</figcaption>` : ''}</figure>`; }};
 function md(t) {
   let out = '', li = '';
   const flush = () => { if (li) out += `<ul>${li}</ul>`; li = ''; };
   for (const l of t.split('\n')) {
     if (l.startsWith('- ')) { li += `<li>${inl(l.slice(2))}</li>`; continue; }
     flush();
-    if (l.startsWith('> ')) { const [q, r] = l.slice(2).split(' | '); out += `<blockquote class="${side(r)}">${lines(q)}<cite>${side(r) ? TEXT[side(r)] + ', ' : ''}${esc(r)}</cite></blockquote>`; }
+    const g = /^@(\w+) (.*)/.exec(l), lab = /^\[\[(.+?)\]\] (.*)/.exec(l);
+    if (g) out += DIA[g[1]](g[2]);
+    else if (lab) out += `<div class="ans"><b>${esc(lab[1])}</b><p>${inl(lab[2].replace(/\[\[(.+?)\]\] /g, '**[$1]** '))}</p></div>`;
+    else if (l.startsWith('> ')) { const [q, r] = l.slice(2).split(' | '); out += `<blockquote class="${side(r)}">${lines(q)}<cite>${side(r) ? TEXT[side(r)] + ', ' : ''}${esc(r)}</cite></blockquote>`; }
     else if (l.startsWith('x ')) out += `<div class="weak">${inl(l.slice(2))}</div>`;
     else if (l.startsWith('v ')) out += `<div class="good">${inl(l.slice(2))}</div>`;
     else out += `<p>${inl(l)}</p>`;
@@ -74,7 +89,7 @@ const scrolls = [];
 const open = (p, replace) => { if (replace) stack.pop(); else { scrolls.push(scrollY); history.pushState(0, ''); } stack.push(p); draw(); scrollTo(0, 0); main.focus({preventScroll: true}); };
 const back = () => history.back();
 addEventListener('popstate', () => { if (!stack.length) return; stack.pop(); draw(); scrollTo(0, scrolls.pop() || 0); });
-const head = (t, sub = '') => `<div class="top"><button class="ic" data-a="back" aria-label="Back">${svg(I.back)}</button><div style="flex:1">${sub ? `<p class="note">${esc(sub)}</p>` : ''}<h1 style="font-size:28px">${esc(t)}</h1></div></div>`;
+const head = (t, sub = '') => `<div class="top"><button class="ic" data-a="back" aria-label="Back">${svg(I.back)}</button><div style="flex:1">${sub ? `<p class="note">${esc(sub)}</p>` : ''}<h1 style="font-size:30px">${esc(t)}</h1></div></div>`;
 function draw() {
   const p = stack.at(-1);
   document.body.className = p && (p.is === 'run' || p.is === 'mark') ? 'full' : '';
@@ -93,7 +108,7 @@ const TAB = {
     main.innerHTML = title('English from zero') + (l ? `<section class="hero">${svg(ART[l.topic], 'art', '0 0 120 90')}<p class="note">${TNAME[l.topic]} · ${l.mins} min</p><h2>${esc(l.title)}</h2><button class="btn" data-lesson="${l.id}">${S.at[l.id] ? 'Continue' : 'Start'}</button></section>`
       : `<section class="hero">${svg(ART.p3, 'art', '0 0 120 90')}<h2>You have finished every lesson</h2><p class="note">Keep going with quotes that are due, and write a timed essay.</p><button class="btn" data-tab="exam">Go to Exam</button></section>`)
       + `<h2 class="sec">Topics</h2><div class="list">${TOPICS.map(([t, n, d]) => `<button data-topic="${t}">${ring(nDone(t), of(t).length)}<span class="g"><b>${n}</b><span class="note">${d}</span></span><span class="cnt">${nDone(t)} of ${of(t).length}</span></button>`).join('')}</div>`
-      + (standalone() ? '' : `<h2 class="sec">Put it on your Home Screen</h2><div class="card"><div class="md"><p><b>iPhone:</b> open this page in Safari, tap Share, then <b>Add to Home Screen</b>.</p><p><b>Android:</b> open the browser menu, then tap <b>Install app</b> or <b>Add to Home screen</b>.</p></div><p class="note">After that it works without internet. Your progress stays on this device, and the Home Screen app keeps its own, so install it before you start.</p></div>`);
+      + (standalone() ? '' : `<h2 class="sec">Put it on your Home Screen</h2><div class="card"><div class="md"><p><b>iPhone, in Chrome or Safari:</b> tap Share, then <b>Add to Home Screen</b>.</p><p><b>Android:</b> open the browser menu, then tap <b>Install app</b> or <b>Add to Home screen</b>.</p></div><p class="note">After that it works without internet. Your progress stays on this device, and the Home Screen app keeps its own, so install it before you start.</p></div>`);
   },
   practise() {
     const d = due().length, m = missed().length, met = D.cards.filter(c => S.sch[c.id]).length;
@@ -110,6 +125,7 @@ const TAB = {
     const P = n => D.exams.filter(e => e.part === n).map(e => item(e, e.hint)).join('');
     main.innerHTML = title('Exam') + `<p class="note">Write, then mark yourself point by point and compare with a model. All of these questions were written for this course.</p>
       <h2 class="sec">Five-minute warm-ups</h2><div class="list"><button data-short="thesis"><span class="g"><b>Write a thesis</b><span class="note">One or two sentences on both texts</span></span></button><button data-short="topic"><span class="g"><b>Write a topic sentence</b><span class="note">The first line of a comparative paragraph</span></span></button></div>
+      <h2 class="sec">Worked answers</h2><p class="note">Every step, from reading the task to the final answer.</p><div class="list">${[['p1', 'Part 1: two poems'], ['p2', 'Part 2: article or speech'], ['p3', 'Part 3: belonging, 2019 to 2026']].map(([k, n]) => `<button data-worked="${k}"><span class="g"><b>${n}</b></span><span class="cnt">${D.worked.filter(w => w.part === k).length}</span></button>`).join('')}</div>
       <h2 class="sec">Part 1: two poems</h2><div class="list">${P(1)}</div><h2 class="sec">Part 2: article or speech</h2><div class="list">${P(2)}</div>
       <h2 class="sec">Part 3: belonging</h2><button class="btn pri" data-a="any3">Pick a question for me</button>${D.lenses.map(l => `<div class="list"><details><summary><span class="g"><b>${esc(l.name)}</b></span><span class="cnt">${pl(D.questions.filter(q => q.t === l.id).length, 'question')}</span></summary>${''}<div class="list" style="border-radius:0">${D.questions.filter(q => q.t === l.id).map(q => item(q, ESSAY[q.id] ? 'Full model essay' : 'Model thesis and plan')).join('')}</div></details></div>`).join('')}`
       + (S.ex.length ? `<h2 class="sec">What you have written</h2><div class="list">${S.ex.map((e, i) => `<details><summary><span class="g"><b>${esc(e.name)}</b><span class="note">${date(e.t)}</span></span><span class="cnt">${e.max ? `${e.got}/${e.max}` : ''}</span></summary><div class="det"><p class="q">${esc(e.text) || 'You wrote this one on paper.'}</p><button class="btn" data-del="${i}">Delete</button></div></details>`).reverse().join('')}</div>` : '');
@@ -145,9 +161,12 @@ function list() {
 }
 
 /* ---- Lessons and practice share one runner. An entry is {r: reference, a: chosen option, o: option order, again} */
-const KICK = {pic: 'Picture it', idea: 'The real thing', ex: 'Worked example', bad: 'Common mistake'};
+const KICK = {pic: 'What it means', idea: 'In detail', ex: 'Worked example', bad: 'Common mistake'};
 function startLesson(id, replace) {
-  const l = LESSON[id], at = S.at[id];
+  const l = LESSON[id], at = S.at[id], n = at?.list?.filter(e => /^s\d+$/.test(e.r)).length;
+  if (at?.list && n !== l.steps.length) { // the lesson was rewritten since: keep the answers, restart the explanations
+    const i = at.i - n; at.list = [...l.steps.map((_, i) => ({r: 's' + i})), ...at.list.filter(e => !/^s\d+$/.test(e.r))]; at.i = i > 0 ? i + l.steps.length : 0;
+  }
   const list = at?.list || [...l.steps.map((_, i) => ({r: 's' + i})), ...l.qs.map(q => ({r: q.id}))];
   open({is: 'run', run: 'lesson', id, list, i: at?.i || 0}, replace);
 }
@@ -170,7 +189,7 @@ const PAGE = {
     let body, foot;
     if (e.r?.[0] === 's' && /^s\d+$/.test(e.r)) {
       const s = l.steps[+e.r.slice(1)];
-      body = `<p class="kick">${KICK[s.k]}</p>${s.k === 'bad' ? `<div class="warn"><h2>${inl(s.h)}</h2>${md(s.t)}</div>` : `<h1 style="font-size:28px">${inl(s.h)}</h1><div class="${s.k === 'pic' ? 'big' : ''}">${md(s.t)}</div>`}`;
+      body = `<p class="kick">${KICK[s.k]}</p>${s.k === 'bad' ? `<div class="warn"><h2>${inl(s.h)}</h2>${md(s.t)}</div>` : `<h1 style="font-size:30px">${inl(s.h)}</h1><div class="big">${md(s.t)}</div>`}`;
       foot = `<button class="btn pri" data-a="on">Continue</button>`;
     } else if (isCard(e)) {
       const c = CARD[e.r], shown = p.shown;
@@ -187,6 +206,14 @@ const PAGE = {
   },
   topic(p) {
     main.innerHTML = head(TNAME[p.id]) + `<div class="list">${of(p.id).map((l, i) => `<button data-lesson="${l.id}">${ring(+!!S.done[l.id], 1)}<span class="g"><b>${i + 1}. ${esc(l.title)}</b><span class="note">${l.mins} min${S.at[l.id] ? ' · started' : S.done[l.id] ? ' · done' : ''}</span></span></button>`).join('')}</div>`;
+  },
+  workedlist(p) {
+    main.innerHTML = head('Worked answers', {p1: 'Part 1', p2: 'Part 2', p3: 'Part 3'}[p.id]) + `<div class="list">${D.worked.filter(w => w.part === p.id).map(w => `<button data-w="${w.id}"><span class="g"><b>${esc(w.title)}</b><span class="note">${esc(w.src)}</span></span></button>`).join('')}</div>`;
+  },
+  worked(p) {
+    const w = D.worked.find(w => w.id === p.id), e = D.exams.find(e => e.id === p.id);
+    main.innerHTML = head('Worked answer', w.part.replace('p', 'Part ')) + `<h2>${esc(w.title)}</h2><p class="note">${esc(w.src)}</p>${e ? `<button class="btn pri" data-exam="${e.id}">Open the ${e.part === 1 ? 'poems' : 'text'}</button>` : ''}`
+      + w.text.split(/^### /m).filter(s => s.trim()).map((s, i) => { const at = s.indexOf('\n'), h = w.text.startsWith('### ') || i; return `<div class="card">${h ? `<h2>${esc(s.slice(0, at))}</h2>` : ''}${md(h ? s.slice(at + 1).trim() : s.trim())}</div>`; }).join('');
   },
   essay(p) {
     const e = ESSAY[p.id], part = t => t.replace(/ ?\[\[(.*?)\]\] ?/g, '\u0001$1\u0002'), f = t => esc(part(t)).replace(/\u0001(.*?)\u0002/g, ' <span class="tag">$1</span> ');
@@ -213,13 +240,13 @@ const PAGE = {
   mark(p) {
     const e = p.e, i = p.got.length;
     const [side, m, t, help] = e.points[i];
-    main.innerHTML = `<div class="run"><div class="top"><button class="ic" data-a="back" aria-label="Close marking">${svg(I.close)}</button>${bar(i, e.points.length, 'Marking')}</div><div class="body"><p class="kick">${side === 'c' ? 'Content' : 'Expression'} · ${pl(m, 'mark')}</p><h1 style="font-size:28px">${esc(t)}</h1><p>${esc(help)}</p>${S.draft[e.id] ? `<details class="card"><summary><b>Show my answer</b></summary><p class="q">${esc(S.draft[e.id])}</p></details>` : ''}</div><div class="foot" style="flex-direction:column"><button class="btn pri" data-got="1">Yes, throughout</button><div class="row"><button class="btn" data-got="0.5">Partly</button><button class="btn" data-got="0">Not yet</button></div></div></div>`;
+    main.innerHTML = `<div class="run"><div class="top"><button class="ic" data-a="back" aria-label="Close marking">${svg(I.close)}</button>${bar(i, e.points.length, 'Marking')}</div><div class="body"><p class="kick">${side === 'c' ? 'Content' : 'Expression'} · ${pl(m, 'mark')}</p><h1 style="font-size:30px">${esc(t)}</h1><p>${esc(help)}</p>${S.draft[e.id] ? `<details class="card"><summary><b>Show my answer</b></summary><p class="q">${esc(S.draft[e.id])}</p></details>` : ''}</div><div class="foot" style="flex-direction:column"><button class="btn pri" data-got="1">Yes, throughout</button><div class="row"><button class="btn" data-got="0.5">Partly</button><button class="btn" data-got="0">Not yet</button></div></div></div>`;
   }};
 function finish(p) {
   const qs = p.list.filter(e => !e.again && !/^s\d+$/.test(e.r || '')), ids = new Set(p.list.filter(e => e.again).map(e => e.r || e.gen)), ok = qs.filter(e => !ids.has(e.r || e.gen)).length;
   let nxt;
   if (p.run === 'lesson') { S.done[p.id] = 1; delete S.at[p.id]; save(); nxt = D.lessons[D.lessons.indexOf(LESSON[p.id]) + 1]; }
-  main.innerHTML = `<div class="run"><div class="mid"><div class="score">${ok}/${qs.length}</div><h1 style="font-size:28px">${p.run === 'lesson' ? 'Lesson done' : esc(p.name)}</h1><p class="note">right first time. ${qs.some(e => e.r) ? 'What you missed comes back tomorrow; the rest returns in a few days.' : ''}</p></div><div class="foot">${nxt ? `<button class="btn" data-a="back">Close</button><button class="btn pri" data-lesson="${nxt.id}" data-replace="1">Next lesson</button>` : '<button class="btn pri" data-a="back">Done</button>'}</div></div>`;
+  main.innerHTML = `<div class="run"><div class="mid"><div class="score">${ok}/${qs.length}</div><h1 style="font-size:30px">${p.run === 'lesson' ? 'Lesson done' : esc(p.name)}</h1><p class="note">right first time. ${qs.some(e => e.r) ? 'What you missed comes back tomorrow; the rest returns in a few days.' : ''}</p></div><div class="foot">${nxt ? `<button class="btn" data-a="back">Close</button><button class="btn pri" data-lesson="${nxt.id}" data-replace="1">Next lesson</button>` : '<button class="btn pri" data-a="back">Done</button>'}</div></div>`;
 }
 
 /* ---- Exam */
@@ -230,7 +257,7 @@ PAGE.result = p => {
   const weak = e.points.filter((_, i) => p.got[i] < 1).map(q => q[2]), q = QS[e.id], l = q && LENS[q.t];
   main.innerHTML = head('Your mark', e.name) + `<div class="card"><div class="score">${c + x}/${e.max}</div><p>Content ${c}/${e.max / 2}, expression ${x}/${e.max / 2}</p><p class="note">This is your own estimate. Show the answer to your teacher for a real mark.</p></div>
     ${weak.length ? `<div class="card"><h2>Work on these next</h2><div class="md"><ul>${weak.map(w => `<li>${esc(w)}</li>`).join('')}</ul></div></div>` : ''}
-    ${e.model ? `<h2 class="sec">Parts of a model answer</h2>${e.model.map(([h, t]) => `<div class="card"><h2>${h}</h2><div class="prose"><p>${esc(t)}</p></div></div>`).join('')}` : `<div class="card"><h2>A model thesis</h2><p class="q">${esc(q.thesis)}</p></div><div class="list"><button data-lens="${l.id}"><span class="g"><b>Ideas and a plan</b><span class="note">${esc(l.name)}</span></span></button>${ESSAY[e.id] ? `<button data-essay="${e.id}"><span class="g"><b>Read the full model essay</b></span></button>` : ''}</div>`}`;
+    ${D.worked.some(w => w.id === e.id) ? `<button class="btn pri" data-w="${e.id}">Read the full worked answer</button>` : ''}${e.model ? `<h2 class="sec">Parts of a model answer</h2>${e.model.map(([h, t]) => `<div class="card"><h2>${h}</h2><div class="prose"><p>${esc(t)}</p></div></div>`).join('')}` : `<div class="card"><h2>A model thesis</h2><p class="q">${esc(q.thesis)}</p></div><div class="list"><button data-lens="${l.id}"><span class="g"><b>Ideas and a plan</b><span class="note">${esc(l.name)}</span></span></button>${ESSAY[e.id] ? `<button data-essay="${e.id}"><span class="g"><b>Read the full model essay</b></span></button>` : ''}</div>`}`;
 };
 const left = (id, mins) => S.timer?.id === id ? Math.max(0, S.timer.end ? Math.ceil((S.timer.end - Date.now()) / 1000) : S.timer.left) : mins * 60;
 const clock = (id, mins) => `<div class="row" style="align-items:center"><span class="time" id="time" data-id="${id}" data-m="${mins}"></span><button class="btn" id="clock" data-a="clock"></button></div>`;
@@ -283,6 +310,8 @@ document.addEventListener('click', ev => {
   else if (d.exam) open({is: 'exam', e: examFor(d.exam)});
   else if (d.short) open({is: 'short', k: d.short, q: shortQ(d.short)});
   else if (d.got) { p.got.push(+d.got); if (p.got.length === p.e.points.length) p.is = 'result'; moved(); }
+  else if (d.worked) open({is: 'workedlist', id: d.worked});
+  else if (d.w) open({is: 'worked', id: d.w});
   else if (d.essay) open({is: 'essay', id: d.essay});
   else if (d.lens) open({is: 'lens', id: d.lens});
   else if (d.sec) { F.k = d.sec; F.all = false; list(); }
