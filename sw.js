@@ -1,4 +1,4 @@
-const CACHE = 'english-ce2817f8f4', FILES = ["./","app.js","data.js","figures.js","icon-180.png","icon-192.png","icon-512.png","icon-maskable.png","index.html","manifest.webmanifest","style.css"];
+const CACHE = 'english-50ccd2f8a5', FILES = ["./","app.js","data.js","figures.js","icon-180.png","icon-192.png","icon-512.png","icon-maskable.png","index.html","manifest.webmanifest","style.css"];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, {cache: 'reload'})))).then(() => self.skipWaiting())));
 // Other subject apps share this origin, so only this app's old caches are deleted.
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('english-') && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())));
