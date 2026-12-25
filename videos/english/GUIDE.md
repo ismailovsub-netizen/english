@@ -9,4 +9,5 @@ Start a lesson with `// use english/icons.js` and `// use english/english.js` (a
 - `flow(c, items)`, `row(c, y, items)`, `col3(c, items)`: boxes in a column with arrows, in a row, in a list. `mistake(icon, voice, bad, voice, good)`: the common mistake scene. `art('icon:b', ...)`: a row of icons.
 - Icons are Lucide (ISC). Add one with `node english/make-icons.mjs <lucide-static>/icons <names>`.
 - Voice: `❝…❞` and `«…»` in a line are read by a second voice (British, male and female). `IPA` in `tts.py` holds the phonetic spelling of names the voice gets wrong.
+- When the female voice blurs a short quotation, render with `QUOTE_F=bf_isabella` (used for `oth-7`).
 - Do not put a template string inside another in a lesson script, because the kit reads them as raw text. For a free path on a canvas use `c.path`.
