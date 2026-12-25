@@ -1,0 +1,143 @@
+# Imagery and word choice
+Simile | A comparison that uses “like” or “as”. The two things stay separate. | ‘Like strings of broken lyres’ (Hardy, 6): tangled stems are compared with the strings of a broken instrument. | It directs the reader to the shared qualities. Here: broken, silent, once able to make music.
+Metaphor | A statement that one thing is another, without “like” or “as”. | ‘mind-forg’d manacles’ (Blake, 8): ways of thinking are called chains. | The two things are treated as the same, so the claim is stronger than in a simile. Here: people are held prisoner by their own beliefs.
+Extended metaphor | One metaphor continued through several lines or a whole text. | Hardy's land is a ‘corpse’ (10), the clouds are its ‘crypt’ (11) and the wind is its ‘death-lament’ (12). | Each new detail adds to the same picture, so the whole scene is seen in one way.
+Personification | Human actions, feelings or body parts given to something that is not human. | ‘The river glideth at his own sweet will’ (Wordsworth, 12). | It gives the thing intention or feeling. Here the river seems free to choose.
+Pathetic fallacy | Weather or nature that matches a human emotion. | The violent storm that opens Act 2 of *Othello*, just before the marriage is attacked. | It makes a mood fill the whole setting, and it often warns of what is coming.
+Symbol | An object, place or action that stands for an idea and still exists in the story. | The handkerchief in *Othello* stands for faithful love. | It lets the writer show an abstract idea on stage or in a scene.
+Motif | An image, word or idea that returns several times. | Animals in *Othello*; hands in *North and South*. | Repetition shows that the idea matters, and changes in the motif show changes in the situation.
+Imagery | Language that makes the reader imagine something with the senses: sight, sound, smell, touch or taste. | ‘the smoky air’ (Ch. 5) | It makes a scene concrete, and the kind of image chosen shows an attitude to the subject.
+Connotation | What a word suggests, in addition to its dictionary meaning. The dictionary meaning is called the denotation. | “Home” and “house” can denote the same building. “Home” also suggests safety and belonging. | Most close analysis explains the connotations of one word.
+Semantic field | Several words from the same area of life, used near each other. | ‘corpse’, ‘crypt’ and ‘death-lament’ all belong to funerals. | The group creates a mood even if the subject is something else.
+Allusion | A brief reference to another text, person, myth or event. | Margaret compares Helstone with Tennyson's poems (Ch. 1). | It adds the meaning of the thing referred to. The reader must know it to understand fully.
+Hyperbole | Deliberate exaggeration. | A joke “index” that is said to match real science. | It can entertain, or show how strongly the writer feels.
+Understatement | Saying less than the situation deserves. | ‘It did them no harm.’ (Ch. 28), after three people of different beliefs pray together. | The small claim makes the reader notice how large the event is.
+Oxymoron | Two words with opposite meanings placed directly together. | ‘Marriage hearse’ (Blake, 16). | It shows two opposite things present at the same time: here a wedding and a death.
+Paradox | A statement that seems to contradict itself but contains a truth. | Othello says that custom has made the ‘flinty and steel couch of war’ his ‘bed of down’ (1.3). | The reader has to work out how both parts can be true: he is most comfortable at war.
+Irony | A difference between what is said and what is meant, or between what is expected and what happens. | ‘Honest Iago’ (1.3): the least honest man in the play is trusted for honesty. | It makes the reader see a truth that the character does not see.
+Synecdoche | A part is used to name the whole. | ‘hands’ for factory workers (Ch. 15). | It can reduce a person to the one part that is useful.
+Metonymy | Something closely connected is used to name the thing itself. | ‘Palace walls’ (Blake, 12) for the rulers who live there. | It points at an institution without naming a person.
+Juxtaposition | Two different things placed near each other. | Chapters in Helstone are followed by chapters in Milton. | The difference between them becomes clearer.
+Euphemism | A mild expression used in place of a painful or rude one. | “Passed away” for “died”. | It shows what a speaker wants to avoid saying.
+Ambiguity | Words that have two or more possible meanings at once. | Desdemona's dying words, ‘my kind lord’ (5.2), may be sincere love or a last attempt to protect him. | It allows a second interpretation. Give both, then say which is more convincing.
+Allegory | A whole story in which the characters and events represent another set of events or ideas. | *Animal Farm* represents the Russian Revolution. | It comments on real events indirectly.
+Litotes | Understatement made by denying the opposite. | “Not bad” for “good”. | It sounds careful or dry.
+Transferred epithet | An adjective placed with a noun that it does not logically describe. | “A sleepless night”: the person is sleepless, not the night. | It spreads a person's feeling onto the surroundings.
+Pun | One word used for two meanings, or two words with the same sound. | “A grave man”, meaning serious and also dead. | It makes the reader hold both meanings at once.
+Apostrophe | Speaking directly to an absent person, an object or an idea. | ‘Dear God!’ (Wordsworth, 13). | It shows emotion strong enough to need an addressee.
+# Sound
+Alliteration | The same consonant sound at the start of words that are close together. | ‘growing gloom’ (Hardy, 24). | It joins the words together in the reader's attention and adds stress to them.
+Sibilance | Repeated “s”, “sh” or soft “c” sounds. | ‘surly sullen bell’ and ‘so sweet’ both use it, with opposite effects. | It can sound quiet and soothing, or like a hiss. The meaning of the line decides which.
+Plosives | The sounds b, p, d, t, g and k. Your mouth stops the air and then releases it suddenly. | ‘Blasts the new-born Infant’s tear, / And blights with plagues’ (Blake, 15–16). | They sound hard and abrupt, so they suit anger, violence or shock.
+Assonance | The same stressed vowel sound in nearby words, with different consonants. | “Slow and cold and alone”. | Long vowels take longer to say, so they slow the line. Short vowels make it quicker.
+Onomatopoeia | A word whose sound imitates the noise it names. | ‘The steam hissed.’ (Thomas, 5). | The reader hears the scene as well as picturing it.
+Full rhyme | The final sounds match exactly. | ‘street’ and ‘meet’ (Blake, 1 and 3). | It sounds complete and orderly.
+Half rhyme | Only part of the final sound matches, usually the consonant. | ‘Crumb’ and ‘Home’ (Dickinson, 14 and 16). | It sounds unfinished, so it suits doubt or unease.
+Rhythm | The pattern of stressed and unstressed syllables in a line. | “be-LOW, a-WAY”: weak, strong, weak, strong | A regular pattern can suggest calm, order or routine. A sudden change draws attention to a word.
+Iambic pentameter | A line of ten syllables in which a weak syllable is followed by a strong one five times. | ‘She loved me for the dangers I had passed’ (1.3) | It is close to the rhythm of English speech but more regular, so it sounds serious and controlled.
+Consonance | The same consonant sound repeated anywhere in nearby words, often at the end. | “The black clock struck.” | It gives a line a repeated texture without rhyme.
+Fricatives | Sounds such as f, v and th, made by pushing air through a narrow gap. | “The fog floated over the fields.” | They sound soft and continuous.
+Euphony | A combination of sounds that is pleasant and easy to say. | ‘Leap, plashless as they swim’ (Dickinson, 20). | It suits calm, beauty or ease.
+Cacophony | A combination of harsh sounds that is awkward to say. | ‘mind-forg’d manacles’ (Blake, 8). | It suits conflict or discomfort.
+Eye rhyme | The words look alike but sound different. | “love” and “move”. | It may be a sound change over time: some pairs rhymed when the poem was written.
+Internal rhyme | A rhyme inside one line. | “The light in the night went out.” | It speeds the line up and joins the two words.
+Rhyme scheme | The pattern of rhymes at the ends of lines. Give each new sound a new letter. | Blake's first stanza is ABAB: street, flow, meet, woe. | A regular scheme gives an impression of control. A break in the scheme shows where something changes.
+# Form, rhythm and speaker
+Stanza | A group of lines in a poem, separated from the next group by a space. | Blake’s “London” has four groups of four lines. | Equal groups suggest order. A group of a different length marks a change.
+Quatrain | A group of four lines, often with a rhyme pattern such as ABAB. | Blake’s “London” has four of them. | It can contain one complete stage of an argument.
+Couplet | Two lines together, usually with the same rhyme. | The last two lines of a Shakespearean sonnet | It often gives a conclusion or reverses the idea that came before.
+Sonnet | A poem of 14 lines, usually in iambic pentameter, with one important change of direction. | Rossetti’s “Remember” | Its short, fixed length suits one idea that is stated and then changed.
+Volta | The point where the argument, tone or subject of a poem changes. The name is Italian for “turn”. | ‘Yet if you should forget me for a while’ (Rossetti, 9). | The second part often corrects or answers the first. Finding the turn usually gives you the main idea.
+Enjambment | The sentence continues over the line end without a pause. | ‘fling his soul / Upon the growing gloom’ (Hardy, 23–24). | It carries the reader forward. The first word of the next line receives extra attention.
+End-stopped line | The line ends with a pause, usually shown by punctuation. | ‘Unwontedly. It was late June.’ (Thomas, 4). | Each line is a complete unit. It can sound controlled, final or halting.
+Caesura | A strong pause inside a line, often a full stop, dash or colon. | ‘The steam hissed. Someone cleared his throat.’ (Thomas, 5). | It interrupts the rhythm and separates two ideas or feelings.
+Free verse | Verse with no regular metre or rhyme scheme. | Much poetry since about 1900. | It can follow the movement of thought. Line breaks become more important, because nothing else decides where a line ends.
+Speaker | The voice that says the poem. The poet has created it, and it may have different opinions from the poet. | The man leaning on a gate in “The Darkling Thrush” | It lets the poet show an attitude without sharing it.
+Tone | The attitude of the writer or speaker to the subject or the audience. | Wry, bitter, tender or urgent | Name the first attitude, the later one and the place where it changes.
+Mood | The feeling that a text produces in the reader. | Uneasy, peaceful or hopeful | It can differ from the speaker’s attitude, and that difference is worth explaining.
+Elegy | A poem that mourns a death or a loss. | “The Darkling Thrush” has features of an elegy: it mourns a century. | It moves through grief and often looks for comfort.
+Iamb | One unstressed syllable, then one stressed. | be-LOW, a-WAY | The most common foot in English verse. It is close to ordinary speech.
+Trochee | One stressed syllable, then one unstressed. | TI-ger, WIN-ter | It starts with force, so it can sound insistent or commanding.
+Anapaest | Two unstressed syllables, then one stressed. | in-ter-RUPT | It moves quickly.
+Dactyl | One stressed syllable, then two unstressed. | MER-ri-ly | It also moves quickly, but each foot weakens at the end.
+Spondee | Two stressed syllables together. | “DEAD CALM” | It slows the line and gives weight to both words.
+Prose | Ordinary writing in sentences and paragraphs, not in lines of verse. | Iago often speaks prose to Roderigo. | In Shakespeare a change from verse to prose is a signal. Ask what has changed.
+Petrarchan sonnet | An octave (8 lines, ABBAABBA) and a sestet (6 lines, often CDCDCD or CDECDE). The turn is normally at line 9. | “Remember”; “Composed upon Westminster Bridge”. | The octave gives a situation or a problem. The sestet responds to it.
+Shakespearean sonnet | Three quatrains (ABAB CDCD EFEF) and a couplet (GG). | “Sonnet 71”. | The quatrains develop one idea in stages. The couplet gives a conclusion or reverses what came before.
+Ballad | A poem that tells a story, usually in quatrains with a strong rhythm. | “The Darkling Thrush” uses a similar rhythm. | It connects the poem with songs and shared stories.
+Lyric | A short poem that expresses the feelings of one speaker. | Most poems in the exam. | Attention falls on the speaker's state of mind.
+Ode | A serious poem that addresses and praises a subject. | Keats's “Ode to a Nightingale”. | It gives the subject importance.
+Dramatic monologue | A poem spoken by a character to a silent listener. | Browning's “My Last Duchess”. | The speaker reveals more about their own character than they intend.
+Refrain | A line or phrase repeated at intervals. | The repeated line at the end of each verse of a song. | Its meaning can change each time, because the lines before it have changed.
+First person | The speaker says “I” or “we”. | ‘I leant upon a coppice gate’ (Hardy, 1). | We know one person's experience from inside, with its limits.
+Second person | The poem or text says “you”. | ‘Better by far you should forget and smile’ (Rossetti, 13). | The reader can feel addressed, or overhears words meant for someone else.
+Third person | The speaker describes others as “he”, “she” or “they”. | Most narration in *North and South*. | It allows distance, and information that no character has.
+Metre | A rhythm that repeats regularly, named by the type and the number of its feet. | Four iambs in a line make iambic tetrameter. | Explain what the regular pattern suggests, or why it changes at one word.
+Octave and sestet | The first eight lines and the last six lines of a Petrarchan sonnet. | In Rossetti’s “Remember” they divide at line 9. | The first part gives a situation or problem; the second part answers or changes it.
+# Persuasion and structure
+Ethos | The writer gives reasons to trust them. | Personal experience, qualifications, fairness to the other side, admitting a fault. | The audience believes the message because it believes the person.
+Logos | The writer gives reasons to think that the claim is true. | Facts, statistics, examples, causes and effects, logical order. | The conclusion seems to follow from evidence.
+Pathos | The writer makes the audience feel something. | A story about one person, emotive words, humour, fear, guilt. | A person who feels something is more likely to act.
+Anaphora | The same words at the start of several sentences or clauses. | ‘It looks like Danny … It looks like the hands … It looks like the last face’ (“The last bus”). | Each example is added to the one before, so the evidence seems to grow.
+Epistrophe | The same words at the end of several sentences or clauses. | “They promised nothing, did nothing, gave nothing.” | The repeated word receives the most stress.
+Rule of three | Three words, phrases or examples in a row. | ‘muddy, late and unbearably proud’ (“Nobody gets lost any more”). | Three items seem complete, and the last one receives the most attention.
+Antithesis | Two opposite ideas placed in the same grammatical structure. | ‘pandemic lifelines into structural threats’ (McRedmond, 30–31). | The difference becomes very clear and easy to remember.
+Asyndeton | A list without “and”. | “He came, he looked, he left.” | It is quick, and it can suggest that the list is longer than what is written.
+Polysyndeton | A list with “and” between all the items. | “The rent and the bills and the school and the car.” | Each item gets separate weight, so the total seems heavy.
+Climax | Items arranged in order of increasing importance. | “It harms one street, one town, one country.” | The reader reaches the most important point last.
+Rhetorical question | A question asked to make a point. No reply is expected. | ‘Isn’t single-cause history out of fashion?’ (McRedmond, 37). | The reader supplies the answer that the writer wants, and so takes part in the argument.
+Hypophora | The writer asks a question and answers it. | “Why stay? Because it is ours.” | The writer controls both the question and the answer.
+Direct address | The writer speaks to “you”. | “You have done it too.” | The reader is included and cannot stay a neutral observer.
+Inclusive “we” | The writer uses “we” or “our” for the writer and the reader together. | “We have all done this.” | It suggests that both already agree or share the blame.
+Imperative | A verb form that gives an instruction. | ‘Walk until you are not sure.’ (“Nobody gets lost any more”). | It is direct, and it makes the next action clear.
+Anecdote | A short account of one real event, often personal. | A nephew switches off his phone and discovers a river. | One specific case is easier to imagine and remember than a general statement.
+Procatalepsis | Raising an objection before the reader can, and answering it. | “You will say that this is expensive.” | It removes the reader's reason to disagree.
+Emotive language | Words chosen because they cause a strong feeling. | “Abandoned” in place of “left”. | It influences the reader's judgement of a fact.
+Register | The level of formality. | “Purchase” is formal, “buy” is neutral, “grab” is informal. | An informal register reduces the distance from the reader. A sudden change of register attracts attention.
+Satire | Humour that criticises people or ideas. | Praising a foolish rule as if it were wise. | The target looks ridiculous without a direct attack.
+Minor sentence | A sentence without a main verb. | ‘Three passengers.’ (“The last bus”). | It sounds like speech, and it isolates one idea.
+Genre | The type of text. | Opinion column, feature article, speech, letter, diary, travel writing, biography. | Each genre has its own expectations. A speech must be understood at first hearing. A column may be personal and humorous.
+Audience | The people the text is written for. | Readers of a national newspaper; town councillors; parents. | The writer chooses examples and vocabulary that this group will accept.
+Purpose | What the writer wants the audience to think, feel or do after reading. | To persuade readers to eat out more often. | Every technique you discuss must be connected to this.
+Context | When and where the text appeared, and the events behind it. | A column about restaurants, written while many were closing. | It explains why the subject seemed urgent.
+Concession | Admitting that the other side is right about something. | ‘True. True again’ in the column on getting lost. | The writer seems fair, and the reader becomes more willing to listen.
+Antanagoge | Placing a positive point directly after a negative one, so that the negative seems smaller. | “It is slow, but it is safe.” | It admits a weakness and reduces its importance.
+Parallelism | Sentences or phrases with the same grammatical structure. | “We asked for time. We asked for money. We asked for help.” | The equal structure shows that the ideas are equal or connected.
+Superlative | The highest degree of an adjective: worst, greatest, most. | “The worst decision in ten years.” | It leaves no room for a middle position.
+Expert opinion | A quotation from a person with knowledge of the subject. | An academic or a business owner. | It supports the claim with someone else's authority.
+Statistic | A number used as evidence. | 150 closures in one quarter (McRedmond, 12). | It makes the claim seem measured. Ask what the number leaves out.
+Self-mockery | The writer laughs at their own behaviour. | ‘I am as tamed as you are.’ (“Nobody gets lost any more”). | It makes criticism of the reader easier to accept, because the writer shares the fault.
+Opening | The first sentences, also called the hook. | A question, a surprising fact, a joke, a scene. | It decides whether the reader continues, and it sets the tone.
+Shift | A change of subject, tone, time or person. | “But I have begun to wonder …” | It marks a new stage. Words such as but, so and now show you where.
+Circular structure | The ending returns to something from the beginning. | A nephew who does not know what the sun is for returns having explored without a phone. | The difference between the two moments shows what has changed.
+Delayed information | Something important is held back. | The river is named only in the last lines. | The reader keeps reading, and the final point receives more attention.
+Headline and subheadings | The title, and the smaller titles inside the text. | “Delivery apps are killing our restaurants”. | They state or exaggerate the claim before the argument begins.
+Ending | The last sentences. | An instruction, a warning, an image, a return to the start. | It is what the reader remembers. Always write about it.
+Short sentence | A sentence of a few words, often after long ones. | ‘That is me.’ (“The last bus”). | The change of length gives it force.
+Parenthesis | Extra information between brackets, dashes or commas. | ‘(it’s just dinner)’ (McRedmond, 11). | It often sounds like a private comment to the reader.
+Inversion | An unusual word order. | “Never have we needed it more.” | The word that comes first is stressed.
+Active and passive voice | In an active sentence the subject does the action. In a passive sentence the action is done to the subject. | Active: “The council closed the line.” Passive: “The line was closed.” | The passive can hide the person who is responsible.
+# Plays and novels
+Soliloquy | A speech in which a character is alone on stage and says their thoughts aloud. | Iago at the end of 1.3 | The audience learns the character’s real plans, which the other characters do not know.
+Aside | A short remark that the audience hears but the other characters on stage do not. | Iago while he watches Cassio in 2.1 | It shows what a character thinks at the same moment as what they pretend.
+Dramatic irony | The audience knows something important that a character does not know. | Othello calls Iago ‘honest’ (1.3), but we know that he lies. | It creates fear, pity or tension, because we see a mistake before the character does.
+Tragic hero | A person of high position who makes a serious error, loses everything and understands the truth too late. | Othello | The audience feels both respect and pity, because the fall is great and partly deserved.
+Hamartia | The serious error or weakness that leads to the fall of the main character in a tragedy. | Othello trusts Iago and not Desdemona. | It raises the question of how far the character is responsible.
+Hubris | Excessive pride that makes a character ignore a warning or a limit. | A ruler who refuses all advice | It prepares the audience for the character’s fall.
+Peripeteia | The point at which a character’s fortune changes suddenly from good to bad. | Act 3 Scene 3, when Othello begins to doubt Desdemona | After this point the ending becomes very difficult to avoid.
+Anagnorisis | The moment when a character understands the truth. | Othello learns that Iago lied (5.2). | In tragedy the understanding comes too late to prevent the harm.
+Catharsis | The release of strong feelings, especially pity and fear, that an audience has at the end of a tragedy. | The end of 5.2 | It helps to explain why a sad ending can also be satisfying.
+Foil | A character whose differences make another character’s qualities clearer. | Emilia’s practical view of marriage beside Desdemona’s ideal one | The comparison shows both characters more clearly.
+Foreshadowing | A sign, early in a text, of something that will happen later. | ‘She has deceived her father, and may thee.’ (1.3) | The later event seems prepared, and the audience may already fear it.
+Blank verse | Iambic pentameter without rhyme. | Most of Othello's long speeches. | It gives dignity, because it is regular, but it still sounds like speech.
+Bildungsroman | A novel in which a young person grows up and changes through experience. | Margaret in North and South | It makes the change in the character as important as the plot.
+Condition-of-England novel | A Victorian novel about the social problems of its time, especially poverty and conflict between classes. | North and South | It asks its readers to understand people from another class.
+Omniscient narrator | A narrator who knows the thoughts of every character. | The narrator of North and South | The reader understands both sides of a conflict.
+Free indirect style | Narration that uses a character’s own thoughts and words without “he thought” or “she said”. | Thornton’s feelings after the proposal (Ch. 26) | The reader is very close to the character’s mind while the story stays in the third person.
+Dialect | The vocabulary, grammar and pronunciation of one region, shown in writing. | ‘North an’ South has each getten their own troubles.’ (Ch. 37) | It shows where a speaker belongs and gives working people their own voice.
+Epigraph | A short quotation placed at the beginning of a book or chapter. | The lines of verse before Gaskell’s chapters | It suggests the subject or mood of what follows.
+# Critical lenses
+Feminist reading | An interpretation that examines how power is divided between men and women. | Who is allowed to speak, and who is believed, in 5.2? | It shows which rules about women the story presents as normal.
+Marxist reading | An interpretation that examines class, work, money and ownership. | Who owns the mill, and who does the work? | It shows how money and class affect relationships.
+Postcolonial reading | An interpretation that examines how people are treated as foreign or inferior because of race or empire. | Who calls Othello ‘the Moor’, and when? | It questions the point of view of the powerful group.
+Othering | Describing a person or group as completely different from “us” and less valuable. | ‘Such a thing as thou’ (1.2) | It explains how language can exclude a person.

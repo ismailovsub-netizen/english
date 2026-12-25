@@ -1,0 +1,974 @@
+## exam-1 | exam | The three parts of the exam | 4
+~ What the exam is
+You write **three essays** in one sitting of 240 minutes. Together they are worth 100 marks.
+@bars Part 1: two poems=30 | Part 2: article or speech=30 | Part 3: set texts=40
+**Unseen** means that you have not read the text before the exam. Parts 1 and 2 are unseen, so 60 of the 100 marks come from new texts.
+= What you do in each part
+- **Part 1:** you read two poems and write one essay that compares them.
+- **Part 2:** you read one article or speech and explain how it tries to persuade its readers or listeners.
+- **Part 3:** you choose one of two questions on the year's theme, **belonging**, and answer it with at least two set texts. This course uses *Othello* and *North and South*.
+= What you can prepare
+For Parts 1 and 2 you cannot learn the text, so you learn a **method**: how to read, plan and write.
+For Part 3 you learn quotations, ideas and ways to compare the two books.
+% Worked example: divide a week of revision
+You have five hours in one week. Divide them by the marks.
+@flow Part 1: 30% of 5 hours = 1.5 hours | Part 2: 30% of 5 hours = 1.5 hours | Part 3: 40% of 5 hours = 2 hours
+In Part 1 and Part 2 hours, plan or write an answer to a new text. In Part 3 hours, learn quotations and plan questions.
+! Revising only the books
+x I know both books by heart, so I am ready.
+v I know the books, and I have written at least one timed answer for each part.
+Knowing the books helps with 40 marks. The other 60 depend on practice with new texts.
+? Which part asks you to compare two poems?
+* Part 1
+. Part 2
+. Part 3
+: Part 1 is the poetry comparison. Part 2 is non-fiction and Part 3 is the set-text essay.
+? How many of the 100 marks come from unseen texts?
+. 30
+. 40
+* 60
+: Parts 1 and 2 are both unseen, and 30 + 30 = 60.
+? How many set texts must a Part 3 essay discuss in detail?
+. One, as deeply as possible
+* At least two
+. All of them
+: The task asks for at least two. A third text can get a brief mention, but the detail must come from two.
+? What is the best preparation for Part 2?
+. Memorising sample articles
+* Practising a method on new articles
+. Learning quotes from newspapers
+: You can't predict the article, but the method is the same for any article.
+
+## exam-2 | exam | What earns the marks | 4
+~ Two halves with equal value
+@bars Content: what you understand=50 | English: how you write=50
+**Content** is what you say about the text. **English** is how clearly and correctly you say it. Each is half of the mark in every part.
+= Content
+The best answers:
+- have one clear argument from the first paragraph to the last
+- explain **how** the writing creates meaning, not only what happens
+- explain what is suggested but not stated
+- give a second possible interpretation and decide which is stronger
+- in Part 3, link the texts and use historical facts to explain a line
+= English
+The best answers have:
+- a logical order, with a clear link between one idea and the next
+- exact words and different kinds of sentence
+- short quotations that fit the grammar of your sentence
+- almost no errors in spelling, grammar and punctuation
+= The bands
+@table Band | Parts 1 and 2, of 30 | Part 3, of 40 ;; A | 27–30 | 36–40 ;; B | 24–26 | 32–35 ;; C | 21–23 | 28–31
+% Worked example: improve one sentence
+@flow First version: “This quote shows that Thornton is a proud person and he likes his town a lot.” | Content: name what he is proud **of**. He says that he belongs to the town. | English: remove “this quote shows” and put the quotation inside the sentence.
+v Thornton’s claim that he is ‘proud of belonging to a town’ (Ch. 10) shows that Milton is part of his identity and not only the place where he works.
+! Long words in place of exact words
+x Shakespeare utilises a plethora of multitudinous techniques.
+v Shakespeare gives Iago many comparisons with animals, which make the marriage sound shameful.
+Good vocabulary is the **exact** word. A longer word that says less loses marks.
+? How is each essay marked?
+. Mostly on ideas, with a few marks for spelling
+* Half on content, half on expression
+. Entirely on how many devices you find
+: The two halves count equally, so a strong idea in weak English cannot reach the top band.
+? Which sentence shows the stronger content?
+. Gaskell uses lots of description of Milton.
+* Gaskell describes Milton as a dark cloud, so the reader distrusts it before meeting its people.
+. Gaskell was a very good writer who describes Milton brilliantly.
+: It says what the description does to the reader. The first only labels it and the third only praises the author.
+? What does a second possible reading add?
+. It fills space
+. It shows that you can’t decide
+* It shows that you see the text can mean more than one thing
+: Top answers offer another plausible reading and then judge between them.
+? You have five minutes left. What is the best use?
+. Add one more quote
+* Proofread for errors and missing words
+. Rewrite the title neatly
+: Expression is half the marks, and small errors are the quickest thing to fix.
+
+## exam-3 | exam | How to use the 240 minutes | 4
+~ Time follows the marks
+@bars Part 1: 72 minutes=72 | Part 2: 72 minutes=72 | Part 3: 96 minutes=96
+Part 3 is worth 40% of the marks, and 40% of 240 minutes is 96. The other two parts are worth 30% each, which is 72 minutes. This division is a suggestion, not an exam rule.
+= Inside a part of 72 minutes
+@flow 15 minutes: read and mark the text | 5 minutes: thesis and plan | 45 minutes: write | 7 minutes: check
+For Part 3, use about 15 minutes to plan, 70 to write and 10 to check.
+% Worked example: you are running late
+It is minute 80. You are still writing Part 1, and one paragraph is missing.
+- **Step 1:** write one sentence that states the missing point.
+- **Step 2:** write a conclusion of two sentences.
+- **Step 3:** start Part 2.
+This is the best choice because the first marks of a new essay are easier to earn than the last marks of an essay that is almost finished.
+! Writing without a plan
+x I have no time to plan, so I will start writing.
+v I use five minutes to write a thesis and one line for each paragraph.
+Without a plan you decide the order of your ideas while you write. That takes longer, and the essay often repeats itself.
+? About how long should Part 3 get?
+. 60 minutes
+. 72 minutes
+* 96 minutes
+: Part 3 is worth 40 of the 100 marks, and 40% of 240 minutes is 96.
+? You run ten minutes over on Part 1. What should you do?
+* Finish in a few sentences and move on
+. Take the time from proofreading Part 3 and keep going
+. Leave Part 2 until the end and hope
+: The first marks of the next essay are easier to win than the last marks of this one.
+? What are the first 15 minutes of Part 1 for?
+. Writing the introduction
+* Reading and marking both poems
+. Copying out the question
+: Everything later depends on understanding the poems, so read and annotate first.
+
+## craft-1 | craft | How to read an unseen text | 4
+~ Read three times, with a different question each time
+@flow Reading 1: **What happens?** Who speaks, to whom, about what? | Reading 2: **What is the attitude?** Where does it change? | Reading 3: **How is it done?** Which words, images, sounds and structure create the effect?
+To **annotate** is to write short notes beside the text while you read. Two or three words for each stanza or paragraph are enough.
+= What to mark
+Mark anything that is **unusual, repeated or changed**. Writers normally do these things for a reason, so they are good places to analyse.
+- **Unusual:** a word you did not expect
+- **Repeated:** a word, sound or sentence pattern that returns
+- **Changed:** a new tone, tense, person or line length
+= Six areas to check
+- meaning and message
+- speaker and tone
+- imagery
+- word choice
+- form and structure
+- sound
+% Worked example: annotate one line
+Task type: Part 1, line 2 of Hardy’s “The Darkling Thrush” (set in 2026).
+> When Frost was spectre-grey | The Darkling Thrush, 2
+- **Unusual word:** ‘spectre’ means ghost.
+- **What it describes:** the colour of the frost.
+- **What it suggests:** death and something no longer living.
+- **So:** the speaker sees a dead world before anything has happened in the poem.
+! Listing devices
+x There is a metaphor, a capital letter and alliteration in this poem.
+v ‘Spectre-grey’ compares the frost with a ghost, so the winter landscape already suggests death.
+Naming a device shows that you can recognise it. Marks come from explaining its effect.
+? What should you do on the first reading?
+. Underline every device
+* Work out what happens and who is speaking
+. Write the introduction
+: You can’t explain how a text works until you know what it says.
+? Which note is the most useful?
+. “simile, line 3”
+. “good description”
+* “images change from warm to cold after line 8: why?”
+: It notices a change and asks a question. That question can become a paragraph.
+? The speaker of a poem is…
+. always the poet
+* a voice the poet has created
+. always the reader
+: Write “the speaker”. Even when a poem says “I”, the poet may be playing a part.
+? Why mark the places where the feeling changes?
+* The change usually shows the main idea
+. Changes are mistakes by the writer
+. It makes the page look busy
+: Writers change direction for a reason. Finding the turn often gives you your thesis.
+
+## craft-2 | craft | From “I notice” to “this means” | 4
+~ Analysis has three steps
+To **analyse** is to explain how a detail creates meaning.
+@flow **I notice** a detail in the text. | **Its effect:** what it makes the reader think or feel. | **Its meaning:** what the writer shows about people or society.
+If you stop after step 1 you have described the text. Step 3 is what earns the highest content marks.
+= How to reach step 3
+After each sentence in your notes, ask “so what?” and write the answer. Stop when your answer is about people or ideas and no longer about the technique.
+% Worked example: three steps on one quotation
+> I am not what I am. | 1.1
+- **I notice** that Iago denies his own statement: ‘I am’ becomes ‘not what I am’.
+- **Its effect:** the audience knows from the first scene that he is false, and will doubt everything he says.
+- **Its meaning:** Shakespeare shows that the way a person appears can be a deliberate lie, in a play where the others judge by appearance.
+! Using “emphasises” as an explanation
+x The repetition of “am” emphasises the line.
+v The repetition of “am” makes Iago contradict himself, so the audience learns that his public character is false.
+If you write “emphasises”, add **what** is emphasised and **why it matters here**.
+? Which one has reached step three?
+. The writer repeats the word “cold”.
+. The word “cold” makes the reader shiver.
+* The cold house suggests a marriage in which nobody speaks any more.
+: It moves from the word to an idea about people.
+? “The short sentence creates tension.” What is the best next question?
+. Is it a simple sentence?
+* Tension about what, and why at this moment?
+. Are there any other short sentences?
+: “Creates tension” could describe thousands of sentences. Explain what is tense at this moment in this text.
+? In Parts 1 and 3 you also ask “So what?” about…
+* what the two texts show when you read them together
+. which text is longer
+. which writer is more famous
+: Comparison earns marks when the similarity or difference tells us something.
+
+## craft-3 | craft | The thesis | 5
+~ What a thesis is
+A **thesis** is your answer to the question, written as a claim that a reasonable person could disagree with. It is the last sentence of the introduction. Every paragraph after it gives a reason to believe it.
+@vs Not a thesis: a fact, an announcement or a list of devices. Nobody can disagree with it. | A thesis: a claim about an idea. It needs proof, so it gives the essay something to do.
+= Three tests
+@flow Does it answer the exact question? | Is it about an idea, and not only about techniques? | Could someone disagree?
+If one answer is no, change the thesis before you write anything else.
+= Sentence patterns
+- **One text:** **Although** [what seems true], [writer] suggests that [the deeper idea], **because** [reason].
+- **Two texts:** **Both** writers present [shared idea], **but while** [A] shows [X], [B] shows [Y].
+- **“To what extent”:** [The claim] is **largely** true, because [reason], **but** it fails when [exception].
+% Worked example: PreBac 2025 (b), adapted to belonging
+*How is belonging shown through different characters and settings?*
+- **First try:** Settings are important in both texts. *Too general: nobody disagrees.*
+- **Better:** Settings matter in both texts, but people matter more. *A claim, but it does not separate the texts.*
+- **Final:** Both writers use a move to a new place to test belonging, but Cyprus isolates Othello from anyone who could correct Iago’s lies, whereas Milton brings Margaret into contact with people who change her mind.
+! A list of devices
+x The poet uses similes, enjambment and personification to describe winter.
+v The poet presents winter as a death, so the speaker’s sadness seems to belong to the whole world.
+The first sentence could describe thousands of poems. The second fits only a few.
+? Which is a thesis?
+. This essay will discuss love in both texts.
+. *Othello* is a tragedy written in about 1603.
+* Both writers present love as a source of belonging, but only Gaskell shows it surviving doubt.
+: It makes a claim that someone could argue with. The others are an announcement and a fact.
+? Where does the thesis go?
+. In the first words of the essay
+* At the end of the introduction
+. Only in the conclusion
+: The introduction moves from the topic to your claim, so the thesis comes last.
+? What is wrong with “Shakespeare uses imagery and irony to present Iago”?
+* It lists techniques without saying what they show
+. It mentions Shakespeare
+. It is too short
+: Name the idea that those techniques express, such as “a man who hides hatred behind honesty”.
+? Which opening best sets up a “yes, but” argument?
+. In my opinion…
+. Firstly…
+* Although Venice honours Othello…
+: “Although” admits one side and prepares the reader for the other. A claim with two sides can be argued.
+
+## craft-4 | craft | The paragraph | 5
+~ What a paragraph does
+A body paragraph proves **one** claim that supports the thesis.
+@flow **Point:** the claim | **Place:** who speaks, and when | **Evidence:** a short quotation | **Analysis:** what one word means and does | **Link:** how this answers the question
+Analysis should be the longest part, because that is where you explain and the marks are given.
+= How to analyse one word
+Choose a word from the quotation and answer these questions:
+- What does it mean here?
+- What else does it suggest?
+- Why did the writer not use a more ordinary word?
+- What does the reader think or feel because of it?
+% Worked example: all five parts
+**[Point]** Othello begins to judge himself as Venice judges him. **[Place]** Alone after Iago’s hints, he looks for a reason why Desdemona might leave him: **[Evidence]** ‘Haply, for I am black’ (3.3). **[Analysis]** Here ‘for’ means “because”. Nobody in the scene says that his colour is the cause. He suggests it himself, which shows that he has accepted the prejudice of other people. **[Link]** He therefore stops feeling that he belongs before Venice has taken anything from him.
+! Repeating the point after the quotation
+x Othello feels like an outsider. “Haply, for I am black.” This shows that he feels like an outsider.
+v The sentence after the quotation explains **one word** in it.
+If the sentence after the quotation says the same as the sentence before it, there is no analysis yet.
+? Which part should be the longest?
+. Point
+. Evidence
+* Analysis
+: Analysis earns the marks. The quotation only gives you something to analyse.
+? What makes a good first sentence?
+. In Act 3, Othello talks to Iago.
+* Othello comes to see himself through Venice’s eyes.
+. The next quote is about race.
+: It makes a claim. The first retells the plot and the third announces a quote.
+? How long should most quotes be?
+* A few words
+. Two full sentences
+. A whole speech
+: Short quotes leave room for analysis and are easier to fit into your own sentence.
+? What does the last sentence of the paragraph do?
+. Introduces a new quote
+. Repeats the first sentence exactly
+* Connects the idea back to the question
+: The link shows the reader why this paragraph belongs in this essay.
+
+## craft-5 | craft | Using quotations | 4
+~ What embedding means
+To **embed** a quotation is to place it inside your own sentence, so that the whole sentence is grammatical.
+@vs Not embedded: Milton looks bad. “A deep lead-coloured cloud.” | Embedded: Margaret’s first view of Milton is ‘a deep lead-coloured cloud’ (Ch. 7).
+**Test:** read the sentence aloud without the quotation marks. If it is not correct English, shorten the quotation or change your own words.
+= Three ways to embed
+- **One word or phrase:** Milton first appears as a ‘lead-coloured’ cloud (Ch. 7).
+- **After a colon:** Emilia refuses to be silent: ‘I will not charm my tongue’ (5.2).
+- **In two parts:** Mrs Thornton promises to be ‘a true friend’ but ‘Not a tender friend’ (Ch. 30).
+= References
+- *Othello*: act and scene, (3.3)
+- *North and South*: chapter, (Ch. 10)
+- unseen poems and articles: line numbers, (12–13)
+The sign “/” shows where a line of verse ends. Three dots show that you left words out.
+% Worked example: correct a quotation
+@flow Before: Desdemona has to choose. “I do perceive here a divided duty.” This is about family. | Step 1: keep only the important words: ‘a divided duty’. | Step 2: put them in a sentence that says who speaks and when. | Step 3: analyse one word.
+v Asked whom she obeys, Desdemona names ‘a divided duty’ (1.3). The adjective admits that her father still has a claim on her.
+! “This quote shows”
+x This quote shows us that…
+v The adjective admits… / The verb reduces… / The comparison suggests…
+Make the **word** the subject of your sentence. Then you have to say what the word does.
+? Which one embeds the quote properly?
+. Othello is worried. “Haply, for I am black.”
+* Othello blames his own colour, reasoning ‘Haply, for I am black’ (3.3).
+. “Haply, for I am black” is a quote from Act 3.
+: The quote is part of a full sentence that makes a claim.
+? What reference does a *North and South* quote need?
+* The chapter
+. The page number
+. The year
+: Page numbers differ between editions, but chapters don’t.
+? What does “/” mean inside a verse quote?
+. Some words are missing
+* A new line of verse starts
+. The speaker changes
+: Missing words are shown with “…”. The slash marks a line ending.
+? What should replace “This quote shows”?
+. “This quotation demonstrates”
+. “As you can see here”
+* “The verb ‘employ’ reduces him to…”
+: If you name the exact word, you have to explain what it does.
+
+## craft-6 | craft | Introduction and conclusion | 5
+~ What each one must do
+The **introduction** tells the reader the subject, the texts and your thesis. The **conclusion** gives your final answer and says why it matters.
+@vs Introduction: general idea first, then the two texts, then the thesis. | Conclusion: final answer first, then what each writer shows, then why it matters outside the books.
+= The introduction, in three sentences
+@flow State the idea in the question. | Name both writers in full, the titles, and the situation that you will discuss. | Give your thesis.
+Do not analyse a quotation here.
+= The conclusion, in two to four sentences
+- Answer the question again, in new words.
+- Say what the difference between the texts shows.
+- Say what this means for people in general.
+Do not add new evidence, write “I” or list your paragraphs.
+% Worked example: a matching pair
+**Introduction:** People often assume that they belong in the place where they were born. William Shakespeare’s *Othello* and Elizabeth Gaskell’s *North and South* test this idea by moving their main characters to a new place. Both writers suggest that people matter more than places, but Othello finds nobody he can safely trust, while Margaret slowly gains friends.
+**Conclusion:** Place can begin belonging, but other people decide whether it lasts. Othello is employed without being accepted, and Margaret is accepted because she and Milton’s people learn to understand each other. The difference still matters wherever a community needs workers but does not welcome them.
+! Announcing the essay
+x In this essay I am going to talk about belonging in two texts.
+v People often assume that they belong in the place where they were born.
+The examiner knows that it is an essay. Begin with the idea.
+? What is the last sentence of an introduction?
+. A quote
+* The thesis
+. A list of techniques
+: The introduction moves from the general idea to your claim.
+? Which belongs in a conclusion?
+. A strong new quote you forgot
+. “In conclusion, I have shown similes and metaphors”
+* A final judgement on the question
+: New evidence can’t be analysed there, and a list of techniques says nothing new.
+? How do you name a writer?
+* Full name first, then surname
+. First name throughout
+. “The author” throughout
+: Write “William Shakespeare” once, then “Shakespeare”. Never “William”.
+
+## craft-7 | craft | Linking words and style | 4
+~ What a linking word does
+A **linking word** tells the reader how one idea is related to the one before it. Choose the word that names the real relationship.
+@table Relationship | Words ;; the same | similarly, likewise, equally ;; different | whereas, by contrast, however ;; adding | moreover, in addition ;; admitting a limit | although, admittedly, even so ;; result | therefore, consequently ;; final judgement | ultimately, on balance
+= Verbs that are more exact than “shows”
+- **reveals:** makes something hidden known
+- **implies:** suggests without saying directly
+- **undermines:** makes something weaker or less believable
+- **exposes:** makes something shameful visible
+- **foreshadows:** gives a sign of a later event
+= Rules of style
+- Use the **present tense**: Gaskell **describes**, Othello **believes**.
+- Use the writer’s full name once, then the surname.
+- Do not use “I”, “my” or “in my opinion”.
+- Write “the speaker” for the voice in a poem.
+- Underline the titles of plays and novels. Put titles of poems and articles in quotation marks.
+% Worked example: improve one sentence
+@flow Before: The writer showed Milton is bad and it made me sad. | Present tense and a name: Gaskell shows Milton… | Exact verb: Gaskell’s first description **implies**… | Effect without “me”: …so that the reader expects Margaret to suffer.
+v Gaskell’s first description of Milton as a ‘lead-coloured’ cloud (Ch. 7) implies that the town is unhealthy, so the reader expects Margaret to suffer there.
+! Praise in place of analysis
+x Gaskell brilliantly uses an amazing metaphor.
+v Gaskell’s comparison with lead makes the smoke seem heavy and poisonous.
+You explain what the writing does. You do not say how good it is.
+? Which link introduces a contrast?
+. Likewise
+* Whereas
+. Moreover
+: “Whereas” introduces a difference. The other two introduce similar or additional ideas.
+? Which verb fits: Brabantio’s warning … Othello’s later jealousy?
+* foreshadows
+. juxtaposes
+. summarises
+: The warning comes in Act 1 and hints at what happens in Act 3.
+? Which sentence is in the right tense?
+. Shakespeare presented Iago as honest.
+* Shakespeare presents Iago as a man everyone calls honest.
+. Shakespeare will present Iago as honest.
+: Books are discussed in the present tense, because the words are always there on the page.
+? Which word signals a final judgement?
+. Initially
+. For instance
+* Ultimately
+: “Ultimately” tells the reader that you have weighed things up and are deciding.
+
+## p1-1 | p1 | Imagery | 5
+~ What imagery is
+**Imagery** is language that makes the reader imagine something with the senses. Many images are **comparisons**: they describe one thing by means of another.
+@fig compare
+The comparison **transfers qualities** from the second thing to the first. Your task is to name those qualities.
+= The main kinds
+- **Simile:** a comparison with “like” or “as”.
+- **Metaphor:** says that one thing **is** another, without “like” or “as”. The claim is stronger than in a simile.
+- **Extended metaphor:** the same comparison continues over several lines.
+- **Personification:** human actions or feelings given to something that is not human.
+- **Symbol:** an object that exists in the text and also stands for an idea.
+= How to analyse an image
+@flow What is compared with what? | Which qualities are transferred? | What does this show about the subject of the poem?
+% Worked example: Part 1, PreBac 2026 poem
+> The tangled bine-stems scored the sky / Like strings of broken lyres | The Darkling Thrush, 5–6
+- **Compared:** the stems of a climbing plant and the strings of a lyre. A lyre is an old instrument that was played while poetry was sung.
+- **Qualities transferred:** broken, silent, once able to make music.
+- **What it shows:** the winter has silenced music and poetry, so the speaker sees no source of comfort.
+v Hardy’s simile compares the winter stems to ‘broken lyres’ (6). Because the lyre is connected with poetry, the image suggests that poets have nothing left to sing.
+! Explaining what a simile is
+x This is a simile because it uses “like”, which compares two things.
+v The simile suggests that the music has stopped, because the strings are broken.
+The examiner knows the definition. Explain what **this** comparison means.
+? “The wind muttered at the window.” What is this?
+. Simile
+* Personification
+. Symbol
+: Muttering is something people do. It gives the wind a mood as well as a sound.
+? What is the most useful question about a metaphor?
+* What does it bring with it that a plain word would not?
+. Is it better than a simile?
+. How many are in the poem?
+: The qualities that are transferred show what the metaphor means.
+? “Her smile was a locked door.” What does the image suggest?
+. She is happy to see visitors
+. She works as a carpenter
+* She looks friendly but is keeping people out
+: A smile usually welcomes people, but a locked door stops them. The metaphor joins the two, so the smile is not sincere.
+? What makes a metaphor “extended”?
+. It is very long
+* The same comparison continues over several lines
+. It uses “like” more than once
+: The same comparison is developed, so it affects how we understand the whole subject.
+
+## p1-2 | p1 | Sound | 5
+~ How sound creates effect
+Poets choose words for their sound as well as their meaning. A sound has **no fixed meaning**. It makes a meaning stronger that the words already have, so always explain the sound and the sense together.
+@fig sounds
+= Consonants
+- **Alliteration:** the same consonant sound at the start of nearby words. It links those words.
+- **Sibilance:** repeated “s” and “sh” sounds. It can be soft or threatening. The meaning decides.
+- **Plosives:** b, p, d, t, g, k. The mouth stops the air and then releases it. They sound sudden and hard.
+= Vowels and imitation
+- **Assonance:** the same vowel sound in nearby words. Long vowels take more time to say, so the line becomes slower.
+- **Onomatopoeia:** a word that imitates the noise it names, such as “hiss”.
+= Rhyme
+- **Full rhyme:** the final sounds match exactly (*street / meet*). It sounds complete.
+- **Half rhyme:** only part of the final sound matches (*crumb / home*). It sounds unfinished.
+- **Rhyme scheme:** the pattern of rhymes. Give each new end sound a new letter.
+@fig rhyme
+% Worked example: sound with a reason
+> Marks of weakness, marks of woe. | London, 4
+- **Sound:** ‘marks’ is repeated, and ‘weakness’ and ‘woe’ begin with the same sound.
+- **Meaning:** the speaker sees suffering in every face.
+- **Together:** the repeated sounds make the two halves of the line almost equal, so the suffering seems the same everywhere.
+! “It makes the poem flow”
+x The alliteration makes it flow.
+v The alliteration links ‘weakness’ and ‘woe’, so weakness and misery seem to belong together.
+Say which words are linked, and why the link matters.
+? What do plosives usually sound like?
+. Soft and sleepy
+* Sharp and forceful
+. Distant and echoing
+: Your lips or tongue stop the air and then release it suddenly.
+? A poem about a broken friendship uses rhymes that nearly match. What might you say?
+* The half rhymes suggest that the two people no longer agree
+. The poet couldn’t find better rhymes
+. Half rhyme always means sadness
+: Connect the sound to this subject. No sound has one fixed meaning.
+? Which comment is best?
+. There is sibilance in line 2.
+. The sibilance makes the poem flow nicely.
+* The repeated “s” sounds are harsh here, which suggests a threat behind the polite words.
+: It says what the sound does in this line and connects it with the meaning.
+? A steady rhythm suddenly breaks. What should you do?
+. Ignore it as a mistake
+* Look at what happens in the meaning at that point
+. Count every syllable in the poem
+: Poets break a pattern to make you notice something.
+
+## p1-3 | p1 | Lines, stanzas and the turn | 5
+~ What form and structure are
+**Form** is the type of poem and its fixed features, such as 14 lines. **Structure** is the order in which the poem gives its ideas. For both, ask: why does this arrangement suit this subject?
+= The end of a line
+@fig lines
+- **End-stopped line:** the sentence pauses at the end of the line. It sounds complete.
+- **Enjambment:** the sentence continues into the next line without a pause. The first word of the new line gets extra attention.
+- **Caesura:** a strong pause inside a line. It separates two ideas.
+= Stanza and volta
+A **stanza** is a group of lines separated by a space. Two lines are a couplet, four a quatrain, six a sestet and eight an octave.
+A **volta**, or turn, is the point where the argument, tone or subject changes. Look for *but*, *yet*, *so* or *now*, a new stanza or a new tense. The part after the turn often contains the main idea.
+% Worked example: find the turn
+> Yet if you should forget me for a while / And afterwards remember, do not grieve | Remember, 9–10
+@flow Lines 1–8: the speaker tells the lover to remember her. | Line 9: ‘Yet’ marks the turn. | Lines 9–14: she allows the lover to forget her.
+v The volta at ‘Yet’ (9) changes an instruction into a permission. The speaker moves from her own wish to the lover’s happiness.
+! Counting without explaining
+x The poem has 14 lines and is written in three sentences.
+v The poem uses eight lines to ask for remembrance and six to give permission to forget.
+A number is useful only when it helps to explain an idea.
+? What is enjambment?
+. A pause in the middle of a line
+* A sentence that runs past the end of a line
+. A rhyme between two lines
+: The pause in the middle is a caesura. In enjambment the sentence continues into the next line.
+? Which word most often signals a volta?
+. And
+* Yet
+. The
+: “Yet” introduces an opposite idea, and a volta is a change of direction.
+? A calm poem suddenly has a full stop in the middle of a line. What might it do?
+* Make the reader stop at a shock or a doubt
+. Show that the poem is finished
+. Nothing, because punctuation has no meaning
+: A caesura interrupts, so ask what is being interrupted.
+? “The poem is in four stanzas” becomes analysis when you…
+. add the number of lines
+. name the rhyme scheme
+* explain how the idea changes from one stanza to the next
+: Structure matters because it orders the idea.
+
+## p1-7 | p1 | Rhythm and metre | 5
+~ What metre is
+A **syllable** is one unit of sound: “win-ter” has two. In English, some syllables are said with more force. These are **stressed**. The pattern of stressed and unstressed syllables is **rhythm**. A rhythm that repeats regularly is **metre**.
+@fig iamb
+In this line by Blake, the high bars are the stressed syllables. Weak and strong alternate four times.
+= Feet
+A **foot** is the smallest group of syllables that repeats.
+@fig feet
+- **Iamb:** weak, strong. It is the most common foot in English and is close to normal speech.
+- **Trochee:** strong, weak. It starts with force.
+- **Anapaest:** weak, weak, strong. It moves quickly.
+- **Dactyl:** strong, weak, weak.
+= Naming a line
+Count the feet: 3 is **trimeter**, 4 is **tetrameter**, 5 is **pentameter**.
+@fig penta
+So **iambic pentameter** has five iambs, which is ten syllables. Without rhyme it is called **blank verse**. Verse with no regular metre or rhyme is **free verse**.
+% Worked example: Part 1, PreBac 2026 poem
+> So little cause for carolings / Of such ecstatic sound | The Darkling Thrush, 25–26
+- **Step 1, count:** the first line has four stresses and the second has three.
+- **Step 2, check the pattern:** the whole poem alternates four and three.
+- **Step 3, explain:** hymns and ballads often use this pattern. It suits a poem in which a tired man hears an ‘evensong’ (19), an evening church service.
+! Only naming the metre
+x The poem is written in iambic tetrameter and trimeter.
+v The regular alternation of four and three stresses recalls a hymn, which prepares the reader for the word ‘Hope’ (31).
+Naming the metre earns little. Explain what the pattern suggests, or why it changes at one word.
+? In the word “winter”, which syllable is stressed?
+* The first
+. The second
+. Both equally
+: You say WIN-ter. A strong syllable followed by a weak one is a trochee.
+? What is iambic pentameter?
+. Five syllables in a line
+* Five feet, each with a weak and then a strong syllable
+. Ten feet in a line
+: “Penta” means five. Five feet of two syllables make ten syllables.
+? What is blank verse?
+* Iambic pentameter without rhyme
+. Verse without any metre
+. A page with no writing
+: Verse with no regular metre is free verse. Most of Othello’s long speeches are in blank verse.
+? What should you write about metre in an essay?
+. Its name and nothing else
+. The number of syllables in every line
+* What the pattern suggests, or why it changes
+: The name is only the first step. The effect earns the marks.
+
+## p1-8 | p1 | Sonnets and other forms | 4
+~ What a sonnet is
+A **sonnet** is a poem of 14 lines, usually in iambic pentameter. There are two main types. The difference is how the 14 lines are divided.
+@fig sonnet
+= Petrarchan sonnet
+- **Octave:** the first 8 lines, rhymed ABBAABBA. It gives a situation or a problem.
+- **Sestet:** the last 6 lines, often CDCDCD or CDECDE. It answers or changes the first part.
+- The turn is normally at line 9.
+Rossetti’s “Remember” and Wordsworth’s “Composed upon Westminster Bridge” are Petrarchan.
+= Shakespearean sonnet
+- **Three quatrains:** ABAB CDCD EFEF. They develop one idea in stages.
+- **Final couplet:** GG. It gives a conclusion or reverses what came before.
+Shakespeare’s “Sonnet 71” is this type.
+= Other forms
+- **Ballad:** a poem that tells a story, usually in quatrains.
+- **Lyric:** a short poem that expresses the feelings of one speaker.
+- **Elegy:** a poem that mourns a death or a loss.
+- **Ode:** a serious poem that praises or addresses a subject.
+- **Dramatic monologue:** a character speaks to a silent listener.
+% Worked example: identify and explain
+Task type: Part 1, “Sonnet 71”.
+- **Step 1, count:** 14 lines. It is a sonnet.
+- **Step 2, find the rhyme:** the last two lines rhyme with each other. It is Shakespearean.
+- **Step 3, ask what the couplet adds:** it gives a new reason, that the world might ‘mock you with me’ (14).
+v The final couplet changes the reason for forgetting. The speaker now fears that other people will hurt the lover, so the order to forget becomes a form of protection.
+! Naming the form and stopping
+x This poem is a sonnet, which is about love.
+v The sestet answers the octave: a request to be remembered becomes permission to forget.
+? How many lines does a sonnet have?
+. 12
+* 14
+. 16
+: Both main types have 14 lines. They differ in how the lines are divided.
+? Where is the turn in a Petrarchan sonnet, normally?
+* At line 9
+. At line 13
+. At line 2
+: The octave ends at line 8, so the sestet begins with the turn.
+? What ends a Shakespearean sonnet?
+. A quatrain
+. An octave
+* A rhyming couplet
+: Three quatrains use 12 lines, and the couplet uses the last two.
+? What is an elegy?
+. A poem that tells a joke
+* A poem that mourns a death or a loss
+. A poem with 14 lines
+: Hardy’s “The Darkling Thrush” has features of an elegy, because it describes the end of a century as a death.
+
+## p1-4 | p1 | Speaker, tone and mood | 4
+~ Three different things
+The **speaker** is the voice in the poem. The poet created it, and it may not agree with the poet. **Tone** is the speaker’s attitude to the subject. **Mood** is the feeling that the poem produces in the reader.
+@fig speaker
+Tone and mood can differ. If a speaker describes a murder cheerfully, the tone is cheerful and the mood is disturbing.
+= Questions about the speaker
+- Who speaks: a person, a group or an unnamed observer?
+- To whom: a lover, a dead person, the reader, nobody?
+- When: during the event, or later from memory?
+- What does the speaker not understand?
+= Exact tone words
+@table Too general | More exact ;; sad | elegiac (mourning), rueful (regretting gently), bleak (without hope) ;; angry | indignant (at injustice), bitter, scathing (very critical) ;; happy | exultant (very happy after a success), tender, playful ;; funny | wry (dry humour), satirical (mocking to criticise)
+% Worked example: Part 1, PreBac 2026 poem
+@flow Lines 1–16: the speaker calls the land a ‘corpse’ (10) and himself ‘fervourless’ (16). **Tone: bleak.** | Line 17: ‘At once a voice arose’. The bird sings. | Lines 25–32: he ‘could think’ (29) that there is hope, but he is ‘unaware’ of it (32). **Tone: wondering, but still doubtful.**
+v The tone changes from bleak to cautiously hopeful at line 17, but the modal verb ‘could’ (29) shows that the speaker is not convinced.
+! One word for the whole poem
+x The tone of the poem is sad.
+v The tone moves from pleading to generous at line 9.
+Name the first tone, the later tone and the place where it changes.
+? What is the difference between tone and mood?
+. There isn’t one
+* Tone is the speaker’s attitude; mood is what the reader feels
+. Tone is in poems; mood is in novels
+: A speaker can be cheerful while the reader feels afraid. That gap can be the point.
+? Which word means “angry about something unfair”?
+* Indignant
+. Rueful
+. Elegiac
+: Rueful is gently regretful, and elegiac is mourning.
+? Why write “the speaker” and not “the poet”?
+. It sounds more formal
+* The voice may be a character the poet invented
+. The poet’s name is not on the paper
+: A poet can write in the voice of a murderer, a child or an object.
+
+## p1-5 | p1 | Comparing two poems | 5
+~ What a comparison is for
+You explain **what the comparison shows** that one poem alone does not show. A list of similarities and differences is only the first stage.
+@fig overlap
+= From two lists to one idea
+@flow Write what both poems share. | Write how each one differs: speaker, tone, imagery, sound, form, ending. | Ask: what does the main difference show? The answer is your **thesis**.
+= Arrange the essay by idea
+@vs Avoid: all of poem A, then all of poem B. The reader has to make the comparison. | Do: one idea in each paragraph, with **both** poems in it. You make the comparison.
+Three or four paragraphs are enough, for example speaker, imagery, and structure.
+% Worked example: Blake and Wordsworth
+@table | Blake | Wordsworth ;; Position | in the street | on a bridge ;; Time | midnight | dawn ;; Senses | hears cries | sees a view ;; River | ‘charter’d’, owned | ‘at his own sweet will’, free
+**What does it show?** Wordsworth sees no suffering because the people are asleep. Blake hears it because he walks among them.
+v Both poems suggest that a person’s judgement of a city depends on their position in it: Wordsworth admires London from a distance, while Blake condemns it from the street.
+! Listing facts in turn
+x Poem A uses a simile. Poem B uses a metaphor. Poem A has four stanzas. Poem B has one.
+v Both poets personify London, but Wordsworth’s city is calm and Blake’s is injured.
+Compare what the choices **do**, not only which choices were made.
+? What should each paragraph contain?
+. One poem in depth
+* One idea, with both poems
+. One device from each stanza
+: Point by point keeps the comparison running all the way through.
+? Which is a comparative thesis?
+. Both poems are about cities and use imagery.
+. Wordsworth’s poem is a sonnet and Blake’s has four stanzas.
+* Distance lets Wordsworth admire the city that Blake, at street level, can only accuse.
+: It explains why the difference exists. The others only list features.
+? What do you do after making two columns?
+* Ask what the similarities and differences add up to
+. Start writing about the first poem
+. Choose your favourite poem
+: That answer is your thesis, and it decides which points you keep.
+? Why is “all of A, then all of B” risky?
+. It isn’t allowed
+. It uses too many quotes
+* You may run out of time before you compare anything
+: There is then no space left for the comparison, which is the main task.
+
+## p1-6 | p1 | Writing the comparison | 6
+~ The eight steps of a comparative paragraph
+@flow 1. State the shared idea and the difference. | 2. Make a point about poem A. | 3. Quote poem A. | 4. Analyse a word, sound or line. | 5. Link to poem B: *whereas*, *by contrast*, *similarly*. | 6. Quote poem B. | 7. Analyse it. | 8. State what the contrast shows.
+Both poems should get about the same amount of analysis.
+= The whole essay
+- **Introduction:** both poets, both titles, the shared subject and the thesis.
+- **Three or four paragraphs:** one idea each, both poems in each.
+- **Conclusion:** what the two poems show together.
+% Worked example: PreBac 2026 pair, Hardy and Dickinson
+**[1]** Both speakers watch a small bird, but neither can fully understand it. **[2–3]** Hardy’s speaker hears the thrush and says that he ‘could think’ (29) there was hope in its song. **[4]** The modal verb ‘could’ names a possibility and not a belief. **[5–6]** Dickinson’s speaker goes further and acts: ‘I offered him a crumb’ (14). **[7]** The simple past tense adds no comment, but the bird leaves at once, so the kind act ends the meeting. **[8]** In both poems nature has a life of its own that human beings can observe but not share.
+The full answer to this pair is in **Exam, Worked answers**.
+! Linking with “also”
+x Blake also uses imagery.
+v Wordsworth’s simile makes the city beautiful, whereas Blake’s metaphor makes it a prison.
+“Also” only adds. “Whereas” tells the reader how the poems are related.
+? What is the job of step five, the link?
+. To repeat the first point
+* To show how poem B answers poem A
+. To end the paragraph
+: The link tells the reader whether poem B agrees, disagrees or goes further.
+? Which join is strongest?
+. Both poems are good examples of imagery.
+. In conclusion, they are similar and different.
+* In one poem silence means rest; in the other it means that nobody helps.
+: It states what the contrast means.
+? Which introduction works best?
+* William Wordsworth and William Blake both describe London, but from opposite heights…
+. In this essay I will compare two poems.
+. Poetry has existed for thousands of years.
+: It names both poets, gives the shared subject and has already begun to compare.
+
+## p2-1 | p2 | Audience and purpose | 4
+~ What Part 2 asks
+You explain **how a text tries to persuade its audience**. You do not say whether you agree with it.
+@flow **Writer** or speaker: who are they? | **Text:** what do they write, and which methods do they use? | **Audience:** who reads or listens? | **Purpose:** what should the audience think, feel or do afterwards?
+= Identify five things first
+- **Genre:** the type of text, such as an opinion column, a speech or a letter
+- **Audience:** the people it was written for
+- **Purpose:** what the writer wants from them
+- **Context:** when, where and why it was written
+- **Tone:** the writer’s attitude
+= Write the purpose as a full sentence
+*The writer wants* **[audience]** *to* **[think, feel or do something]**.
+“To persuade” is not enough, because it does not say whom or of what.
+% Worked example: the column in this app
+Text: “Nobody gets lost any more”, an opinion column of the same type as the PreBac 2026 article.
+- **Genre:** humorous opinion column
+- **Audience:** people who use a navigation app
+- **Purpose:** to make them put the phone away once a week
+- **Tone:** teasing, then serious for a moment, then friendly
+v The writer wants people who follow their phones without thinking to notice what they no longer see, and to walk without a map once a week.
+! Retelling the article
+x First the writer says that nobody gets lost. Then they talk about their nephew.
+v The writer begins with a nephew who does not know how to use the sun for direction, so the reader first laughs at someone else.
+Do not report **what** the text says. Explain **how** it affects the audience.
+? Which is the most precise purpose?
+. To inform the reader
+. To talk about phones
+* To make parents feel uneasy about their own phone use
+: It names the audience, the feeling and the target.
+? Why does audience matter?
+* The writer chooses methods that will work on those readers
+. The audience writes the article
+. It tells you how long the article is
+: A joke, a statistic or a memory only works if it suits the people reading.
+? What should Part 2 mainly explain?
+. Whether you agree with the writer
+* How the writing persuades its readers
+. What the article says, in order
+: You are analysing methods and their effect, not joining the debate.
+
+## p2-2 | p2 | Ethos, logos and pathos | 4
+~ Three ways to give reasons
+An **appeal** is a kind of reason that a writer gives the audience to agree.
+@fig appeals
+- **Ethos:** a reason to **trust** the writer.
+- **Logos:** a reason to **think** that the claim is true.
+- **Pathos:** something that makes the audience **feel** an emotion.
+= How to recognise them
+@table Appeal | Typical methods ;; ethos | experience, qualifications, admitting a fault, being fair to the other side ;; logos | facts, numbers, examples, causes and results ;; pathos | a story about one person, emotive words, humour, fear, guilt
+Most texts use all three. One sentence can use more than one.
+= Explain the choice and the order
+Ask which appeal is strongest, and why the writer uses it at this point. If a sad story comes after a statistic, the reader connects the number with a person.
+% Worked example: the speech in this app
+In “The last bus”, a night nurse asks a council what it would cost ‘to not have a nurse’.
+- **Logos:** she answers an argument about cost with another cost.
+- **Ethos:** she is a nurse, so she knows the hospital at night.
+- **Pathos:** the listeners imagine being ill with nobody there.
+v The question uses the council’s own argument about cost, but the cost it names is a risk to patients, so the listeners feel responsible.
+! Naming the appeal and stopping
+x The writer uses pathos here. The writer also uses logos.
+v The story about one patient makes the listener care about the figure that follows.
+? A writer admits, “I was wrong about this for years.” Which appeal is it mainly?
+* Ethos
+. Logos
+. None
+: Admitting a mistake makes a writer look honest, so we trust the rest.
+? “Four in ten shops on the street are empty.” Which appeal?
+. Pathos only
+* Logos
+. Ethos only
+: It is a figure offered as proof. It may also worry us, but its main job is reason.
+? What is the best question after naming an appeal?
+. Is it spelled correctly?
+. Can I find two more?
+* Why does the writer use it here, on these readers?
+: The answer explains the effect on this audience, which is analysis.
+
+## p2-3 | p2 | Tone and structure | 5
+~ Begin with the whole text
+**Structure** is the order of the parts. **Tone** is the attitude of the writer. Discuss them first, because they describe the whole text. Single techniques are details inside it.
+@flow Paragraph 1: **tone** and where it changes | Paragraph 2: **structure**, from the opening to the ending | Paragraphs 3 and 4: the two or three most important groups of **techniques**
+= What to look for in the structure
+- **Opening:** a question, a joke, a scene or a surprising fact
+- **Shift:** a change of subject, time, tone or person
+- **Widening:** from one case to a general problem
+- **Circular structure:** the ending returns to the beginning
+- **Delayed information:** something important is given late
+- **Short sentences** after long ones
+@fig widen
+% Worked example: a sentence about structure
+Text: “Nobody gets lost any more”.
+- **Step 1, first and last parts:** a nephew does not know what the sun is for; later he walks without his phone and finds a river.
+- **Step 2, name the structure:** circular.
+- **Step 3, effect:** the change in the nephew proves the writer’s point by example.
+v The column begins and ends with the nephew. Because he has changed by the end, the reader sees a result and does not have to accept the claim on trust.
+! Going through the text in order
+x In paragraph 1… in paragraph 2… in paragraph 3…
+v The writer gives the serious point only after several jokes, when the reader already likes the speaker.
+Group your points by **idea**. Following the order of the text leads to summary.
+? What should come first in a Part 2 body?
+. The rarest device you can name
+* Tone and how it changes
+. A summary of the text
+: Tone tells the reader of your essay the main idea before the details.
+? An article opens with a funny story and ends with a warning. What can you say?
+* The humour makes us relaxed, so the warning is more surprising
+. The writer changed their mind
+. The ending is a mistake
+: Explain why the order works on the reader.
+? “The article widens its focus” means it…
+. gets longer paragraphs
+* moves from one case to a bigger issue
+. adds more pictures
+: One example becomes a sign of something larger.
+? Why might a writer use a very short sentence after three long ones?
+. To save space
+. Because the idea is unimportant
+* To make the reader notice that idea
+: The sudden change in length draws attention to the short sentence.
+
+## p2-4 | p2 | Persuasive techniques | 5
+~ Technique, effect, purpose
+A **technique** is a deliberate way of using language. In the essay, naming it is only the first of three steps.
+@flow **Technique:** what is it called? | **Effect:** what does it do to the audience here? | **Purpose:** how does that help the writer’s aim?
+= Repetition and order
+- **Anaphora:** the same words at the **start** of several sentences.
+- **Epistrophe:** the same words at the **end**.
+- **Rule of three:** three items in a row. The last gets the most attention.
+- **Antithesis:** two opposites in the same sentence structure.
+- **Climax:** items arranged from least to most important.
+= Involving the reader
+- **Direct address:** “you”. The reader cannot remain a neutral observer.
+- **Inclusive “we”:** presents writer and reader as one group.
+- **Rhetorical question:** a question that expects no answer. The reader thinks of the answer.
+- **Imperative:** a verb that gives an instruction.
+- **Answering an objection early** (procatalepsis): the reader’s reason to disagree is removed.
+= Examples and word choice
+- **Anecdote:** a short account of one real event.
+- **Hyperbole:** deliberate exaggeration.
+- **Irony:** the words say one thing and mean another.
+- **Emotive language:** words chosen to cause a feeling, such as “abandoned” in place of “left”.
+% Worked example: the speech in this app
+*“It looks like Danny… It looks like the hands… It looks like the last face…”*
+- **Technique:** anaphora. ‘It looks like’ begins three sentences.
+- **Effect:** each sentence adds another real person to the phrase “low demand”.
+- **Purpose:** the councillors can no longer treat the passengers as a number, so it becomes harder to cancel the bus.
+! Choosing the rarest name
+x The writer uses epistrophe, hypophora and polysyndeton.
+v The repeated ending ‘nothing’ makes every promise sound empty.
+A simple name with a clear effect earns more than a rare name without one.
+? “No warning. No reason. No apology.” What is this?
+. Antithesis
+* Anaphora in a group of three
+. An anecdote
+: ‘No’ starts each part, and there are three. Each full stop makes the reader consider one complaint at a time.
+? Why does a writer mention an opponent’s argument?
+* To look fair and answer it before the reader can use it
+. To fill space
+. To change their own view
+: Dealing with an objection early builds trust and removes the reader’s excuse.
+? “We all know that feeling.” What does “we” do?
+. Shows there are several writers
+. Makes it more formal
+* Puts reader and writer on the same side
+: A reader who agrees about the feeling is more likely to agree with the argument.
+? What is the difference between “a crowd” and “a mob”?
+. Size
+* The feeling each word carries
+. Nothing
+: They could be the same people. The writer’s choice tells us how to feel about them.
+
+## p2-5 | p2 | Writing the commentary | 6
+~ The six steps of a Part 2 paragraph
+@flow **Point:** the method and its effect | **Where:** its place in the text | **Quotation:** a few words | **Analysis:** one word or feature | **Effect here:** what the audience thinks or feels at this moment | **Purpose:** how this helps the aim of the whole text
+Students leave out the last step most often. Without it, the paragraph describes a technique but does not explain why it is there.
+= The whole commentary
+- **Introduction:** genre, title, writer, purpose, tone, and your judgement of the main method.
+- **Body:** tone, structure, then two or three groups of techniques.
+- **Conclusion:** how persuasive the text is, for whom, and why.
+% Worked example: a full paragraph
+Text: “Nobody gets lost any more”.
+**[Point]** The writer admits a fault before criticising the reader. **[Where]** Early in the column, after laughing at a teenager, **[Quotation]** the writer admits using the arrow ‘to find my own car’. **[Analysis]** The example is absurd, because a person’s own car should be the easiest thing to find. **[Effect here]** The reader laughs and does not feel judged. **[Purpose]** This matters because the writer will soon ask readers to change a habit, and they accept the request more easily from someone who has the same fault.
+The full answers for both texts are in **Exam, Worked answers**.
+! A conclusion that lists techniques
+x In conclusion, the writer uses humour, facts and questions.
+v The column persuades mainly through its voice: a writer who shares the reader’s fault can ask the reader to change.
+? What do you analyse in the fourth step of the paragraph?
+. The purpose
+* One exact word or detail
+. The writer’s name
+: You explain one detail closely and then connect it with the purpose.
+? What must an introduction to Part 2 include?
+. Your opinion of the topic
+. A long quote
+* Type of text, writer, purpose and tone
+: Those four tell the examiner your main argument and tell you what each paragraph must prove.
+? Can you criticise the text in your conclusion?
+* Yes, if you explain for whom it might fail and why
+. No, never
+. Only by writing “I disagree”
+: A fair judgement shows independence. Keep it impersonal: “Some readers may feel…”
+? “This makes the reader want to read on.” What is wrong with it?
+. It is too long
+* It could be said about any text
+. It mentions the reader
+: Say what the reader feels about **this** subject at **this** point.
+
+## p2-6 | p2 | When the text is a speech | 4
+~ How a speech differs from an article
+A listener cannot go back and read a sentence again. A speech must therefore be **clear at first hearing** and **easy to remember**.
+@vs Article: read alone, at any speed. Sentences can be long. | Speech: heard once, in a group. It uses repetition, short sentences and simple words.
+= Features to look for
+- repetition of the main idea
+- lists of three
+- “we”, “you”, “tonight”, “in this room”
+- short sentences and pauses
+- a final line that is easy to remember
+= The occasion
+The **occasion** is the event at which the speech is given. Say who speaks, who listens and what will be decided. “Our town” asks for votes at an election. At a council meeting it reminds the councillors that the town does not belong only to them.
+Write **the speaker** and **the audience**, not “the writer” and “the reader”.
+% Worked example: the speech in this app
+Speech: “The last bus”. The council will vote on cancelling a late bus.
+- **Opening:** the speaker has ‘eleven minutes’ before leaving for work.
+- **Ending:** ‘I have a bus to catch.’
+- **Effect:** the speech ends because the speaker needs the bus under discussion.
+v The final sentence, ‘I have a bus to catch’, proves the need for the service in front of the people who may cancel it.
+! Ignoring the listeners
+x The writer uses repetition.
+v The repeated ‘It looks like’ forces the councillors to think of real people while they listen.
+? Why do speeches repeat key words so often?
+* Listeners can’t go back and reread
+. Speakers forget what they said
+. Repetition is a rule of grammar
+: Repetition helps listeners recognise and remember the main idea.
+? What should you mention early in an essay on a speech?
+. The speaker’s clothes
+* The occasion and the audience
+. The number of words
+: The setting explains why the methods were chosen.
+? “Tonight” in a speech mostly creates…
+. a rhyme
+. a statistic
+* a sense that this moment matters
+: It ties the words to the shared present, which suits a call to act.

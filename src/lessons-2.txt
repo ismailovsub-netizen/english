@@ -1,0 +1,1192 @@
+## oth-1 | oth | Othello: the whole story | 4
+~ What the play is about
+*Othello* is a tragedy by William Shakespeare from about 1603. A successful Black general in Venice is made to believe a lie about his wife, and he kills her.
+@fig othmap
+= The story in six stages
+@flow Othello, a Black general who serves white Venice, secretly marries Desdemona. | Iago, his officer, hates him and plans revenge. | War sends them all to Cyprus. A storm destroys the enemy fleet. | Iago hints that Desdemona loves Cassio, and uses a lost handkerchief as false proof. | Othello believes him and kills Desdemona. | Emilia reveals the truth. Othello kills himself.
+= The people
+- **Othello:** general of the Venetian army. He was not born in Venice.
+- **Desdemona:** his wife, daughter of a senator.
+- **Iago:** his ensign, a lower officer.
+- **Cassio:** his lieutenant, the officer directly below him.
+- **Emilia:** Iago’s wife. She serves Desdemona.
+- **Brabantio:** Desdemona’s father.
+- **Roderigo:** a rich man who wants Desdemona. Iago uses him.
+- **Bianca:** a woman in Cyprus who loves Cassio.
+= How this connects with belonging
+Othello has a place in Venice because the state needs him as a **general** and because of his **marriage**. Iago cannot defeat him in war, so he attacks Othello’s belief that he is truly accepted.
+% Worked example: from plot to argument
+Task type: Part 3. You need a claim about the play, not a summary.
+- **Plot:** Othello kills Desdemona because he thinks she is unfaithful.
+- **Ask why he believes it:** Iago tells him how Venetian women behave, and Othello thinks that an outsider cannot know.
+v Othello believes the lie because he is not sure that Venice, or a Venetian wife, could really accept him.
+! “Othello is just a jealous man”
+x Othello kills Desdemona because he is a jealous person.
+v Othello’s jealousy grows from a doubt that Venice’s prejudice has created: whether someone like him could be loved there.
+? Why does Iago want revenge?
+. Othello stole his money
+* Othello made Cassio lieutenant instead of him
+. Othello married his sister
+: The lost promotion is his first stated motive. Later he adds a suspicion about Emilia.
+? What false “proof” does Iago use?
+. A letter
+. A ring
+* A handkerchief
+: Othello’s first gift to Desdemona becomes the evidence against her.
+? What happens to the Turkish fleet?
+* A storm wrecks it
+. Othello defeats it in battle
+. It captures Venice
+: With no enemy outside, the danger comes from inside the camp.
+
+## oth-2 | oth | Acts 1 and 2: Venice to Cyprus | 5
+~ Two places with different conditions
+@vs Venice, Act 1: a city with laws and a Senate. Othello can speak and be heard. | Cyprus, Acts 2 to 5: a military island. Othello depends on what Iago tells him.
+The move matters because in Cyprus there is no neutral authority who can check a lie.
+= Act 1: Venice
+At night, Iago and Roderigo shout racist insults about Othello to Desdemona’s father. They do not say his name. He is ‘the Moor’ and ‘an old black ram’ (1.1).
+Brabantio accuses Othello of witchcraft. In the Senate, Othello explains that Desdemona loved him because of his life story. She speaks for herself and chooses her husband.
+> I do perceive here a divided duty. | 1.3
+The Senate accepts the marriage and sends Othello to defend Cyprus.
+= Act 2: Cyprus
+The storm destroys the Turkish fleet, so there is no war. Iago makes Cassio drunk, a fight begins, and Othello dismisses him.
+> Cassio, I love thee, / But nevermore be officer of mine. | 2.3
+Iago advises Cassio to ask Desdemona for help. He plans to make their conversations look like a love affair.
+% Worked example: analyse one word
+> Valiant Othello, we must straight employ you / Against the general enemy Ottoman. | 1.3
+- **Where:** the Duke greets Othello in the Senate.
+- **Word:** ‘employ’ means to use someone for work.
+- **What it suggests:** the Duke values Othello for his service.
+v The verb ‘employ’ shows that Venice’s welcome is practical. Othello is accepted because the state needs a general.
+! Ignoring Brabantio’s warning
+x Brabantio is defeated and leaves the story.
+v Brabantio warns Othello that Desdemona can deceive, and Iago repeats this argument in 3.3.
+> She has deceived her father, and may thee. | 1.3
+? Why does Venice accept the marriage so quickly?
+. Everyone is happy for the couple
+* It needs Othello to defend Cyprus
+. Brabantio changes his mind
+: The state has a war to fight. That makes the acceptance conditional.
+? What does ‘divided duty’ mean here?
+* Desdemona owes loyalty to both father and husband
+. Othello has two jobs
+. Cassio must choose a side
+: She respects her father but places her husband first, as her mother once did.
+? What does the move to Cyprus take away?
+. Othello’s title
+. Desdemona’s love
+* The laws and society that protected them
+: In Venice there was a Senate to hear the truth. In a garrison, Iago controls the story.
+? Why does Cassio go to Desdemona for help?
+. He loves her
+* Iago advises him to
+. Othello sends him
+: It looks like kind advice, but it creates the meetings that Othello will misread.
+
+## oth-3 | oth | Act 3: how Iago deceives Othello | 5
+~ What happens in Act 3 Scene 3
+At the start of this scene Othello loves and trusts his wife. At the end he plans her death. Iago changes his mind in **one conversation**, without showing any real evidence.
+@fig trust
+= Iago’s method
+@flow He reacts as if he has seen something: ‘Ha, I like not that.’ | He repeats Othello’s words and will not explain them. | He warns Othello against jealousy, which puts the idea in his mind. | He says that he knows how Venetian women behave. | He invents a dream and uses the handkerchief.
+Iago rarely makes a direct accusation. Othello has to guess, and he believes his own guesses.
+= Why Othello believes him
+> I know our country disposition well | 3.3
+‘Our country’ includes Iago and excludes Othello. Othello cannot check the claim, because he did not grow up in Venice. Soon he looks for the fault in himself:
+> Haply, for I am black / And have not those soft parts of conversation / That chamberers have | 3.3
+‘Haply’ means perhaps. ‘Chamberers’ are men with elegant social manners.
+% Worked example: analyse a reaction
+> Farewell! Othello’s occupation’s gone! | 3.3
+- **Situation:** he has heard only that his wife may be unfaithful.
+- **Surprise:** he says goodbye to his **profession**.
+- **Explanation:** his marriage and his command both depend on being respected in Venice. If one is false, he fears that he has lost both.
+v Othello’s use of his own name shows that he sees “Othello” as a role that he can lose.
+! “Iago proves it”
+x Iago proves to Othello that Desdemona is unfaithful.
+v Iago offers hints, an invented dream and a handkerchief. Othello asks for ‘the ocular proof’ (3.3), which means something he can see, but he accepts a story.
+? What is Iago’s main method in 3.3?
+. Showing clear evidence
+* Hinting, then holding back
+. Shouting threats
+: By refusing to speak he makes Othello do the imagining.
+? Why is the word ‘our’ in ‘our country’ important?
+* It excludes Othello from Venice without saying so directly
+. It shows they are friends
+. It is a grammatical mistake
+: Iago sounds helpful while reminding Othello that he is a foreigner.
+? Who gives Iago the handkerchief?
+. Desdemona
+. Bianca
+* Emilia
+: She finds it after Desdemona drops it, and doesn’t know what he wants it for.
+? Why does Othello say goodbye to his ‘occupation’?
+. He has been sacked
+* His public and private selves are bound together
+. He wants to retire
+: Once he thinks the marriage is false, the soldier feels false as well.
+
+## oth-4 | oth | Acts 4 and 5: the ending | 5
+~ What dramatic irony is
+**Dramatic irony** means that the audience knows something that a character does not know. We hear Iago’s plans, so we know that Desdemona is innocent while Othello prepares to kill her.
+@vs The audience knows: Iago lies. Desdemona is faithful. | Othello believes: Iago is honest. Desdemona is false.
+The effect is fear and pity. We see each mistake before it has its result, and we cannot prevent it.
+= Act 4
+Othello’s language breaks into short phrases, and he has a fit. He hits Desdemona in front of visitors from Venice.
+> Is this the noble Moor whom our full senate / Call all in all sufficient? | 4.1
+Emilia tells Desdemona that wives have the same feelings as husbands:
+> Let husbands know / Their wives have sense like them. | 4.3
+= Act 5
+Othello kills Desdemona. Emilia tells the truth about the handkerchief, and Iago kills her. Iago then refuses to explain himself.
+> Demand me nothing. What you know, you know. / From this time forth I never will speak word. | 5.2
+% Worked example: the last speech, two readings
+> I took by th’ throat the circumcisèd dog, / And smote him, thus. | 5.2
+Othello describes how he once killed an enemy of Venice. On ‘thus’ he stabs himself.
+- **Reading 1:** he accepts his guilt and punishes himself.
+- **Reading 2:** he tries to control how Venice will remember him.
+- **Judgement:** he acts as the defender of Venice **and** as the enemy who is killed, so the line shows that he never fully belonged to either side.
+! A simple moral
+x Othello redeems himself at the end.
+v The last speech can be read as honest guilt or as a last attempt to control his reputation.
+Give both readings and then choose. This shows independent thought.
+? What does Lodovico’s question in 4.1 show?
+* How far Othello has fallen from his public image
+. That Lodovico is lost
+. That the Senate never liked Othello
+: He compares the man he sees with the reputation he had heard of.
+? Why does Emilia die?
+. She tries to steal the handkerchief back
+* She tells the truth and Iago stabs her
+. Othello mistakes her for Desdemona
+: She breaks the rule that a wife must obey, and pays with her life.
+? What does the audience know throughout that Othello doesn’t?
+. Where the Turks are
+. That Cassio will rule Cyprus
+* That Iago is lying
+: This gap is dramatic irony, and it turns ordinary lines such as “honest Iago” into painful ones.
+? On which word does Othello stab himself?
+. ‘dog’
+* ‘thus’
+. ‘well’
+: The word acts out the deed, joining the story he tells to the body on stage.
+
+## oth-5 | oth | Othello | 4
+~ How Othello changes
+@fig trust
+At the beginning Othello trusts his own worth. At the end he sees himself as Venice’s enemy. An essay should explain **what causes** the change.
+= At the beginning
+> My parts, my title, and my perfect soul / Shall manifest me rightly. | 1.2
+‘Parts’ are his abilities, ‘title’ is his rank and ‘perfect soul’ is his clear conscience. ‘Shall’ shows that he is certain. His verse is long, regular and controlled.
+= Why he falls
+- He trusts Iago, because Iago is a Venetian and seems to know Venice.
+- He accepts the prejudice against his colour.
+- He depends completely on Desdemona.
+> But there where I have garnered up my heart, / Where either I must live or bear no life | 4.2
+To ‘garner’ is to collect and store grain. He has placed all his hope in one person, so he has nothing left when he thinks he has lost her.
+= Is he a tragic hero?
+A **tragic hero** is a person of high position who makes a serious error, falls, and understands the truth too late. The error is called **hamartia**. The moment of understanding is **anagnorisis**.
+Othello fits this pattern. The question is where the cause lies: in him, in Iago or in Venice.
+% Worked example: PreBac 2023 (b), adapted to belonging
+*How does belonging, or its loss, decide the outcome of characters’ lives?*
+- **Claim:** Othello’s loss of belonging begins in his mind.
+- **Evidence:** ‘Haply, for I am black’ (3.3).
+- **Analysis:** ‘for’ means because. He gives his colour as the reason.
+v Othello is destroyed by Iago’s lie, but the lie succeeds because Venice has already taught him to doubt that he could be loved.
+! One adjective for the whole man
+x Othello is gullible.
+v Othello trusts Iago for a reason: Iago offers information about a society that has never fully included Othello.
+? What does Othello trust to defend him in Act 1?
+. Desdemona’s money
+* His qualities, rank and conscience
+. Iago’s friendship
+: ‘My parts, my title, and my perfect soul.’ He thinks merit will be enough.
+? What does ‘garnered up my heart’ suggest?
+* He has stored everything he needs in Desdemona
+. He has become a farmer
+. He has stopped loving her
+: Stored grain keeps you alive, so losing her means losing his future.
+? What happens to his speech when he loses control?
+. It becomes more poetic
+. It stays the same
+* It breaks into fragments and ugly images
+: He begins to sound like Iago, which shows whose mind is now in charge.
+
+## oth-6 | oth | Iago | 4
+~ What Iago is and what he seems
+@vs What the others see: ‘honest Iago’, a loyal soldier who gives useful advice. | What the audience sees: a man who lies to everyone and explains his plans to us.
+The word ‘honest’ is used about him again and again. This is **verbal irony** from the author: the word means the opposite of the truth.
+= His stated reasons
+- Othello chose Cassio as lieutenant.
+- He suspects that Othello slept with Emilia.
+- He insults Othello’s race.
+- He envies Cassio: ‘He hath a daily beauty in his life / That makes me ugly’ (5.1).
+He gives many reasons, and none seems strong enough to explain what he does. The critic Coleridge called this “motive-hunting”: he looks for reasons for a hatred that he already feels.
+= His methods
+- **Soliloquies:** he speaks alone on stage and tells the audience his plans.
+- **Hints:** he makes others guess, so that they trust their own conclusion.
+- **Animal imagery:** he describes love as something ugly and physical.
+- **Other people’s good qualities:** he uses Desdemona’s kindness and Othello’s trust against them.
+% Worked example: Iago and belonging
+> We cannot all be masters, nor all masters / Cannot be truly followed. | 1.1
+- **What he says:** some men must serve, but servants need not be loyal.
+- **How he says it:** as a general rule, with ‘we’ and ‘all’.
+- **What it hides:** his own anger that he was not promoted.
+v Iago is a white Venetian man and belongs by birth, yet he feels denied the rank he deserves. Shakespeare shows that an insider can also feel excluded, and can make others pay for it.
+! “Iago is evil”
+x Iago is evil and likes being evil.
+v Iago hides a personal grievance behind general statements, so that his hatred sounds reasonable.
+? Why do Iago’s soliloquies matter?
+. They show that he is lonely
+* They let the audience know the plan before the victims do
+. They explain exactly why he hates Othello
+: This creates dramatic irony. As for “why”, he never gives one clear answer.
+? What is the irony of ‘honest Iago’?
+* The least honest character gets the label
+. He is honest at the end
+. He is the only one who tells jokes
+: Every use reminds us how wrong the others are.
+? How can Iago be linked to belonging?
+. He is a foreigner in Venice
+. He has no job
+* He is an insider who feels denied his place
+: His resentment shows that belonging on paper is not the same as feeling valued.
+
+## oth-7 | oth | Desdemona, Emilia, Bianca, Cassio | 5
+~ How the women are judged
+@table Character | What she does | What men call her ;; Desdemona | is faithful | ‘that cunning whore of Venice’ (4.2) ;; Emilia | tells the truth | ‘Villainous whore!’ (5.2) ;; Bianca | loves Cassio | ‘strumpet’ (5.1)
+In this society a woman’s position depends on her **sexual reputation**, and men decide what that reputation is.
+= Desdemona
+In Act 1 she speaks with confidence to the Senate. As Othello suspects her, she says less and defends herself less. Her last words protect him:
+> Nobody, I myself. Farewell. / Commend me to my kind lord. | 5.2
+This may be love, forgiveness, or the behaviour of a wife who has learned to accept blame.
+= Emilia
+She gives Iago the handkerchief to please him. In Act 5 she disobeys him and tells the truth.
+> ’Tis proper I obey him, but not now. | 5.2
+‘Proper’ accepts the rule that a wife must obey. ‘But not now’ breaks it. Iago kills her.
+= Bianca and Cassio
+- **Bianca** answers the insult: ‘I am no strumpet, but of life as honest / As you that thus abuse me’ (5.1).
+- **Cassio** loses his rank and feels that he has lost his identity: ‘I have lost the immortal part of myself’ (2.3).
+Cassio recovers his position and governs Cyprus at the end. The women do not recover theirs.
+% Worked example: one line, two readings
+> Am I that name, Iago? | 4.2
+- **Reading 1:** Desdemona is so innocent that she cannot say the word “whore”.
+- **Reading 2:** she sees that a man’s name for her can change who she is in the eyes of others.
+v The second reading connects the line with the theme: Desdemona is losing the power to define herself.
+! “Desdemona is weak”
+x Desdemona is weak and passive.
+v Desdemona speaks boldly in Act 1, so her silence in Act 5 shows what suspicion and marriage have done to her.
+? How does Desdemona change?
+. From quiet to bold
+* From bold to quiet
+. She doesn’t change
+: The more Othello suspects her, the less he listens to her.
+? What makes ‘but not now’ powerful?
+* Emilia admits the rule of obedience and breaks it
+. It shows she is late
+. It means she will obey later that day
+: Three small words separate her from her husband in public.
+? What does Cassio think he has lost in 2.3?
+. His sword
+. Desdemona
+* The part of himself that lives on: his good name
+: He treats reputation as his soul. Iago calls it an ‘idle and most false imposition’.
+? What do the three women have in common?
+. They are all from Venice
+* Men define them by their sexual reputation
+. They all survive
+: Their actual behaviour matters less than what men say about them.
+
+## oth-8 | oth | Symbols and language | 4
+~ What a symbol does
+A **symbol** is an object that exists in the story and also stands for an idea. A **motif** is an image or word that returns several times.
+The handkerchief stands for faithful love. Its meaning depends on who has it:
+@flow Othello’s mother owned it. He gives it to Desdemona: **love and family**. | Desdemona drops it. Emilia picks it up. | Emilia gives it to Iago: **a tool for his plan**. | Iago leaves it in Cassio’s room: **false proof**. | Bianca is asked to copy it, and Othello sees it: **public evidence**.
+> That handkerchief / Did an Egyptian to my mother give. | 3.4
+= Repeated images
+- **Black and white:** characters connect black with evil and white with good. The play questions this, because the cruellest character is a white Venetian.
+- **Animals:** Iago uses them first (‘Barbary horse’, 1.1). Later Othello uses them too: ‘Goats and monkeys!’ (4.1).
+- **Heaven and hell:** ‘O, the more angel she, / And you the blacker devil!’ (5.2).
+= Verse and prose
+**Verse** is written in lines with a regular rhythm. **Prose** is ordinary writing without lines. At first Othello speaks long, regular verse. Iago often speaks prose to Roderigo. When Othello is upset in 4.1, his verse breaks into prose and short phrases.
+% Worked example: a change of language
+- **Act 1:** ‘Rude am I in my speech’ (1.3). He says this in controlled, elegant verse.
+- **Act 4:** ‘Goats and monkeys!’ (4.1).
+- **What changed:** he now uses animal images, which belonged to Iago.
+v Othello’s language begins to resemble Iago’s before he commits the murder, which shows how far Iago controls his thoughts.
+! Naming a symbol and stopping
+x The handkerchief is a symbol of love.
+v The handkerchief has a different meaning for each person who holds it, so a private gift can become public evidence.
+? Why does the handkerchief matter so much to Othello?
+. It was expensive
+* It links his mother, his past and his marriage
+. It belonged to the Duke
+: He has almost nothing else from his old life.
+? What does it mean when Othello says ‘Goats and monkeys!’?
+* He has begun to think in Iago’s images
+. He is ordering dinner
+. He misses Africa
+: Animal language belonged to Iago in Act 1.
+? In general, who speaks the grandest verse early in the play?
+. Iago
+. Roderigo
+* Othello
+: When his verse later breaks down, we hear that he has lost control.
+
+## oth-9 | oth | The context of Othello | 4
+~ What context is
+**Context** is the situation in which a text was written and first seen: history, beliefs and laws. It earns marks only when it **helps to explain a line**.
+@flow Choose a line. | Choose one fact that changes how we understand it. | Explain the line with the fact, in one sentence.
+= Four useful facts
+- **Venice** was a rich trading republic. It employed foreign generals, so a man could serve the state without being accepted as an equal.
+- **Cyprus** was a Venetian island on the border with the Ottoman Empire. The Ottomans took it in 1570–71.
+- **“Moor”** was a general word for people from North Africa, for Muslims and for Black people. Letters sent by Elizabeth I’s government in 1596 tried to remove “blackamoors” from England.
+- **Marriage:** a daughter was expected to obey her father and marry with his permission.
+% Worked example: use one fact
+> If virtue no delighted beauty lack, / Your son-in-law is far more fair than black. | 1.3
+- **Fact:** ‘fair’ could mean pale, beautiful and good.
+- **Explanation:** the Duke praises Othello by saying that he is “fair”, not “black”.
+v Because ‘fair’ joined pale skin with goodness, the Duke’s praise treats Othello as an exception and leaves the prejudice against blackness unchanged.
+! A separate history paragraph
+x In 1604 King James was on the throne and women had few rights. Moving on to the play…
+v Because a wife’s reputation also decided her husband’s honour, Iago needs only a rumour to destroy Othello.
+? When does context earn marks?
+. When it comes in the first paragraph
+* When it changes how we understand a line
+. When it includes a date
+: Fold it into the analysis in a sentence, then return to the words.
+? What does Venice’s use of foreign generals suggest?
+* A person can be useful to a state without fully belonging
+. Venice had no enemies
+. Othello was born in Venice
+: This helps to explain the word ‘employ’ in 1.3.
+? Why is the Duke’s ‘more fair than black’ double-edged?
+. He is lying about Othello
+. It is a joke about hair
+* It praises Othello by treating blackness as a fault
+: The compliment depends on the prejudice.
+
+## ns-1 | ns | North and South: the whole story | 4
+~ What the novel is about
+*North and South* is a novel by Elizabeth Gaskell, first published in 1854–55. A young woman from the rural South of England has to move to an industrial town in the North. She learns to understand its people and changes her opinion of them.
+@fig nsmap
+= The story in six stages
+@flow Margaret Hale lives in Helstone, a village in the South. | Her father leaves the Church of England, and they move to Milton, a factory town. | She argues with John Thornton, who owns a mill, and becomes friends with the Higgins family, who work in one. | A strike becomes a riot. She protects Thornton. He proposes, and she refuses. | Her parents die, her brother visits in secret, and she tells a lie that Thornton discovers. | She inherits money, he loses his business, and they agree to marry.
+= The people
+- **Margaret Hale:** intelligent, proud and kind.
+- **John Thornton:** owner of Marlborough Mills. He became rich through his own work.
+- **Nicholas Higgins:** a mill worker and member of the Union.
+- **Bessy Higgins:** his daughter, who is dying from lung disease.
+- **Mr and Mrs Hale:** Margaret’s parents.
+- **Frederick:** her brother. He took part in a mutiny and cannot live in England.
+- **Mrs Thornton:** Thornton’s strict and loyal mother.
+- **Mr Bell:** Margaret’s godfather, who leaves her his money.
+= How this connects with belonging
+At first Margaret thinks that she belongs to the **place** where she grew up. Later she sees that belonging can be **made**, through friendship, work and understanding.
+% Worked example: from plot to argument
+Task type: Part 3.
+- **Plot:** Margaret moves to Milton, dislikes it and later likes it.
+- **Ask why:** the town does not change. She gets to know the people.
+v Gaskell shows that a place becomes home when a person understands and cares about the people who live there.
+! “It’s a love story”
+x *North and South* is a romance with some factories in it.
+v The relationship between Margaret and Thornton shows, in two people, how the South and the North might learn to understand each other.
+? Why do the Hales leave Helstone?
+. They run out of money
+* Mr Hale can no longer accept the Church’s teaching
+. Margaret wants to live in a city
+: His conscience costs the family its home, because the house comes with the job.
+? Who is Nicholas Higgins?
+. A mill owner
+. Margaret’s brother
+* A mill worker and union man
+: His friendship is one of the first things that makes Milton bearable.
+? What is Milton based on?
+* Manchester
+. London
+. Oxford
+: Gaskell lived in Manchester and knew its mills and its poverty.
+
+## ns-2 | ns | Chapters 1 to 15: moving north | 5
+~ Two sets of values
+@vs Margaret’s South: old families, the Church, countryside, good manners. She looks down on trade. | Thornton’s North: work, business, change, independence. He respects people who rise by effort.
+Each thinks that the other’s way of life is worse. The first fifteen chapters show why both are partly wrong.
+= Helstone and the move
+> Helstone is like a village in a poem—in one of Tennyson’s poems. | Ch. 1
+Margaret describes an ideal and not a real village. She is also prejudiced against people in trade:
+> I don’t like shoppy people. | Ch. 2
+The family moves because her father can no longer accept the teaching of his Church. Milton is dark, noisy and expensive.
+= Finding people
+Nicholas and Bessy Higgins speak to her in the street. He calls her ‘a foreigner’, but they become friends.
+> From that day Milton became a brighter place to her. | Ch. 8
+The narrator gives the reason: she has ‘found a human interest’ there.
+= The argument about masters and men
+Thornton believes that an owner may decide without explaining. Margaret disagrees:
+> I see two classes dependent on each other in every possible way | Ch. 15
+**Dependent on each other** means that the owners need the workers as much as the workers need the owners.
+% Worked example: the handshake, Ch. 10
+Thornton offers Margaret his hand. She is not used to this custom and only bows. He thinks that she is proud.
+- **Custom:** in Milton, people shake hands when they say goodbye.
+- **Mistake:** each judges the other by their own rules.
+v Gaskell uses a small gesture to show how a difference in custom can look like an insult.
+! “Margaret is always right”
+x Margaret teaches the rude Northerners how to behave.
+v Margaret arrives with prejudices of her own, and the people of Milton show her that they are wrong.
+? What does ‘like a village in a poem’ reveal?
+* Margaret loves an ideal more than a real place
+. Margaret writes poetry
+. Helstone is famous
+: The simile compares her home with literature, so real life cannot be as perfect.
+? What first makes Milton ‘brighter’?
+. Better weather
+. A bigger house
+* Meeting the Higginses
+: It is the ‘human interest’. People, not scenery, turn a town into a home.
+? What does Thornton value most?
+. Old families and good manners
+* Work, struggle and rising by your own effort
+. Peace and quiet
+: He would rather work and fail in the North than live in easy comfort in the South.
+? What does the handshake moment show?
+* Different customs being read as rudeness
+. That Margaret hates Thornton
+. That Thornton is ill
+: The misunderstanding comes from different customs, and both of them feel insulted.
+
+## ns-3 | ns | Chapters 16 to 30: strike and riot | 5
+~ What a strike is
+In a **strike**, workers refuse to work until their employer accepts their demands. A **union** is an organisation of workers who act together.
+@flow The owners refuse to raise wages. | The Union begins a strike. | Thornton brings workers from Ireland to replace the strikers. | A hungry crowd attacks his mill. | Margaret protects him and is injured.
+= Both sides
+Higgins supports the strike: ‘we’re resolved to stand and fall together’ (Ch. 17). Boucher, another worker, has starving children and is afraid of the Union as well as the owners. Gaskell shows that both groups suffer and that both make mistakes.
+= The riot, Ch. 22
+> Go down and face them like a man. | Ch. 22
+Margaret sends Thornton to speak to the crowd. She sees that they will throw things and puts herself in front of him. A stone hits her.
+She says that any woman would have done it. Other people think that she loves him.
+= The proposal, Ch. 24
+Thornton proposes, and she refuses angrily.
+> You look as if you thought it tainted you to be loved by me. | Ch. 24
+‘Tainted’ means made dirty. He thinks that she despises his class.
+% Worked example: a scene of unity
+> Margaret the Churchwoman, her father the Dissenter, Higgins the Infidel, knelt down together. It did them no harm. | Ch. 28
+- **Three labels:** a member of the Church, a man who left it, and a man without religion.
+- **One verb:** ‘knelt’ is an action that they share.
+- **Short last sentence:** it answers readers who might object.
+v Gaskell names three different beliefs and then joins them with ‘together’, so that shared grief matters more than religious difference.
+! Good side, bad side
+x The strikers are violent and Thornton is the victim.
+v Gaskell shows Boucher’s hungry children and Thornton’s courage in the same part of the novel, so the reader understands both sides.
+? Why does Margaret shield Thornton?
+. She has secretly agreed to marry him
+* She feels responsible and won’t watch a man be hurt
+. Her father asked her to
+: She sent him into danger. She insists any woman would have done it.
+? Why is Boucher important?
+* He suffers from both the masters and the Union
+. He leads the Union
+. He owns the mill
+: Through him Gaskell shows that a group that acts together can also harm people.
+? What unites the three who kneel in Ch. 28?
+. The same religion
+. A shared love of Milton
+* Grief and kindness, despite different beliefs
+: Three labels in one sentence, and then ‘together’.
+? What does ‘tainted’ tell us about Thornton?
+. He is dirty from the mill
+* He feels that she thinks he is beneath her
+. He is angry with his mother
+: The word means stained. His pride has heard class contempt in her refusal.
+
+## ns-4 | ns | Chapters 31 to 52: loss and return | 5
+~ How the last part is arranged
+@flow **Loss:** Mrs Hale, Boucher, Mr Hale and Mr Bell die. | **Lie:** Margaret protects her brother with a lie. | **Return:** she visits Helstone and sees that it has changed. | **Reversal:** she becomes rich, and Thornton loses his business. | **Union:** they agree to marry.
+= The lie
+Frederick visits his dying mother in secret. At the station a man recognises him, falls in a struggle and later dies. A policeman asks Margaret if she was there.
+> I was not there. | Ch. 34
+Thornton is a magistrate and knows that this is false. He stops the inquiry, but he thinks that Frederick is her lover.
+= Higgins and Thornton
+Boucher drowns himself. Higgins looks after his children and asks Thornton for work. Thornton refuses, checks the story, and then goes to Higgins himself:
+> Will you take work with me? | Ch. 39
+‘With me’ suggests cooperation. “For me” would only suggest an employer and a servant.
+= Helstone again
+In Ch. 46 Margaret returns and finds ‘change everywhere’. She accepts that ‘the progress all around me is right and necessary’. Her home is no longer in the past.
+% Worked example: the roses, Ch. 52
+At the end Thornton shows Margaret dried roses from Helstone.
+> I wanted to see the place where Margaret grew to what she is | Ch. 52
+- **What roses meant before:** the home that she lost.
+- **What they mean now:** he wanted to understand her past.
+v The roses connect the South with a man from the North, so Margaret’s old home becomes part of her new life.
+! Only one person is saved
+x Thornton marries Margaret and she finally has a home.
+v Margaret brings money and Thornton brings experience, so each depends on the other, as she said of the ‘two classes’ in Ch. 15.
+? Why does Margaret lie?
+. To hide a theft
+* To protect Frederick
+. To win Thornton’s respect
+: The truth could lead to his capture, and he could be hanged for mutiny.
+? What is special about ‘work with me’?
+* It suggests partnership, not just orders
+. It is a grammar mistake
+. It means the job is unpaid
+: A small preposition marks the beginning of respect between master and man.
+? How does Margaret feel about Helstone in Ch. 46?
+. She wants to stay for ever
+. She hates it
+* She still finds it lovely, but knows that she has moved on
+: It will always be ‘the prettiest spot in the world’ to her, but it is no longer her future.
+? What do the roses suggest at the end?
+. That Thornton likes gardening
+* Her past can live inside a new, shared home
+. That she will move back South
+: He went to find where she came from, so place becomes part of love.
+
+## ns-5 | ns | Margaret and Thornton | 5
+~ How two characters change
+A **Bildungsroman** is a novel about a young person who grows up through experience. Margaret changes in this way, and Thornton changes too.
+@table | At first | Later ;; Margaret on the North | ‘shoppy people’ (Ch. 2) | ‘I must speak factory language’ (Ch. 29) ;; Margaret on herself | others decide for her | she ‘must one day answer for her own life’ (Ch. 49) ;; Thornton on workers | ‘despotism’ is the best rule for them (Ch. 15) | he wants contact beyond the ‘cash nexus’ (Ch. 51)
+**Despotism** is rule by one person with complete power. The **cash nexus** is a relationship based only on money.
+= Why they change
+They change because other people answer them. Higgins corrects Margaret about the Union, and Margaret makes Thornton explain himself. Thornton learns from Higgins that a worker can be a friend.
+= What stays the same
+> Be always the same John Thornton in whatever circumstances | Ch. 50
+His mother says this when his business fails. He refuses to risk other people’s money, so he loses his mill but keeps his honesty.
+% Worked example: narrator and dramatic irony
+The narrator tells us what each character thinks. We know that Thornton still loves Margaret while she believes that he despises her.
+- **In the novel:** the reader knows more than the characters and hopes that they will discover the truth.
+- **In *Othello*:** the audience knows more too, but fears the result.
+v Both writers give the audience more knowledge than the characters have, but Gaskell uses it to create hope and Shakespeare uses it to create fear.
+! A change without a cause
+x Margaret changes a lot in the novel.
+v Margaret changes because Higgins, Bessy and Thornton each challenge an opinion that she had never questioned.
+? What does ‘I must speak factory language’ show?
+* She accepts Milton as a place she lives in
+. She has forgotten how to speak properly
+. She is mocking her mother
+: Language is a sign of belonging, and she defends using it.
+? How does Thornton’s view of his workers change?
+. He comes to fear them
+* He moves from ruling them to meeting them
+. It stays the same
+: The turn comes through Higgins, one man he gets to know.
+? What is a Bildungsroman?
+. A novel about factories
+. A novel told in letters
+* A novel about growing up through experience
+: Margaret’s mistakes and losses teach her who she is.
+
+## ns-6 | ns | The other characters | 4
+~ What minor characters do
+A **minor character** has a small part but can show one idea clearly. In an essay, one minor character can support a whole paragraph.
+@fig nsrel
+= The workers
+- **Higgins:** proud and generous. He supports the Union and later cares for Boucher’s children.
+- **Bessy:** cotton dust has destroyed her lungs. ‘The fluff got into my lungs, and poisoned me’ (Ch. 13).
+- **Boucher:** too poor to strike. He joined the Union ‘without his heart going with it’ (Ch. 36). In the end he drowns himself.
+= The families
+- **Mr Hale:** follows his conscience, but makes Margaret tell her mother about the move.
+- **Mrs Hale:** unhappy in Milton. She wants to see Frederick before she dies.
+- **Frederick:** opposed a cruel captain. He would face a death sentence in England, so he lives in Spain.
+- **Mrs Thornton:** devoted to her son. She promises to be ‘a true friend’ but ‘Not a tender friend’ (Ch. 30), and she keeps her word.
+% Worked example: Boucher in an essay
+Task type: PreBac 2024 (a), adapted. *Is the desire to belong a weakness or a strength?*
+- **Claim:** a group can harm the people it wants to protect.
+- **Evidence:** Boucher was made to join ‘without his heart going with it’ (Ch. 36).
+- **Analysis:** ‘heart’ means real agreement. He is a member by force and not by choice.
+v Boucher belongs to the Union in name only. Gaskell uses him to show that membership without choice gives no real support.
+! A list of characters
+x There are many characters, such as Higgins, Bessy, Boucher and Mr Bell.
+v Higgins gains a new family when he takes responsibility for Boucher’s children.
+? What made Bessy ill?
+. Hunger
+* Cotton fluff from the mill
+. The Milton fog
+: It is a physical picture of what industry takes from workers.
+? What does Mrs Thornton promise?
+* To be a true friend, but not a tender one
+. To love Margaret like a daughter
+. To send her back South
+: Her honesty about the limits makes the promise more believable.
+? Why can’t Frederick live in England?
+. He can’t afford it
+. He doesn’t like the weather
+* He could be hanged for mutiny
+: He is the clearest example of someone excluded by his own country.
+
+## ns-7 | ns | Symbols and narrative method | 4
+~ Objects that carry ideas
+@table Object | Literal meaning | Idea ;; roses | flowers of Helstone | home, the past, and finally the couple ;; smoke and fluff | pollution from the mills | what industry does to people ;; hands | part of the body | workers seen only as labour; also contact between people ;; meals | food | who is included and who is not
+= How the story is told
+- **Omniscient narrator:** a narrator who knows what every character thinks. The reader sees both sides of an argument.
+- **Free indirect style:** the narration uses a character’s thoughts and words without “she thought”.
+- **Dialect:** regional speech in writing: ‘North an’ South has each getten their own troubles’ (Ch. 37). It gives workers a voice of their own.
+- **Debate:** long conversations let both sides argue.
+- **Return to earlier places:** Margaret goes back to London and Helstone, so the reader can see how she has changed.
+% Worked example: “hands”
+Owners call their workers “hands”.
+- **Technique:** synecdoche. A part (the hand) names the whole (the person).
+- **Effect:** the word includes only the part that works. Thoughts and feelings are left out.
+v By making Thornton meet Higgins in his home, Gaskell corrects the word: the reader sees a father and a thinker, and not a pair of ‘hands’.
+! Treating description as fact only
+x Gaskell writes about smoke because Manchester was smoky.
+v Gaskell describes the smoke before she introduces the people, so Margaret and the reader judge the town by its dirt first.
+? What does calling workers “hands” do?
+* Reduces people to their usefulness
+. Praises their skill
+. Shows they are friends with the masters
+: A part stands for the whole (synecdoche), and what is missing is the person.
+? Why does Gaskell write Higgins’s speech in dialect?
+. To make fun of him
+* To give him a voice of his own, with dignity
+. Because she couldn’t spell
+: He often wins arguments in that voice.
+? How does the story’s “circle” help Gaskell?
+. It saves her from inventing new places
+. It proves that nothing changes
+* It lets us measure how much Margaret has changed
+: Same places, different Margaret.
+
+## ns-8 | ns | The context of North and South | 4
+~ England in the 1850s
+In the first half of the nineteenth century, factories changed the North of England. Towns grew quickly, and many workers were poor. Many readers in the South knew little about this life. Gaskell lived in Manchester and wrote partly to explain it.
+@vs The South in the novel: farming, old families, the Church. | The North in the novel: factories, new wealth, conflict over wages.
+= Five useful facts
+- **Industry:** people moved from villages to fast-growing towns such as Manchester. Milton is based on it.
+- **Strikes:** a long strike and lockout took place in Preston in 1853–54, just before the novel appeared.
+- **Ireland:** after the famine of the 1840s, many poor Irish people came to northern towns. Some were hired to replace strikers.
+- **Women:** middle-class women were expected to stay at home. Acting in public could damage their reputation.
+- **The Church:** a clergyman who rejected its teaching lost his work and his house.
+= The first readers
+The novel appeared in weekly parts in *Household Words*, a magazine edited by Dickens. Many of its readers shared Margaret’s first prejudices, so they could change their opinions together with her.
+% Worked example: use one fact
+> I must have hands from Ireland. | Ch. 18
+- **Fact:** the famine had left many Irish people desperate for work.
+- **Explanation:** Thornton uses one poor group to defeat another.
+v Because many Irish workers came to England to escape famine, the word ‘hands’ is especially cold: Thornton speaks of desperate people only as labour.
+! Too much history
+x The Industrial Revolution began in the 18th century with the spinning jenny…
+v For readers who had never met a union man, Higgins’s clear explanation of the strike corrects the idea that strikers are only violent.
+? Why is Margaret a useful guide for the first readers?
+* She shares their prejudices and learns alongside them
+. She has worked in a mill
+. She is a member of a union
+: Her mistakes are theirs, so her change invites them to change.
+? Why is acting in public risky for Margaret?
+. It is against the law
+* A woman’s reputation could be damaged by gossip
+. Factories are cold
+: The servants’ talk after the riot shows how fast a name can suffer.
+? How was the novel first published?
+. As a play
+. As a single book in 1800
+* In weekly parts in a magazine
+: Each part had to hold readers until the next week.
+
+## bel-1 | bel | What belonging means | 5
+~ A definition
+To **belong** is to be accepted as a real member of a place, a family or a group, and to feel that you are one. It has two sides, and both are needed:
+@vs What others do: they include you, give you a role and use your name. | What you feel: you believe that you have a right to be there.
+Othello has a role in Venice but is not sure that he is accepted. Margaret is safe in her aunt’s house in London but does not feel that it is her home.
+= Four ways to belong
+- **By birth:** family, country or class. Brabantio, Margaret in Helstone.
+- **By service:** work or courage. Othello, Thornton.
+- **By choice:** love or friendship. Desdemona, Higgins with Boucher’s children.
+- **On conditions:** only while you are useful. Othello in Venice.
+Most exam questions ask, directly or indirectly, **who decides** if someone belongs.
+= The main contrast between the texts
+In *Othello*, belonging depends on what other people believe, so one liar can destroy it. In *North and South*, belonging grows when people learn about each other, so it can continue after a loss.
+You can adapt this contrast to almost every question.
+% Worked example: PreBac 2024 (b), adapted
+*How is the theme of belonging explored in the set texts?*
+- **Step 1, key word:** ‘how’ asks for the writers’ methods.
+- **Step 2, evidence:** ‘I have done the state some service, and they know’t’ (5.2).
+- **Step 3, analysis:** Othello asks to be judged by his ‘service’, which means work for the state.
+- **Step 4, compare:** Margaret finds ‘a human interest’ (Ch. 8) in Milton, which is a personal bond.
+v Shakespeare lets Othello define himself by his service to Venice, whereas Gaskell’s narrator explains Margaret’s change by her interest in people. One bond ends with the work; the other does not.
+! “Belonging means fitting in”
+x Othello doesn’t belong because he is different.
+v Othello is accepted because he is useful, so his place is safe only while Venice needs him.
+? Venice needs a general, so it welcomes Othello. What kind of belonging is this?
+. Given
+. Chosen
+* Conditional
+: It rests on a need, and needs can end.
+? Which sentence sums up the contrast best?
+* In one text belonging is taken away by a lie; in the other it is built by contact
+. One text is old and the other is newer
+. Both texts have people who feel lonely
+: It names what happens to belonging, and why, in each text.
+? Which question lies behind most belonging essays?
+. Who is the main character?
+* Who has the power to say that you belong?
+. Is the ending happy?
+: In these texts fathers, senates, masters, unions and gossip all influence who is accepted.
+
+## bel-2 | bel | Place and home | 5
+~ The question behind the theme
+Does a place make you belong, or do the people in it? Both texts begin in a place that seems secure and then move the main character to a difficult one.
+@table | Secure place | New place | Result ;; Othello | Venice | Cyprus | he is isolated ;; Margaret | Helstone | Milton | she makes friends
+= Othello
+Roderigo calls him ‘an extravagant and wheeling stranger / Of here and everywhere’ (1.1). ‘Extravagant’ here means wandering outside the proper limits.
+Othello says that he is most at home at war:
+> The tyrant custom, most grave senators, / Hath made the flinty and steel couch of war / My thrice-driven bed of down. | 1.3
+So his home is his profession, and later his wife. He has no house or family to return to.
+= Margaret
+She loses Helstone and at first hates Milton. When she leaves it, she tells her aunt:
+> I have been very happy here | Ch. 43
+In London she lives in what others ‘persisted in calling her home’ (Ch. 44). The narrator shows that she does not call it home herself.
+% Worked example: PreBac 2025 (b), adapted
+*How is belonging shown through different characters and settings?*
+**[Claim]** In both texts a new setting tests belonging, but what matters is who the character meets there. **[*Othello*]** After the murder Othello asks, ‘Where should Othello go?’ (5.2). The question has no answer, because he has lost the one person who was his home. **[*North and South*]** Milton, by contrast, becomes ‘a brighter place’ (Ch. 8) for Margaret as soon as she has friends there. **[Judgement]** The settings are both hostile at first; the difference is that Margaret finds people she can trust.
+! Describing the setting only
+x Cyprus is an island and Milton is a city.
+v Cyprus separates Othello from everyone who could correct Iago, while Milton brings Margaret into contact with people who correct her.
+? What does ‘here and everywhere’ really accuse Othello of?
+* Belonging nowhere
+. Travelling for fun
+. Being famous
+: It makes his wide experience sound shifty.
+? Why does the narrator write ‘what they persisted in calling her home’?
+. Margaret has forgotten the address
+. It is a new house
+* To show that Margaret no longer feels it is her home
+: ‘They’ use the word. She doesn’t.
+? What idea joins the two texts?
+. Travel makes people unhappy
+* Home depends on people more than on places
+. The countryside is best
+: Othello’s home is a person he loses. Margaret’s is a set of people she gains.
+
+## bel-3 | bel | Race and outsiders | 5
+~ How an outsider is made
+An **outsider** is a person whom a group does not accept as a member. Critics call the process **othering**: a group describes someone as fundamentally different and less valuable.
+@flow The group uses a **label** in place of a name. | The label gives the person a fixed character. | People judge the person by the label. | The person may begin to believe it.
+= Othello
+In 1.1 he is ‘the thick-lips’ and ‘an old black ram’. His name is not used, and he is not present to answer.
+By 3.3 he repeats the prejudice himself:
+> … begrimed and black / As mine own face. | 3.3
+He now uses his own colour as an image of dirt. This is **internalised prejudice**: a person accepts a negative opinion about their own group.
+= North and South
+Higgins calls Margaret ‘a foreigner’ (Ch. 8), but in a friendly conversation. The Irish workers are treated much worse. Margaret defends them as people:
+> Save these poor strangers, whom you have decoyed here. | Ch. 22
+= An important difference
+Margaret’s difference is her region and accent, and people can stop noticing it. Othello’s difference is his skin, and Venice has already given it a meaning. **Do not treat the two as equal.**
+% Worked example: PreBac 2019 (b), adapted
+*In what ways do the expectations of society decide who belongs?*
+**[Claim]** Both writers show that society describes outsiders before it knows them. **[*Othello*]** Iago calls Othello ‘an old black ram’ (1.1) before he appears on stage, so the audience hears a stereotype before it meets the man. **[*North and South*]** Higgins also labels Margaret ‘a foreigner’ (Ch. 8), but he says it to her directly and she can answer. **[Judgement]** A label is most dangerous when the person cannot reply to it.
+! Treating both cases as racism
+x Margaret and Othello both experience racism.
+v Both are called strangers, but Margaret’s difference is regional and becomes less important, while Othello’s race is used against him until the end.
+? When is Othello’s name first spoken in the opening scene?
+. In the first line
+. By Roderigo
+* It isn’t: he is only given labels
+: We hear others define him before he can define himself.
+? Which word does Margaret choose for the Irish workers?
+* Strangers
+. Blackguards
+. Hands
+: ‘Poor strangers’ asks for pity and hospitality, not hatred.
+? Why does ‘begrimed and black / As mine own face’ matter?
+. It is a joke about washing
+* Othello has begun to use blackness as an insult
+. It shows that he forgives her
+: This is internalised prejudice: the outsider now speaks the insider’s language against himself.
+
+## bel-4 | bel | Class and status | 5
+~ Two words to separate
+**Status** is a person’s position compared with others. **Class** is a large social group with similar wealth, work and habits.
+@vs *Othello*: status inside an army. One man wants the position of another. | *North and South*: classes in a town. Owners and workers depend on each other but do not mix.
+= Othello: rank
+Iago is angry because ‘Preferment goes by letter and affection’ (1.1). **Preferment** is promotion. He means that Cassio was promoted because of recommendations and favour, not experience.
+> Now art thou my lieutenant. / I am your own forever. | 3.3
+Iago gets the rank that he wanted, but only by deceiving Othello.
+= North and South: owners and workers
+Thornton first says that workers need ‘despotism’ (Ch. 15). Higgins says that workers ‘help to make their profits’ and should share them (Ch. 17).
+Later Thornton believes in ‘actual personal contact’ (Ch. 51), which he calls ‘the very breath of life’.
+% Worked example: PreBac 2026 (a), adapted
+*To what extent must characters change their attitudes in order to belong?*
+**[Claim]** People of different rank can belong together only if both sides change. **[*North and South*]** Thornton moves from ‘despotism’ (Ch. 15) to ‘actual personal contact’ (Ch. 51). The adjective ‘personal’ rejects the idea that wages are the only link. **[*Othello*]** Iago never questions his own opinion of his worth: ‘I know my price; I am worth no worse a place’ (1.1). The noun ‘price’ shows that he measures people by rank and value. **[Judgement]** Gaskell’s characters improve their relationships by changing their views, while Iago keeps his and destroys everyone around him.
+! “Class only means money”
+x Thornton is upper class because he is rich.
+v Thornton is rich, but the Hales’ Southern relatives respect birth and education more than new wealth.
+? What does Iago’s ‘Preferment goes by letter and affection’ complain about?
+* Promotion through favour
+. Love letters
+. Low pay for soldiers
+: ‘Letter’ means a letter of recommendation.
+? How do Iago’s and Higgins’s grievances differ?
+. Higgins has none
+* One is personal, the other is shared
+. Both want to destroy their master
+: “I” against “we” is a neat way to compare them.
+? What finally starts to reduce the conflict between classes in Milton?
+. A new law
+. The riot
+* Masters and men meeting as people
+: Thornton and Higgins learn to respect each other face to face.
+
+## bel-5 | bel | Women and gender | 5
+~ The rule in both societies
+A **patriarchy** is a society in which men hold most of the power. In both texts a woman’s place is defined by her father, her husband or her home.
+@flow The rule: a woman belongs at home, under the authority of a man. | She acts or speaks in public. | Others explain it as a sexual or romantic act. | Her reputation suffers.
+= Othello
+Desdemona chooses her husband without her father’s permission. Her courage is later used as proof that she can deceive.
+Emilia describes how men treat women:
+> They are all but stomachs, and we all but food | 3.4
+She means that men use women while they want them and then reject them.
+= North and South
+In Ch. 1 Margaret stands still while shawls are placed on her as if she were an object for display. By Ch. 49 she decides how much of her life should be ‘set apart for freedom in working’. She takes control of her own time and money.
+% Worked example: PreBac 2026 (b), adapted
+*How is belonging both a personal choice and something that society controls?*
+**[Claim]** Both heroines make a brave public choice, and society gives it a different meaning. **[*Othello*]** Desdemona tells the Senate that she loves Othello and wants ‘to live with him’ (1.3). Her father has already said that she must be bewitched. **[*North and South*]** Margaret protects Thornton at the riot, and people say that she loves him. She answers, ‘I would do it again’ (Ch. 24), and the word ‘again’ refuses the shame. **[Judgement]** Both women choose, but only Margaret lives long enough to make society accept her choices.
+! “Weak then, strong now”
+x In the past women were weak.
+v In both texts women act with courage, and the story shows how society punishes or limits them.
+? What does ‘a sort of block for the shawls’ suggest?
+. Margaret is strong
+* She is being treated as an object
+. She works in a shop
+: She stands still while others drape things on her. The novel gives her movement.
+? What do Desdemona in the Senate and Margaret at the riot share?
+* A public act that others misinterpret
+. A wish to become famous
+. A speech written by a man
+: Both step outside a woman’s expected place.
+? How do the endings differ for women?
+. All of them survive
+. Only the men die
+* Three women’s voices are silenced or shamed in one; the other ends with a woman making an offer
+: Desdemona and Emilia are dead and Bianca is arrested; Margaret holds the money and starts the last conversation.
+
+## bel-6 | bel | Family and duty | 4
+~ Two kinds of family
+@vs Family by birth: parents, brothers, daughters. It gives a first place, and it expects obedience. | Family by choice: people who take responsibility for each other.
+Both texts show a family by birth breaking. Only *North and South* shows new families taking its place.
+= Othello
+Brabantio rejects his daughter: ‘I had rather to adopt a child than get it’ (1.3). ‘Get’ means to be the natural father of. Later we hear that the marriage ‘was mortal to him’ (5.2): he died of grief.
+Othello trusts Iago with his wife:
+> My life upon her faith!—Honest Iago, / My Desdemona must I leave to thee. | 1.3
+The line contains two judgements. He is right about her and wrong about Iago.
+= North and South
+The Hales lose their home because of Mr Hale’s conscience, and Frederick lives abroad. New bonds then form. Higgins cares for Boucher’s children. Mrs Thornton keeps her promise to Mrs Hale. Thornton, after Margaret’s refusal, says that ‘no one cares for me, but you, mother’ (Ch. 26).
+% Worked example: PreBac 2019 (a), adapted
+*To what extent do characters suffer for the actions of others when they try to belong?*
+**[Claim]** In both texts a daughter suffers for a decision made by her father. **[*North and South*]** Mr Hale leaves the Church, and Margaret loses Helstone although she did not choose the move. **[*Othello*]** Brabantio warns that Desdemona ‘has deceived her father, and may thee’ (1.3). Iago repeats the idea in 3.3, so a father’s anger becomes evidence against her. **[Judgement]** Margaret can recover from her father’s choice, but Desdemona dies partly because her father’s words are believed.
+! “Family is always good”
+x Family helps characters to belong.
+v Family gives characters their first place, but it also demands obedience and can withdraw that place.
+? What is ironic in ‘My life upon her faith! – Honest Iago’?
+* He bets his life on the loyal one and trusts the disloyal one
+. He forgets Desdemona’s name
+. Iago is really his brother
+: He will indeed lose his life over ‘her faith’, though she keeps it.
+? Who creates a new family out of a disaster?
+. Brabantio
+* Higgins
+. Iago
+: He takes on the children of the man who hated his Union.
+? What does Brabantio’s ‘adopt a child’ line show?
+. He wants a son
+. He plans to help orphans
+* He now wishes that she weren’t his by blood
+: Belonging by birth is withdrawn as soon as she disobeys.
+
+## bel-7 | bel | Love | 5
+~ Love as a form of belonging
+Two people who love each other create a small group of their own. The questions for an essay are: **what is the love based on**, and **can it survive doubt**?
+@table | Othello and Desdemona | Margaret and Thornton ;; Speed | very fast | almost the whole novel ;; Based on | his stories, her sympathy | arguments, mistakes, knowledge ;; When doubt comes | he believes another man | Thornton protects her even while he doubts ;; Result | death | marriage
+= Othello and Desdemona
+> She loved me for the dangers I had passed, / And I loved her that she did pity them. | 1.3
+Each loves a quality seen in the other: his courage and her sympathy. They have had little time to know each other in daily life.
+> Perdition catch my soul / But I do love thee! And when I love thee not, / Chaos is come again. | 3.3
+**Chaos** is complete disorder. He says that his whole world depends on this love.
+= Margaret and Thornton
+Their first impressions are bad: ‘A more proud, disagreeable girl I never saw’ (Ch. 10). They see each other’s faults before they agree to marry, so their trust is based on knowledge.
+% Worked example: PreBac 2025 (a), adapted
+*“Belonging always comes at a cost.” To what extent do you agree?*
+**[Claim]** Love gives belonging in both texts, but the cost is different. **[*Othello*]** Othello has given up his freedom for marriage, and he stores his whole life in one person: ‘there where I have garnered up my heart’ (4.2). When he doubts her, he has nothing left. **[*North and South*]** Thornton and Margaret give up pride. ‘I am not good enough!’ she says (Ch. 52), and he feels the same. **[Judgement]** The cost is always real, but losing pride improves Gaskell’s couple, while losing trust kills Shakespeare’s.
+! “It was never real love”
+x Othello never really loved Desdemona.
+v Othello’s love is real, but it has not been tested, and he has nobody honest to ask when doubt arrives.
+? What do Othello and Desdemona first fall in love with?
+. Each other’s money
+* His story and her sympathy
+. The island of Cyprus
+: She listened to his stories. Later he listens to Iago’s, and that destroys the love.
+? Why can Margaret and Thornton’s love survive?
+* They have already seen each other’s faults
+. They never argue
+. They are from the same town
+: Conflict comes first, so trust is based on knowledge.
+? What does ‘Chaos is come again’ foreshadow?
+. A second storm
+. The end of the war
+* What will happen when his love fails
+: He says it as proof of love, a few minutes before Iago begins his work.
+
+## bel-8 | bel | Work and community | 4
+~ What a community gives and asks
+A **community** is a group of people with shared work, interests or beliefs. It gives its members identity and protection, and in return it asks for loyalty.
+@vs What it gives: a role, respect, safety, help. | What it asks: obedience, service, loyalty to the group.
+In an essay, show **both** sides.
+= Othello: the army
+Othello’s community is the army. When he believes that his marriage has failed, he says goodbye to the soldiers:
+> Farewell the plumèd troops and the big wars / That makes ambition virtue! | 3.3
+In the last scene Venice removes his command in one sentence:
+> Your power and your command is taken off, / And Cassio rules in Cyprus. | 5.2
+= North and South: the Union and the mill
+Higgins says of the Union, ‘It’s a great power: it’s our only power’ (Ch. 36). It protects workers, but it also forced Boucher to join.
+When Thornton has lost his business, his men write that they would like to work for him again (Ch. 51). He can offer them nothing at that moment, so the offer is loyalty and not self-interest.
+% Worked example: PreBac 2024 (a), adapted
+*To what extent is the desire to belong a weakness or a strength?*
+**[Claim]** The desire to belong is a strength when a group is loyal in return. **[*Othello*]** Othello serves Venice faithfully, but his command is ‘taken off’ (5.2). The passive verb does not even name who removes him. **[*North and South*]** Thornton’s workers choose to support him after he has lost his mill. **[Judgement]** Othello gives loyalty to a state that values only his use, while Thornton has built a relationship that continues without money.
+! “Groups are good”
+x Being part of a group makes you belong.
+v Both texts show groups that protect their members and also demand something from them.
+? What happens to Othello’s belonging when his command ends?
+. It grows stronger
+* It disappears with the job
+. Nothing changes
+: Lodovico needs only two lines to replace him.
+? What does Boucher’s story reveal about the Union?
+* It can harm the people that it wants to protect
+. It was illegal
+. It was run by Thornton
+: Gaskell respects the Union’s aims and still shows its cruelty.
+? Why is the workers’ letter to Thornton important?
+. It threatens another strike
+. It asks for a pay rise
+* It shows loyalty that was chosen, not bought
+: He has no money to offer, and they still want to work for him.
+
+## bel-9 | bel | Identity and truth | 5
+~ Identity and reputation
+**Identity** is who a person is and believes they are. **Reputation** is what other people believe about them.
+@vs *Othello*: characters let reputation decide identity. When the reputation is lost, they feel that they are lost. | *North and South*: Margaret learns to separate them. She can lose a good opinion and still know who she is.
+= Othello
+Cassio cries, ‘Reputation, reputation, reputation!’ (2.3) and says that he has lost the best part of himself. Iago tells Cassio that reputation is worthless, and then tells Othello that a good name is ‘the immediate jewel’ of the soul (3.3). He says whatever helps his plan.
+After the murder Othello says:
+> That’s he that was Othello. Here I am. | 5.2
+He speaks of himself in the third person and the past tense, as a man who no longer exists.
+= North and South
+Margaret lies to protect Frederick and is ashamed that Thornton knows. Later she realises that ‘what he imagined her to be, did not alter the fact of what she was’ (Ch. 46). She decides to tell the truth in future:
+> she prayed that she might have strength to speak and act the truth for evermore | Ch. 48
+% Worked example: PreBac 2023 (b), adapted
+*How does belonging, or its loss, decide the outcome of characters’ lives?*
+**[Claim]** The outcome depends on whether a character can keep an identity after losing the good opinion of others. **[*Othello*]** In ‘he that was Othello’ (5.2) the past tense ‘was’ shows that he thinks his identity has ended. **[*North and South*]** Margaret says plainly, ‘I told a lie’ (Ch. 46). The pronoun ‘I’ accepts responsibility, and she continues her life. **[Judgement]** Othello cannot live without his public name, but Margaret can admit a fault and remain herself.
+! “Reputation is only gossip”
+x Characters care too much about what people think.
+v In these societies reputation decides if a person can work, marry or be believed, so losing it has real results.
+? What is suspicious about Iago’s views on reputation?
+. He never mentions it
+* He says opposite things to different people
+. He copies them from Cassio
+: To Cassio it is worthless, to Othello it is precious. He says whatever helps his plan.
+? What does Margaret learn in Ch. 46?
+* Her true self doesn’t depend on Thornton’s opinion
+. That lying is sometimes fun
+. That Thornton never cared
+: She can regret the lie without letting it define her.
+? What does ‘he that was Othello’ show?
+. He has changed his name
+. He is talking about his father
+* He feels cut off from the man he used to be
+: The past tense and third person split him in two.
+
+## bel-10 | bel | Faith and conscience | 4
+~ How religion includes and excludes
+A religion joins people who share beliefs and can exclude those who do not. **Conscience** is a person’s own sense of right and wrong. Sometimes the two disagree.
+@table | Role of faith ;; *Othello* | divides Christian Venice from its Muslim enemy, the Ottoman Empire ;; *North and South* | separates Mr Hale from his Church, but people of different beliefs still pray together
+= Othello
+Othello is a Christian. He stops a fight with ‘For Christian shame, put by this barbarous brawl!’ (2.3). He speaks as a member of Christian Venice.
+In 5.2 he compares himself with a ‘circumcisèd dog’, a Muslim enemy whom he once killed. He dies as both the defender of Venice and its enemy.
+> O, the more angel she, / And you the blacker devil! | 5.2
+= North and South
+Mr Hale has doubts and is too honest to hide them, so he loses his post and his house: ‘how I love the holy Church from which I am to be shut out!’ (Ch. 4).
+Higgins believes only ‘what I see, and no more’ (Ch. 11), yet he prays with Margaret and her father after Bessy’s death.
+% Worked example: PreBac 2023 (a), adapted
+*“When the struggle to belong ends, happiness begins.” To what extent does this apply?*
+**[Claim]** The struggle can end in peace or in death. **[*North and South*]** Three people with different beliefs ‘knelt down together’ (Ch. 28). ‘Together’ ends the division without asking anyone to change belief. **[*Othello*]** Othello ends his struggle by killing the ‘circumcisèd dog’ (5.2) that he now sees in himself. **[Judgement]** Peace is possible when difference is accepted; Othello’s struggle ends only because he does not survive it.
+! Guessing the writer’s beliefs
+x Shakespeare thinks that Othello goes to hell.
+v Many characters speak of heaven and hell, but the play shows that their judgements of who is good are often wrong.
+? How does Othello use faith in 2.3?
+* As a shared standard to shame the soldiers
+. As a reason to leave the army
+. As a joke
+: He speaks as an insider of Christian Venice.
+? Why does Mr Hale lose his home?
+. He is caught stealing
+* He won’t claim beliefs he doubts
+. He changes religion for money
+: Conscience costs him his place in the Church, and the house that goes with it.
+? What does ‘It did them no harm’ do?
+. Warns against prayer
+. Shows that Margaret regrets it
+* Makes their unity seem simple and sensible
+: The simple sentence answers readers who might have been shocked.
+
+## p3-1 | p3 | Understanding the question | 5
+~ Two kinds of question
+@vs A statement, then “to what extent” or “discuss”: someone makes a claim, and you decide how far it is true. | “How do the writers present…?”: you make the claim, and you explain the writers’ methods.
+“To what extent” asks for an amount: **completely, largely, partly** or **hardly**. State the amount in your thesis.
+= Three steps
+@flow **Underline the key word.** It is usually not “belonging”. | **Define it**, and ask if it can mean two different things. | **Find the disagreement:** what could two sensible people argue about?
+Your answer to the disagreement is your thesis.
+= Look for hidden assumptions
+Words such as *always*, *must* and *only* make a claim absolute. One good exception is enough to question it.
+% Worked example: PreBac 2026 (a), adapted
+*To what extent must characters change their attitudes in order to belong?*
+- **Key word:** attitudes. It can mean how you see **others** and how you see **yourself**.
+- **Hidden assumption:** ‘must’ suggests that the newcomer has to change. What about the people who already live there?
+- **Disagreement:** Margaret changes and belongs. Othello also changes, because he accepts Venice’s opinion of him, and it destroys him.
+v **Answer:** change is necessary, but it is not enough if only the outsider changes.
+! Answering a different question
+x I revised gender, so I will write about gender.
+v I will use my examples about gender to answer **this** question about attitudes.
+? What is the first thing to do?
+. Choose your quotes
+* Find and define the key word
+. Write the introduction
+: The key word decides which quotes will help.
+? What does “to what extent” ask for?
+* How far you agree, with reasons
+. A yes or a no
+. A list of examples
+: The best answers agree in part and explain the limit.
+? In “Belonging always has a price”, which word gives you most to argue with?
+. Belonging
+. has
+* always
+: One case without a price would challenge it. Absolute words are where the debate hides.
+
+## p3-2 | p3 | Thesis and plan for two texts | 5
+~ What the plan must contain
+The thesis must cover **both** texts and state how they are related.
+@flow **Both** writers show… (what the texts share) | **but** Shakespeare… (*Othello*) | **whereas** Gaskell… (*North and South*) | **which suggests**… (your main idea)
+= Three claims in a logical order
+@flow Claim 1: what seems true at first | Claim 2: what makes it more complicated | Claim 3: what you finally believe
+Under each claim, write one moment from each text. If you can change the order of your claims without any effect, they do not form an argument yet.
+% Worked example: PreBac 2026 (a), adapted
+**Thesis:** Change of attitude is necessary for belonging, but it is not enough when only the outsider changes: in Milton both sides correct their opinions, whereas in Venice only Othello changes, and he changes his opinion of himself.
+@table Claim | Othello | North and South ;; 1. Both begin with fixed attitudes | ‘My parts, my title’ (1.2) | ‘shoppy people’ (Ch. 2) ;; 2. The direction of change matters | ‘Haply, for I am black’ (3.3) | ‘a human interest’ (Ch. 8) ;; 3. Insiders must change too | ‘far more fair than black’ (1.3) | ‘actual personal contact’ (Ch. 51)
+! Three separate topics
+x 1. Place. 2. Race. 3. Love.
+v 1. What seems true. 2. What complicates it. 3. What I conclude.
+? What does the “whereas” part of a thesis do?
+. Repeats the first idea
+* Shows where the texts part ways
+. Introduces a third text
+: The shared idea alone is only half a comparison.
+? What goes under each claim in the plan?
+* One moment from each text
+. Two moments from the same text
+. A definition
+: Paired evidence makes integrated paragraphs almost write themselves.
+? How should your three main paragraphs relate?
+. They can go in any order
+. Each covers a different character
+* Each takes the argument a step further
+: If the paragraphs can change places, they are a list and not an argument.
+
+## p3-3 | p3 | The paragraph with two texts | 6
+~ How the paragraph is arranged
+@flow **Claim** about both texts, with a word from the question | **Text A:** place, short quotation, analysis | **Link:** “Whereas Venice…, Milton…” | **Text B:** place, short quotation, analysis | **Context** or a second reading, in one sentence | **Judgement:** what the difference shows
+Give both quotations the same amount of analysis.
+= Compare methods too
+@vs A play: actors, soliloquies, dramatic irony, stage action. The audience watches. | A novel: a narrator who can describe thoughts, long conversations, gradual change over many chapters.
+Example: a soliloquy lets the audience know Iago’s plan, while Gaskell’s narrator explains what both sides think.
+% Worked example: PreBac 2026 (a), claim 2
+**[Claim]** The result depends on the direction in which an attitude changes. **[*North and South*]** After Margaret meets the Higginses, Milton becomes ‘a brighter place’ because she has found ‘a human interest’ there (Ch. 8). The adjective ‘human’ shows that she now sees people and not only smoke. **[Link]** Whereas Margaret changes her view of others, Othello changes his view of himself. **[*Othello*]** He decides that Desdemona may leave him ‘for I am black’ (3.3). Here ‘for’ means because: he gives his own colour as the cause. **[Context]** Venice employed foreign generals without treating them as equals, so he has learned this opinion from the society he serves. **[Judgement]** Margaret understands others better and gains friends; Othello accepts a false idea of himself and loses everything.
+The complete essay is in **Exam, Worked answers**.
+! One text added at the end
+x [Ten lines on Othello.] Similarly, Margaret also feels like an outsider.
+v Both texts have a quotation, and both quotations are analysed.
+? What should the first sentence mention?
+. Othello only
+* An idea that covers both texts
+. The act and scene
+: If the claim covers both texts, the whole paragraph has to.
+? What does the “cross over” sentence do?
+* Says how the second text answers the first
+. Changes the subject
+. Ends the paragraph
+: “Where…, …” does this neatly in one sentence.
+? Which is a comparison of methods?
+. Both writers use quotes.
+. Othello is a man and Margaret is a woman.
+* We watch Iago lie and can’t stop him, but Gaskell’s narrator lets us see that both sides mean well.
+: It compares what drama and narration do to us.
+? What ends the paragraph?
+. A new quote
+* A judgement about what the difference shows
+. The next topic
+: A judgement is what turns “similar and different” into an argument.
+
+## p3-4 | p3 | Context and other interpretations | 5
+~ Two additions, one sentence each
+**Context** is information about the time in which the text was written. An **interpretation**, or reading, is a way of understanding a line. Both must help to explain the words that you are discussing.
+@flow Quotation and analysis | Context: “Because…” or “At a time when…” | Another reading: “A feminist reader might…” | Your judgement: “The word … supports…”
+= Context in one sentence
+*Because a daughter needed her father’s permission to marry, Brabantio finds witchcraft easier to believe than her free choice.*
+= Critical readings
+- **Feminist:** how is power divided between men and women?
+- **Marxist:** who owns, who works and who profits?
+- **Postcolonial:** who is treated as foreign or inferior, and by whom?
+- **Then and now:** how might first audiences and modern ones react differently?
+% Worked example: two readings and a judgement
+> Commend me to my kind lord. | 5.2
+- **Reading 1:** Desdemona still loves Othello and forgives him.
+- **Reading 2:** society has taught her to protect her husband, even when he kills her.
+- **Judgement:** ‘kind’ supports both, but he has just attacked her, so the word also shows how completely she has accepted blame.
+! A reading without content
+x A feminist reader would not like this.
+v A feminist reader might notice that Desdemona’s last act protects the man who has silenced her.
+Always say **what** the reader would notice in the words.
+? Where should context go?
+. In its own paragraph at the start
+* Inside the analysis, where it explains a line
+. Only in the conclusion
+: It should change how we read the quote next to it.
+? What must follow a second reading?
+* Your judgement about which is more convincing
+. An apology
+. A new topic
+: Offering two readings and stopping can sound undecided.
+? Which question would a Marxist reader ask first?
+. Is it well written?
+. Is the marriage happy?
+* Who owns the mill, and who does the work?
+: This reading looks at money, class and power.
+
+## p3-5 | p3 | What the best essays do | 5
+~ Seven features of the top band
+@flow They define the key word. | They discuss both texts in every paragraph. | They quote briefly and exactly. | They analyse small words, such as *for*, *our* and *with*. | They compare methods as well as ideas. | They consider another reading and then decide. | They are checked for errors.
+= Analyse small words
+- ‘**our** country disposition’ (3.3): ‘our’ excludes Othello.
+- ‘**for** I am black’ (3.3): ‘for’ makes his colour a cause.
+- ‘work **with** me’ (Ch. 39): ‘with’ suggests cooperation.
+- ‘but **not now**’ (5.2): Emilia limits a rule that she accepted before.
+= Check for five minutes
+- Read only the first sentence of each paragraph. Do they form an argument?
+- Check names: Desdemona, Iago, Gaskell, Thornton.
+- Check *its* and *it’s*, commas and verb tenses.
+- Underline the titles of the play and the novel.
+% Worked example: a conclusion, PreBac 2026 (a), adapted
+**[Answer]** Characters must change their attitudes to a considerable extent, but not alone. **[Texts]** Othello accepts his society’s opinion of him and is destroyed by it, while Margaret and Thornton both admit that they were wrong and can build a life together. **[Meaning]** A community that asks newcomers to change should also examine its own attitudes.
+! New evidence in the conclusion
+x I forgot my best quotation, so I will put it in the conclusion.
+v I use my best pair of quotations in the last main paragraph, where I have space to analyse them.
+? What is the quickest test of your structure?
+* Read only the first sentence of each paragraph
+. Count the paragraphs
+. Check the length
+: If those sentences make sense in order, the argument does too.
+? Why analyse small words like ‘with’ or ‘for’?
+. They are easy to spell
+* They often carry the attitude that others miss
+. The examiner prefers short words
+: ‘Work with me’ and ‘for I am black’ each depend on a single small word.
+? What should the final sentence do?
+. Repeat the thesis word for word
+. Mention a new character
+* Show why the idea matters beyond the books
+: A wider meaning shows that the argument is complete.
