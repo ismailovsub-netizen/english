@@ -6,6 +6,7 @@ import assert from 'node:assert';
 const {chromium} = createRequire(import.meta.url)('playwright');
 const MIME = {html: 'text/html', js: 'text/javascript', css: 'text/css', png: 'image/png', webmanifest: 'application/manifest+json'};
 const srv = http.createServer((q, r) => { // served under /english/, as on GitHub Pages
+  if (q.url.startsWith('/english/v/')) return r.writeHead(200, {'content-type': 'image/png'}).end(readFileSync('site/icon-180.png')); // the videos are only on gh-pages
   const f = 'site/' + (q.url.split('?')[0].replace(/^\/english\//, '') || 'index.html');
   if (!q.url.startsWith('/english/') || !existsSync(f)) return r.writeHead(404).end();
   r.writeHead(200, {'content-type': MIME[f.split('.').pop()] || 'text/plain'}).end(readFileSync(f));
@@ -26,7 +27,7 @@ const pickOpt = async (p, right) => { // choose the right or a wrong answer of t
 
 const [p, c] = await mk();
 const tab = n => p.locator('#tabs button', {hasText: n}).click();
-await p.click('.hero .btn');
+await p.click('.hero .btn'); assert.equal(await p.locator('video').getAttribute('src'), 'v/exam-1.mp4'); await shot(p, 'video');
 for (const _ of D.lessons[0].steps) await p.click('[data-a=on]');
 await pickOpt(p, false); assert.equal(await p.locator('.why b').first().textContent(), 'Not quite'); await shot(p, 'question');
 await p.click('[data-a=on]');
