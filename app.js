@@ -190,6 +190,7 @@ const PAGE = {
     if (e.r?.[0] === 's' && /^s\d+$/.test(e.r)) {
       const s = l.steps[+e.r.slice(1)];
       body = `<p class="kick">${KICK[s.k]}</p>${s.k === 'bad' ? `<div class="warn"><h2>${inl(s.h)}</h2>${md(s.t)}</div>` : `<h1 style="font-size:30px">${inl(s.h)}</h1><div class="big">${md(s.t)}</div>`}`;
+      if (e.r === 's0' && D.vids[l.id]) body = `<div class="vid"><video controls playsinline preload="none" poster="v/${l.id}.jpg" src="v/${l.id}.mp4" aria-label="Video: ${esc(l.title)}"><track kind="captions" srclang="en" label="English" src="v/${l.id}.vtt"></video><p class="note">Video, ${D.vids[l.id]} min. It needs an internet connection. <a href="v/${l.id}.mp4" download="${l.id}.mp4">Save the video</a> to watch it offline.</p></div>` + body;
       foot = `<button class="btn pri" data-a="on">Continue</button>`;
     } else if (isCard(e)) {
       const c = CARD[e.r], shown = p.shown;
@@ -205,7 +206,7 @@ const PAGE = {
     main.innerHTML = `<div class="run"><div class="top"><button class="ic" data-a="back" aria-label="Close">${svg(I.close)}</button>${bar(p.i, p.list.length, 'Progress')}</div><div class="body">${body}</div>${foot || p.i && p.run === 'lesson' ? `<div class="foot">${p.i && p.run === 'lesson' ? '<button class="btn" data-a="prev">Back</button>' : ''}${foot}</div>` : ''}</div>`;
   },
   topic(p) {
-    main.innerHTML = head(TNAME[p.id]) + `<div class="list">${of(p.id).map((l, i) => `<button data-lesson="${l.id}">${ring(+!!S.done[l.id], 1)}<span class="g"><b>${i + 1}. ${esc(l.title)}</b><span class="note">${l.mins} min${S.at[l.id] ? ' · started' : S.done[l.id] ? ' · done' : ''}</span></span></button>`).join('')}</div>`;
+    main.innerHTML = head(TNAME[p.id]) + `<div class="list">${of(p.id).map((l, i) => `<button data-lesson="${l.id}">${ring(+!!S.done[l.id], 1)}<span class="g"><b>${i + 1}. ${esc(l.title)}</b><span class="note">${l.mins} min${D.vids[l.id] ? ' · video' : ''}${S.at[l.id] ? ' · started' : S.done[l.id] ? ' · done' : ''}</span></span></button>`).join('')}</div>`;
   },
   workedlist(p) {
     main.innerHTML = head('Worked answers', {p1: 'Part 1', p2: 'Part 2', p3: 'Part 3'}[p.id]) + `<div class="list">${D.worked.filter(w => w.part === p.id).map(w => `<button data-w="${w.id}"><span class="g"><b>${esc(w.title)}</b><span class="note">${esc(w.src)}</span></span></button>`).join('')}</div>`;

@@ -95,3 +95,4 @@ figure{margin:0;display:grid;gap:6px;background:var(--card);border-radius:18px;p
 figure svg{width:100%;stroke:none}figure text{fill:var(--ink);font:16px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}figure .fb{font-weight:700}figure .fs{font:18px var(--serif)}figure .fp{fill:var(--acc);font-weight:700}
 .f1{fill:var(--fill)}.f2{fill:var(--mark)}.f3{fill:var(--acc)}.fl{fill:none;stroke:var(--mut);stroke-width:2}.fl.fa{stroke:var(--acc);stroke-width:3}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.vid{display:grid;gap:8px;justify-items:center}.vid video{width:100%;max-width:340px;aspect-ratio:9/14;border-radius:18px;background:#100d1c}
