@@ -19,7 +19,7 @@ function passage(lines, o = {}) {
     read: (a = 0, b = lines.length, v = '❝❞', before = '') => { // the second voice reads lines a to b while the words appear
       let s = plain.slice(a, b).join(' ').replace(/<[^>]+>/g, '').replace(/[“”‖]/g, ''); if (!/[.!?;:,]$/.test(s)) s += '.'; const said = v[0] + s + v[1], ws = rows.slice(a, b).flatMap(r => [...r.querySelectorAll('.w')]);
       if (before) say(before, me.in); say(said, act(secs(said) - .15, p => { show(p); lightUp(ws, p); }, { e: lin })); },
-    mark: (id, c = 'b', d = .5) => { const m = q(id); return act(d, p => { m.style.backgroundImage = `linear-gradient(${V[c]}55,${V[c]}55)`; m.style.backgroundSize = `${100 * p}% 84%`; if (p > .3) m.classList.add('on'); }); },
+    mark: (id, c = 'b', d = .5) => { q(id); const ms = [...e.querySelectorAll('.m' + id)]; return act(d, p => { for (const m of ms) { m.style.backgroundImage = `linear-gradient(${V[c]}55,${V[c]}55)`; m.style.backgroundSize = `${100 * p}% 84%`; if (p > .3) m.classList.add('on'); } }); },
     note: (id, s, c = 'b', oo = {}) => { const n = $new('div', 'nt', col(s)); n.style.setProperty('--c', V[c]); e.append(n);
       return act(.45, p => { n.style.opacity = p; n.style.transform = `translateY(${-8 * (1 - p)}px)`; }, { e: out, init() { const k = e.getBoundingClientRect(), rs = q(id).getClientRects(), r = rs[oo.part ?? rs.length - 1], w = n.offsetWidth, cx = r.left + r.width / 2 - k.left, x = Math.max(16, Math.min(k.width - w - 14, cx - w / 2)); n.style.left = x + 'px'; n.style.top = r.bottom - k.top + 9 + (oo.dy || 0) + 'px'; n.style.setProperty('--px', Math.max(4, Math.min(w - 6, cx - x)) + 'px'); } }); },
     tag: (id, s, c) => [me.mark(id, c), after(.25, me.note(id, s, c))],
