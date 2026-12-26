@@ -10,7 +10,7 @@ The app is the `site/` folder. It has no server and no outside files. Progress s
 - Pictures in a text: `@flow a | b`, `@vs a | b`, `@bars label=number | ...`, `@table head | head ;; cell | cell`, and `@fig name` for a drawing in `site/figures.js`.
 - Write direct explanations: say what the thing is, then the steps, then an example. No similes or metaphors to explain a concept.
 - Worked answers are in `src/worked.txt`.
-- Lesson videos: `src/videos.txt` lists the lesson id and the length. They show in the lesson and in the Videos tab. The files (`v/<lesson id>.mp4`, `.vtt`, `.jpg`) are only on `gh-pages`, and are streamed, not stored offline. The lesson scripts, the English drawing types and `publish.sh` are in `videos/`; the renderer itself is a kit shared by the five apps and is not in this repo.
+- Lesson videos: `src/videos.txt` lists the lesson id, length, bytes and version. They show in the lesson and in the Videos tab. The files (`v/<lesson id>.mp4`, `.vtt`, `.jpg`) are only on `gh-pages`, and are streamed, or played from the phone once downloaded in the app (`site/offline-videos.js`). The lesson scripts, the English drawing types and `publish.sh` are in `videos/`; the renderer itself is a kit shared by the five apps and is not in this repo.
 - Papers and mark schemes are in `src/exams.json` and `src/scheme3.json`. Devices are in `src/terms.txt`.
 - Run `node build.mjs`, then `node test.mjs` (needs Playwright).
 - To publish, put the contents of `site/` at the top level of the `gh-pages` branch and keep its `v/` folder.

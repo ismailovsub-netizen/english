@@ -31,9 +31,9 @@ for (const l of S('terms.txt').trim().split('\n')) {
 }
 for (const l of S('words.txt').trim().split('\n')) { const [n, w] = l.split(' | '); assert(w, l); words.push({n, w}); }
 const worked = S('worked.txt').split(/^## /m).slice(1).map(b => { const i = b.indexOf('\n'), [id, part, title, src] = b.slice(0, i).split(' | '); assert(src, id); return {id, part, title, src, text: b.slice(i + 1).trim()}; });
-const vids = Object.fromEntries(S('videos.txt').trim().split('\n').map(l => l.split(' '))); // lesson id and length; the files are only on gh-pages, in v/
+const rows = S('videos.txt').trim().split('\n').map(l => l.split(' ')), vids = Object.fromEntries(rows), films = Object.fromEntries(rows.map(([id, , n, v]) => [id, [+n, v]])); // lesson id, length, bytes, version; the files are only on gh-pages, in v/
 for (const id in vids) assert(lessons.some(l => l.id === id) && /^\d:\d\d$/.test(vids[id]), 'video ' + id);
-const D = {lessons, vids, worked, terms, words, cards: J('cards.json'), questions: J('questions.json'), essays: J('essays.json'), lenses: J('lenses.json'),
+const D = {lessons, vids, films, worked, terms, words, cards: J('cards.json'), questions: J('questions.json'), essays: J('essays.json'), lenses: J('lenses.json'),
   plot: J('plot.json'), people: J('people.json'), facts: J('facts.json'), exams: J('exams.json'), scheme3: J('scheme3.json')};
 const ids = [...lessons.flatMap(l => [l.id, ...l.qs.map(q => q.id)]), ...D.cards.map(c => c.id), ...D.exams.map(e => e.id)];
 assert.equal(new Set(ids).size, ids.length, 'an id is used twice');

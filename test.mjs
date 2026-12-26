@@ -27,7 +27,7 @@ const pickOpt = async (p, right) => { // choose the right or a wrong answer of t
 
 const [p, c] = await mk();
 const tab = n => p.locator('#tabs button', {hasText: n}).click();
-await p.click('.hero .btn'); assert.equal(await p.locator('video').getAttribute('src'), 'v/exam-1.mp4'); await shot(p, 'video');
+await p.click('.hero .btn'); assert.equal((await p.locator('video').getAttribute('src')).split('?')[0], 'v/exam-1.mp4'); await shot(p, 'video');
 for (const _ of D.lessons[0].steps) await p.click('[data-a=on]');
 await pickOpt(p, false); assert.equal(await p.locator('.why b').first().textContent(), 'Not quite'); await shot(p, 'question');
 await p.click('[data-a=on]');
@@ -68,11 +68,11 @@ await p.click('[data-a=any3]'); assert.match(await p.locator('main').innerText()
   assert.equal((await state(o)).done['exam-1'], 1); assert.equal(await o.evaluate(() => due().length), 1); await oc.close();
 }
 
-await tab('Videos'); assert.equal(await p.locator('main h1').textContent(), 'Video lessons'); assert.equal(await p.locator('.list [data-video]').count(), Object.keys(D.vids).length); await shot(p, 'videos');
-await p.click('.list [data-video=oth-3]'); assert.equal(await p.locator('video').getAttribute('src'), 'v/oth-3.mp4'); await shot(p, 'video-page');
+await tab('Videos'); assert.equal(await p.locator('main h1').textContent(), 'Video lessons'); assert.match(await p.locator('[data-offline]').innerText(), /Download all videos/); assert.equal(await p.locator('.list [data-video]').count(), Object.keys(D.vids).length); await shot(p, 'videos');
+await p.click('.list [data-video=oth-3]'); assert.equal((await p.locator('video').getAttribute('src')).split('?')[0], 'v/oth-3.mp4'); await shot(p, 'video-page');
 const at = t => p.evaluate(t => { const v = document.querySelector('video'); for (const [k, x] of [['duration', 100], ['currentTime', t]]) Object.defineProperty(v, k, {value: x, configurable: true}); v.dispatchEvent(new Event('timeupdate')); }, t);
 await at(50); assert.equal((await state(p)).seen['oth-3'], undefined); await at(95); assert.equal((await state(p)).seen['oth-3'], 1);
-await p.click('text=Next video'); assert.equal(await p.locator('video').getAttribute('src'), 'v/oth-4.mp4'); await p.click('[data-a=back]'); assert.match(await p.locator('.list [data-video=oth-3]').innerText(), /Watched/);
+await p.click('text=Next video'); assert.equal((await p.locator('video').getAttribute('src')).split('?')[0], 'v/oth-4.mp4'); await p.click('[data-a=back]'); assert.match(await p.locator('.list [data-video=oth-3]').innerText(), /Watched/);
 
 await tab('Look up'); await p.fill('#find', 'handkerchief'); await shot(p, 'look'); assert(await p.locator('#list details').count() > 0);
 await p.fill('#find', 'zzzz'); assert.match(await p.locator('#count').textContent(), /Nothing/); await p.fill('#find', '');

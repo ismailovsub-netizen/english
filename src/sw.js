@@ -1,3 +1,4 @@
+importScripts('offline-videos-sw.js');   // plays the downloaded videos
 const CACHE = 'english-__HASH__', FILES = __FILES__;
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, {cache: 'reload'})))).then(() => self.skipWaiting())));
 // Other subject apps share this origin, so only this app's old caches are deleted.

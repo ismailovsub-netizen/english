@@ -12,7 +12,7 @@ done
 for i in $(grep -o '^## [^ ]*' src/lessons-1.txt src/lessons-2.txt | cut -d' ' -f2); do
   f="$pages/v/$i.mp4"; [ -e "$f" ] || continue
   [ -s "$pages/v/$i.vtt" ] && [ -s "$pages/v/$i.jpg" ]
-  ffprobe -v error -show_entries format=duration -of csv=p=0 "$f" | awk -v i="$i" '{t=int($1+.5); printf "%s %d:%02d\n", i, t/60, t%60}'
+  ffprobe -v error -show_entries format=duration -of csv=p=0 "$f" | awk -v i="$i" -v f="$(stat -c%s "$f") $(git hash-object "$f" | cut -c1-8)" '{t=int($1+.5); printf "%s %d:%02d %s\n", i, t/60, t%60, f}'
 done > src/videos.txt
 for i in $(cut -d" " -f1 src/videos.txt); do [ ! -e "${KIT:-$HOME/kit/video-kit}/lessons/$i.js" ] || cp "${KIT:-$HOME/kit/video-kit}/lessons/$i.js" videos/lessons/; done
 node build.mjs; node test.mjs
