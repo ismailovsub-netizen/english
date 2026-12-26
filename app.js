@@ -101,7 +101,7 @@ function draw() {
 const title = t => `<div class="top"><h1>${t}</h1><button class="ic" data-a="mode" aria-label="Switch between light and dark">${svg(I.half)}</button></div>${full ? '<p class="warn">This phone would not save your progress. Check that you are not in private browsing.</p>' : ''}`;
 
 /* ---- Videos: each lesson's film, in the lesson and in a tab of its own. Watched means the last tenth was reached. */
-const video = l => `<div class="vid"><video data-vid="${l.id}" controls playsinline preload="none" poster="v/${l.id}.jpg" src="v/${l.id}.mp4" aria-label="Video: ${esc(l.title)}"><track kind="captions" srclang="en" label="English" src="v/${l.id}.vtt"></video><p class="note">Video, ${D.vids[l.id]} min. It needs an internet connection. <a href="v/${l.id}.mp4" download="${l.id}.mp4">Save the video</a> to watch it offline.</p></div>`;
+const video = l => `<div class="vid"><video data-vid="${l.id}" data-film="${l.id}" controls playsinline preload="none" poster="v/${l.id}.jpg" aria-label="Video: ${esc(l.title)}"><track kind="captions" srclang="en" label="English" src="v/${l.id}.vtt"></video><p class="note">Video, ${D.vids[l.id]} min</p></div>`;
 const FILMS = D.lessons.filter(l => D.vids[l.id]);
 document.addEventListener('timeupdate', e => { const v = e.target, id = v.dataset.vid; if (id && !S.seen[id] && v.currentTime > v.duration * .9) { S.seen[id] = 1; save(); } }, true);
 
@@ -111,7 +111,7 @@ const standalone = () => matchMedia('(display-mode: standalone)').matches || nav
 const TAB = {
   videos() {
     const n = FILMS.filter(l => S.seen[l.id]).length, l = FILMS.find(l => !S.seen[l.id]);
-    main.innerHTML = title('Video lessons') + `<p class="note">${n} of ${FILMS.length} watched. The videos need an internet connection. To watch one without internet, open it first and save it to your phone.</p>${l ? `<button class="btn pri" data-video="${l.id}">${n ? 'Next' : 'First'}: ${esc(l.title)}</button>` : ''}`
+    main.innerHTML = title('Video lessons') + `<p class="note">${n} of ${FILMS.length} watched.</p><div data-offline></div>${l ? `<button class="btn pri" data-video="${l.id}">${n ? 'Next' : 'First'}: ${esc(l.title)}</button>` : ''}`
       + TOPICS.map(([t, name]) => [name, FILMS.filter(l => l.topic === t)]).filter(([, a]) => a.length).map(([name, a]) => `<h2 class="sec">${name}</h2><div class="list">${a.map(l => `<button data-video="${l.id}">${ring(+!!S.seen[l.id], 1)}<span class="g"><b>${esc(l.title)}</b>${S.seen[l.id] ? '<span class="note">Watched</span>' : ''}</span><span class="cnt">${D.vids[l.id]}</span></button>`).join('')}</div>`).join('');
   },
   learn() {
@@ -345,5 +345,6 @@ function theme() { document.querySelectorAll('meta[name=theme-color]').forEach((
 if (S.mode) document.documentElement.dataset.mode = S.mode;
 let day = today(); document.addEventListener('visibilitychange', () => { if (!document.hidden && today() !== day) { day = today(); if (!stack.length) draw(); } });
 theme(); draw(); tick();
+offlineVideos('english', D.films, 'btn pri', 'btn');
 navigator.storage?.persist?.().catch(() => {});
 if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});
