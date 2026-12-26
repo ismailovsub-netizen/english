@@ -101,7 +101,7 @@ function draw() {
 const title = t => `<div class="top"><h1>${t}</h1><button class="ic" data-a="mode" aria-label="Switch between light and dark">${svg(I.half)}</button></div>${full ? '<p class="warn">This phone would not save your progress. Check that you are not in private browsing.</p>' : ''}`;
 
 /* ---- Videos: each lesson's film, in the lesson and in a tab of its own. Watched means the last tenth was reached. */
-const video = l => `<div class="vid"><video data-vid="${l.id}" data-film="${l.id}" controls playsinline preload="none" poster="v/${l.id}.jpg" aria-label="Video: ${esc(l.title)}"><track kind="captions" srclang="en" label="English" src="v/${l.id}.vtt"></video><p class="note">Video, ${D.vids[l.id]} min</p></div>`;
+const video = l => `<div class="vid"><video data-vid="${l.id}" data-film="${l.id}" controls playsinline preload="none" poster="v/${l.id}.jpg" aria-label="Video: ${esc(l.title)}"></video><p class="note">Video, ${D.vids[l.id]} min</p></div>`;
 const FILMS = D.lessons.filter(l => D.vids[l.id]);
 document.addEventListener('timeupdate', e => { const v = e.target, id = v.dataset.vid; if (id && !S.seen[id] && v.currentTime > v.duration * .9) { S.seen[id] = 1; save(); } }, true);
 
